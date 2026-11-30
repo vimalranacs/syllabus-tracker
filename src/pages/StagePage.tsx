@@ -1,9 +1,9 @@
 ﻿import { useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
-import { findNodeById } from '../data/syllabusNormalizer';
+import { findNodeById, findNodePath } from '../data/syllabusNormalizer';
 import { Breadcrumbs } from '../components/navigation/Breadcrumbs';
-import { SyllabusExplorer } from '../components/syllabus/SyllabusExplorer';
+import { SyllabusNavigator } from '../components/syllabus/SyllabusNavigator';
 
 export default function StagePage() {
   const { stageId } = useParams();
@@ -13,6 +13,15 @@ export default function StagePage() {
   const stageNode = useMemo(() => {
     if (!stageId) return null;
     return findNodeById(syllabusTree, stageId);
+  }, [syllabusTree, stageId]);
+
+  const breadcrumbItems = useMemo(() => {
+    if (!stageId) return [];
+    const chain = findNodePath(syllabusTree, stageId) || [];
+    return chain.map((node, index) => ({
+      label: node.displayTitle,
+      path: index === chain.length - 1 ? undefined : '/stage/' + node.id,
+    }));
   }, [syllabusTree, stageId]);
 
   if (!stageNode) {
@@ -31,8 +40,8 @@ export default function StagePage() {
 
   return (
     <div className="space-y-4 max-w-4xl">
-      <Breadcrumbs items={[{ label: stageNode.displayTitle }]} />
-      <SyllabusExplorer key={stageNode.id} root={stageNode} />
+      <Breadcrumbs items={breadcrumbItems} />
+      <SyllabusNavigator key={stageNode.id} root={stageNode} />
     </div>
   );
 }

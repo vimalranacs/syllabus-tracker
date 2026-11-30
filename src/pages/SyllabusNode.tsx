@@ -1,9 +1,9 @@
 ﻿import { useEffect, useMemo } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, Navigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
-import { findNodeById } from '../data/syllabusNormalizer';
+import { findNodeById, findNodePath } from '../data/syllabusNormalizer';
 import { Breadcrumbs } from '../components/navigation/Breadcrumbs';
-import { SyllabusExplorer } from '../components/syllabus/SyllabusExplorer';
+import { SyllabusNavigator } from '../components/syllabus/SyllabusNavigator';
 
 export default function SyllabusNodePage() {
   const { nodeId } = useParams();
@@ -21,11 +21,20 @@ export default function SyllabusNodePage() {
   }, [syllabusTree, nodeId]);
 
   const breadcrumbItems = useMemo(() => {
-    if (!node) return [];
-    return node.path.map(segment => ({
-      label: segment.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
-    }));
-  }, [node]);
+    if (!nodeId) return [];
+    const chain = findNodePath(syllabusTree, nodeId) || [];
+    return chain.map((item, index) => {
+      const isLast = index === chain.length - 1;
+      return {
+        label: item.displayTitle,
+        path: isLast
+          ? undefined
+          : item.depth === 0
+            ? '/stage/' + item.id
+            : '/node/' + item.id,
+      };
+    });
+  }, [syllabusTree, nodeId]);
 
   if (!node) {
     return (
@@ -43,14 +52,19 @@ export default function SyllabusNodePage() {
 
   // Single leaf → detail view.
   if (node.isLeaf && node.children.length === 0) {
-    navigate('/topic/' + node.id, { replace: true });
-    return null;
+    return <Navigate to={'/topic/' + node.id} replace />;
+  }
+
+  // A lone branch is a pass-through level (e.g. "X Topics"): skip straight to it
+  // so the user never lands on a page that only holds one card.
+  if (node.children.length === 1 && node.children[0].children.length > 0) {
+    return <Navigate to={'/node/' + node.children[0].id} replace />;
   }
 
   return (
     <div className="space-y-4 max-w-4xl">
       <Breadcrumbs items={breadcrumbItems} />
-      <SyllabusExplorer key={node.id} root={node} />
+      <SyllabusNavigator key={node.id} root={node} />
     </div>
   );
 }

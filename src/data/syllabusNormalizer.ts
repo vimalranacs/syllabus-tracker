@@ -187,3 +187,18 @@ export function findNodeById(nodes: SyllabusNode[], id: string): SyllabusNode | 
   }
   return null;
 }
+
+/** Returns the full ancestor chain from stage down to the target node (inclusive). */
+export function findNodePath(
+  nodes: SyllabusNode[],
+  id: string,
+  trail: SyllabusNode[] = []
+): SyllabusNode[] | null {
+  for (const node of nodes) {
+    const nextTrail = [...trail, node];
+    if (node.id === id) return nextTrail;
+    const found = findNodePath(node.children, id, nextTrail);
+    if (found) return found;
+  }
+  return null;
+}

@@ -1,7 +1,7 @@
 ﻿import { useEffect, useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
-import { findNodeById } from '../data/syllabusNormalizer';
+import { findNodeById, findNodePath } from '../data/syllabusNormalizer';
 import { Breadcrumbs } from '../components/navigation/Breadcrumbs';
 import { StatusIcon } from '../components/ui/StatusIcon';
 import { STATUS_META, STATUS_ORDER } from '../utils/status';
@@ -9,17 +9,19 @@ import { formatDate } from '../utils/dates';
 import { toast } from 'react-hot-toast';
 import {
   ArrowLeft,
+  ArrowRight,
   RefreshCw,
   Save,
   BookMarked
 } from 'lucide-react';
-import type { ItemStatus } from '../types';
+import type { ItemStatus, SyllabusNode } from '../types';
 
 export default function TopicDetail() {
   const { topicId } = useParams();
   const navigate = useNavigate();
   const {
     syllabusTree,
+    syllabusFlat,
     progress,
     notes,
     revisions,
@@ -34,6 +36,34 @@ export default function TopicDetail() {
   const node = useMemo(() => {
     return topicId ? findNodeById(syllabusTree, topicId) : null;
   }, [syllabusTree, topicId]);
+
+  const chain = useMemo(() => {
+    return topicId ? findNodePath(syllabusTree, topicId) : null;
+  }, [syllabusTree, topicId]);
+
+  const parent = chain && chain.length > 1 ? chain[chain.length - 2] : null;
+  const siblings = parent ? parent.children : [];
+  const siblingIndex = topicId ? siblings.findIndex(item => item.id === topicId) : -1;
+
+  /**
+   * Walk the whole syllabus in reading order, not just this folder: a section
+   * that holds a single topic would otherwise dead-end the Previous/Next buttons.
+   */
+  const leafOrder = useMemo(
+    () => syllabusFlat.filter(item => item.children.length === 0),
+    [syllabusFlat]
+  );
+
+  const parentTitleOf = (item: SyllabusNode): string => {
+    if (!item.parentId) return '';
+    const p = syllabusFlat.find(n => n.id === item.parentId);
+    return p ? getDisplayTitle(p) : '';
+  };
+
+  const leafIndex = topicId ? leafOrder.findIndex(item => item.id === topicId) : -1;
+  const previousTopic = leafIndex > 0 ? leafOrder[leafIndex - 1] : null;
+  const nextTopic =
+    leafIndex >= 0 && leafIndex < leafOrder.length - 1 ? leafOrder[leafIndex + 1] : null;
 
   const currentProg = topicId ? progress[topicId] : undefined;
   const currentNote = topicId ? notes[topicId] : undefined;
@@ -76,11 +106,17 @@ export default function TopicDetail() {
   };
 
   const breadcrumbs = useMemo(() => {
-    if (!node) return [];
-    return node.path.map(p => ({
-      label: p.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
+    if (!chain) return [];
+    return chain.map((item, index) => ({
+      label: item.displayTitle,
+      path:
+        index === chain.length - 1
+          ? undefined
+          : item.depth === 0
+            ? '/stage/' + item.id
+            : '/node/' + item.id,
     }));
-  }, [node]);
+  }, [chain]);
 
   if (!node) {
     return (
@@ -115,7 +151,10 @@ export default function TopicDetail() {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <span className="text-[10px] font-bold text-pink-600 bg-pink-50 border border-pink-100 px-2 py-0.5 rounded-md uppercase tracking-wider">
-                {node.stage} · {node.paper}
+                {[node.stage, node.paper, node.subject]
+                  .filter(Boolean)
+                  .map(value => value.replace(/_/g, ' '))
+                  .join(' · ')}
               </span>
               {node.isStateSpecific && (
                 <span className="text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-100 px-2 py-0.5 rounded-md">
@@ -206,6 +245,64 @@ export default function TopicDetail() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Move between sibling topics without going back */}
+      <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] gap-2">
+        <button
+          onClick={() => previousTopic && navigate('/topic/' + previousTopic.id)}
+          disabled={!previousTopic}
+          className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl border border-zinc-200 bg-white text-left hover:border-pink-300 hover:bg-pink-50/30 transition-colors disabled:opacity-40 disabled:cursor-default disabled:hover:border-zinc-200 disabled:hover:bg-white"
+        >
+          <ArrowLeft className="w-4 h-4 text-zinc-400 flex-shrink-0" />
+          <div className="min-w-0">
+            <div className="text-[9px] font-bold uppercase tracking-wider text-zinc-400">Previous topic</div>
+            <div className="text-[11px] font-medium text-zinc-700 truncate">
+              {previousTopic ? getDisplayTitle(previousTopic) : 'Start of the syllabus'}
+            </div>
+            {previousTopic && parentTitleOf(previousTopic) !== (parent ? getDisplayTitle(parent) : '') && (
+              <div className="text-[9px] text-zinc-400 truncate">
+                {parentTitleOf(previousTopic)}
+              </div>
+            )}
+          </div>
+        </button>
+
+        <button
+          onClick={() => parent && navigate('/node/' + parent.id)}
+          disabled={!parent}
+          className="flex flex-col items-center justify-center px-3 py-2 rounded-xl border border-zinc-200 bg-white hover:border-zinc-300 hover:bg-zinc-50 transition-colors disabled:opacity-40"
+          title={parent ? 'View all topics in ' + getDisplayTitle(parent) : ''}
+        >
+          <span className="text-[9px] font-bold uppercase tracking-wider text-zinc-400">All topics in</span>
+          <span className="max-w-[180px] truncate text-[11px] font-medium text-zinc-800">
+            {parent ? getDisplayTitle(parent) : 'this section'}
+          </span>
+          {siblings.length > 1 && siblingIndex >= 0 && (
+            <span className="text-[9px] text-zinc-400 tabular-nums">
+              {siblingIndex + 1} of {siblings.length}
+            </span>
+          )}
+        </button>
+
+        <button
+          onClick={() => nextTopic && navigate('/topic/' + nextTopic.id)}
+          disabled={!nextTopic}
+          className="flex items-center justify-end gap-2.5 px-3 py-2.5 rounded-xl border border-zinc-200 bg-white text-right hover:border-pink-300 hover:bg-pink-50/30 transition-colors disabled:opacity-40 disabled:cursor-default disabled:hover:border-zinc-200 disabled:hover:bg-white"
+        >
+          <div className="min-w-0">
+            <div className="text-[9px] font-bold uppercase tracking-wider text-zinc-400">Next topic</div>
+            <div className="text-[11px] font-medium text-zinc-700 truncate">
+              {nextTopic ? getDisplayTitle(nextTopic) : 'End of the syllabus'}
+            </div>
+            {nextTopic && parentTitleOf(nextTopic) !== (parent ? getDisplayTitle(parent) : '') && (
+              <div className="text-[9px] text-zinc-400 truncate">
+                {parentTitleOf(nextTopic)}
+              </div>
+            )}
+          </div>
+          <ArrowRight className="w-4 h-4 text-zinc-400 flex-shrink-0" />
+        </button>
       </div>
 
       {/* Notes Module */}
