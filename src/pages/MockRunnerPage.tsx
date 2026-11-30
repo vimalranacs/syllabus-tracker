@@ -13,6 +13,7 @@ import { loadMock, formatDuration } from '../mocks/registry';
 import { gradeAttempt } from '../mocks/mockUtils';
 import { saveMockAttempt } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
+import { getActiveStudentId } from '../services/authService';
 import { Modal } from '../components/ui/Modal';
 import type { FlagReason } from '../mocks/types';
 
@@ -27,7 +28,7 @@ export default function MockRunnerPage() {
   const { mockId } = useParams();
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || 'student_main';
+  const uid = user?.uid || getActiveStudentId();
 
   const def = useMemo(() => (mockId ? loadMock(mockId) : null), [mockId]);
   const totalSeconds = def ? def.questions.length * def.secondsPerQuestion : 0;

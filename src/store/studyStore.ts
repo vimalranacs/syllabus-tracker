@@ -30,7 +30,7 @@ import {
   addCustomTopic as addCustomTopicService,
   deleteCustomTopic as deleteCustomTopicService
 } from '../services/progressService';
-import { updateLastActive } from '../services/authService';
+import { updateLastActive, revokeAccess } from '../services/authService';
 import type { Unsubscribe } from 'firebase/firestore';
 
 interface StudyState {
@@ -54,6 +54,7 @@ interface StudyState {
 
   setUser: (user: UserProfile | null) => void;
   setAuthLoading: (loading: boolean) => void;
+  logout: () => void;
   loadSyllabus: () => Promise<void>;
   loadStudentData: (uid: string) => Promise<void>;
   subscribeToStudentData: (uid: string) => void;
@@ -89,6 +90,20 @@ export const useStudyStore = create<StudyState>((set, get) => ({
 
   setUser: (user) => set({ user }),
   setAuthLoading: (loading) => set({ authLoading: loading }),
+
+  logout: () => {
+    get().unsubscribeAll();
+    revokeAccess();
+    set({
+      user: null,
+      progress: {},
+      notes: {},
+      revisions: {},
+      activity: [],
+      customTopics: [],
+      overrides: {},
+    });
+  },
 
   loadSyllabus: async () => {
     if (get().syllabusTree.length > 0) return;

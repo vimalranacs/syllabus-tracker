@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { verifyAndUnlock, isAccessGranted, getActiveProfile } from "../services/authService";
+import { login, isAccessGranted } from "../services/authService";
 import { useStudyStore } from "../store/studyStore";
-import { Lock, ArrowRight } from "lucide-react";
+import { Lock, ArrowRight, User } from "lucide-react";
 
 export default function Login() {
-  const [accessCode, setAccessCode] = useState("");
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
@@ -18,34 +19,31 @@ export default function Login() {
     }
   }, [navigate]);
 
-  const handleUnlock = async (e: React.FormEvent) => {
+  const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
-    if (!accessCode.trim()) {
-      setError("Please enter the access code.");
+    if (!username.trim() || !password) {
+      setError("Please enter both username and password.");
       return;
     }
 
     setLoading(true);
-    const success = await verifyAndUnlock(accessCode.trim());
+    const result = await login(username, password);
 
-    if (success) {
-      const profile = await getActiveProfile();
-      setUser(profile);
-      await loadSyllabus();
-
-      if (profile) {
-        await loadStudentData(profile.uid);
-        subscribeToStudentData(profile.uid);
-      }
-
+    if (!result.ok) {
       setLoading(false);
-      navigate("/dashboard", { replace: true });
-    } else {
-      setLoading(false);
-      setError("Incorrect access code");
+      setError(result.error);
+      return;
     }
+
+    setUser(result.profile);
+    await loadSyllabus();
+    await loadStudentData(result.profile.uid);
+    subscribeToStudentData(result.profile.uid);
+
+    setLoading(false);
+    navigate("/dashboard", { replace: true });
   };
 
   return (
@@ -64,30 +62,57 @@ export default function Login() {
           </p>
         </div>
 
-        {/* Access Code Form */}
+        {/* Login Form */}
         <div className="bg-white rounded-2xl shadow-xs border border-zinc-200/80 p-6 space-y-5">
-          <form onSubmit={handleUnlock} className="space-y-4">
+          <form onSubmit={handleLogin} className="space-y-4">
             <div>
-              <label htmlFor="code" className="block text-xs font-semibold text-zinc-600 mb-1.5 uppercase tracking-wider text-center">
-                Enter access code
+              <label htmlFor="username" className="block text-xs font-semibold text-zinc-600 mb-1.5 uppercase tracking-wider">
+                Username
               </label>
-              <input
-                id="code"
-                type="password"
-                value={accessCode}
-                onChange={e => {
-                  setAccessCode(e.target.value);
-                  if (error) setError("");
-                }}
-                autoFocus
-                placeholder="••••••••••"
-                className={"w-full px-3.5 py-2.5 rounded-xl border text-sm text-center tracking-widest font-mono focus:outline-none transition-all " +
-                  (error
-                    ? "border-red-400 bg-red-50/30 text-red-700 focus:ring-2 focus:ring-red-200"
-                    : "border-zinc-200 bg-zinc-50/50 focus:border-pink-400 focus:ring-2 focus:ring-pink-100")}
-              />
+              <div className="relative">
+                <User className="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  id="username"
+                  type="text"
+                  value={username}
+                  onChange={e => {
+                    setUsername(e.target.value);
+                    if (error) setError("");
+                  }}
+                  autoFocus
+                  autoComplete="username"
+                  autoCapitalize="none"
+                  spellCheck={false}
+                  placeholder="Enter your username"
+                  className="w-full pl-10 pr-3.5 py-2.5 rounded-xl border border-zinc-200 bg-zinc-50/50 text-sm text-zinc-800 focus:outline-none focus:border-pink-400 focus:ring-2 focus:ring-pink-100 transition-all"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label htmlFor="password" className="block text-xs font-semibold text-zinc-600 mb-1.5 uppercase tracking-wider">
+                Password
+              </label>
+              <div className="relative">
+                <Lock className="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  id="password"
+                  type="password"
+                  value={password}
+                  onChange={e => {
+                    setPassword(e.target.value);
+                    if (error) setError("");
+                  }}
+                  autoComplete="current-password"
+                  placeholder="••••••••••"
+                  className={"w-full pl-10 pr-3.5 py-2.5 rounded-xl border text-sm focus:outline-none transition-all " +
+                    (error
+                      ? "border-red-400 bg-red-50/30 text-red-700 focus:ring-2 focus:ring-red-200"
+                      : "border-zinc-200 bg-zinc-50/50 focus:border-pink-400 focus:ring-2 focus:ring-pink-100")}
+                />
+              </div>
               {error && (
-                <p className="text-xs text-red-500 font-medium text-center mt-2">
+                <p className="text-xs text-red-500 font-medium mt-2">
                   {error}
                 </p>
               )}
@@ -98,10 +123,14 @@ export default function Login() {
               disabled={loading}
               className="w-full py-2.5 bg-pink-500 hover:bg-pink-600 active:scale-[0.99] text-white rounded-xl text-sm font-semibold transition-all shadow-xs flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
             >
-              <span>{loading ? "Verifying..." : "Enter"}</span>
+              <span>{loading ? "Signing in..." : "Sign in"}</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </form>
+
+          <p className="text-[11px] text-zinc-400 text-center leading-relaxed">
+            Each account has its own private syllabus progress, notes and mock history.
+          </p>
         </div>
       </div>
     </div>

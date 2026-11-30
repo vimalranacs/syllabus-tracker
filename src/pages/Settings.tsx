@@ -1,11 +1,13 @@
 ﻿import { useState } from 'react';
 import { useStudyStore } from '../store/studyStore';
+import { getActiveUsername } from '../services/authService';
 import { resetProgress, resetEverything } from '../services/progressService';
 import { toast } from 'react-hot-toast';
 import { AlertTriangle, UserCheck, Trash2 } from 'lucide-react';
 
 export default function Settings() {
   const { user, loadStudentData } = useStudyStore();
+  const username = getActiveUsername();
   const [resetInput, setResetInput] = useState('');
   const [loading, setLoading] = useState(false);
 
@@ -65,12 +67,16 @@ export default function Settings() {
             <span className="font-semibold text-zinc-800">{user?.displayName}</span>
           </div>
           <div className="py-2.5 flex justify-between">
+            <span className="text-zinc-400">Username</span>
+            <span className="font-semibold text-zinc-800">@{username || 'unknown'}</span>
+          </div>
+          <div className="py-2.5 flex justify-between">
             <span className="text-zinc-400">Assigned Role</span>
             <span className="font-semibold text-pink-600 capitalize">{user?.role}</span>
           </div>
           <div className="py-2.5 flex justify-between">
             <span className="text-zinc-400">Security Gate</span>
-            <span className="font-medium text-emerald-600">Access Code Verified</span>
+            <span className="font-medium text-emerald-600">Username &amp; Password Verified</span>
           </div>
         </div>
       </div>

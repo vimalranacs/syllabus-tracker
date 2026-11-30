@@ -11,6 +11,7 @@ import {
 import { loadMock, formatDuration } from '../mocks/registry';
 import { getMockAttempt, updateMockAttemptFlags } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
+import { getActiveStudentId } from '../services/authService';
 import { formatDate } from '../utils/dates';
 import { Modal } from '../components/ui/Modal';
 import type { MockAttempt, QuestionFilter, FlagReason } from '../mocks/types';
@@ -34,7 +35,7 @@ export default function MockResultPage() {
   const { mockId, attemptId } = useParams();
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || 'student_main';
+  const uid = user?.uid || getActiveStudentId();
 
   const def = useMemo(() => (mockId ? loadMock(mockId) : null), [mockId]);
   const [attempt, setAttempt] = useState<MockAttempt | null>(null);

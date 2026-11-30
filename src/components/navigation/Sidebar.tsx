@@ -16,7 +16,6 @@ import {
   History
 } from "lucide-react";
 import { useStudyStore } from "../../store/studyStore";
-import { revokeAccess } from "../../services/authService";
 
 interface SidebarProps {
   collapsed: boolean;
@@ -24,11 +23,11 @@ interface SidebarProps {
 }
 
 export function Sidebar({ collapsed, onToggle }: SidebarProps) {
-  const { user } = useStudyStore();
+  const { user, logout } = useStudyStore();
   const navigate = useNavigate();
 
   const handleSignOut = () => {
-    revokeAccess();
+    logout();
     navigate("/login");
   };
 
@@ -148,6 +147,9 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
           <div className="mb-2 px-2">
             <div className="text-xs font-medium text-zinc-900 truncate">
               {user?.displayName || "Candidate"}
+            </div>
+            <div className="text-[11px] text-zinc-400 truncate">
+              {user?.email?.split("@")[0]}
             </div>
             <div className="text-[11px] text-zinc-400 flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>

@@ -2,6 +2,7 @@
 import { useNavigate } from 'react-router-dom';
 import { collection, onSnapshot, getDocs } from 'firebase/firestore';
 import { db, isFirebaseConfigured } from '../lib/firebase';
+import { getActiveStudentId } from '../services/authService';
 import { useStudyStore } from '../store/studyStore';
 import { calculateNodeStats, calculateOverallStats } from '../utils/progress';
 import { ProgressBar } from '../components/ui/ProgressBar';
@@ -12,10 +13,8 @@ import type { ProgressEntry, ActivityEntry } from '../types';
 import type { MockAttempt } from '../mocks/types';
 import { Shield, Eye, AlertTriangle, ArrowRight, ClipboardList } from 'lucide-react';
 
-const STUDENT_UID = 'student_main';
-
 export default function AdminDashboard({ initialTab = 'overview' }: { initialTab?: 'overview' | 'mocks' }) {
-  const { syllabusTree, loadSyllabus } = useStudyStore();
+  const { user, syllabusTree, loadSyllabus } = useStudyStore();
   const navigate = useNavigate();
 
   const [activeTab, setActiveTab] = useState<'overview' | 'mocks'>(initialTab);
@@ -33,7 +32,7 @@ export default function AdminDashboard({ initialTab = 'overview' }: { initialTab
   }, [loadSyllabus]);
 
   useEffect(() => {
-    const studentUid = STUDENT_UID;
+    const studentUid = user?.uid || getActiveStudentId();
 
     if (!isFirebaseConfigured) {
       try {
@@ -112,7 +111,7 @@ export default function AdminDashboard({ initialTab = 'overview' }: { initialTab
       unsubAct();
       unsubMocks();
     };
-  }, []);
+  }, [user?.uid]);
 
   const overall = useMemo(() => {
     return calculateOverallStats(syllabusTree, studentProgress);
@@ -167,7 +166,7 @@ export default function AdminDashboard({ initialTab = 'overview' }: { initialTab
           </span>
         </div>
         <p className="text-xs text-zinc-400">
-          Live stream of student candidate preparation metrics and syllabus completion.
+          Live stream of <span className="font-semibold text-zinc-600">{user?.displayName || 'candidate'}</span>'s preparation metrics and syllabus completion.
         </p>
 
         {/* Tabs */}

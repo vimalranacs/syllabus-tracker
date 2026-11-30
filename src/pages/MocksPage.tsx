@@ -5,12 +5,13 @@ import { ClipboardList, Clock, History, Play } from 'lucide-react';
 import { listMocks, formatMinutes } from '../mocks/registry';
 import { listMockAttempts, clearMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
+import { getActiveStudentId } from '../services/authService';
 import type { MockAttempt } from '../mocks/types';
 
 export default function MocksPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || 'student_main';
+  const uid = user?.uid || getActiveStudentId();
   const [attempts, setAttempts] = useState<MockAttempt[]>([]);
   const [loading, setLoading] = useState(true);
 

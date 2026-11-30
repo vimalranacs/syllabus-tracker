@@ -4,6 +4,7 @@ import { toast } from 'react-hot-toast';
 import { ArrowRight, Trash2 } from 'lucide-react';
 import { listMockAttempts, deleteMockAttempt, clearMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
+import { getActiveStudentId } from '../services/authService';
 import { formatDate } from '../utils/dates';
 import { formatDuration } from '../mocks/registry';
 import { Modal } from '../components/ui/Modal';
@@ -12,7 +13,7 @@ import type { MockAttempt } from '../mocks/types';
 export default function MockHistoryPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || 'student_main';
+  const uid = user?.uid || getActiveStudentId();
   const [attempts, setAttempts] = useState<MockAttempt[]>([]);
   const [loading, setLoading] = useState(true);
   const [confirmClear, setConfirmClear] = useState(false);

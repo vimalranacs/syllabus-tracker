@@ -16,7 +16,7 @@ import {
   LogOut
 } from "lucide-react";
 import { useState } from "react";
-import { revokeAccess } from "../../services/authService";
+import { useStudyStore } from "../../store/studyStore";
 
 const bottomTabs = [
   { to: "/dashboard", label: "Home", icon: LayoutDashboard },
@@ -29,9 +29,10 @@ const bottomTabs = [
 export function MobileNav() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const navigate = useNavigate();
+  const logout = useStudyStore(s => s.logout);
 
   const handleSignOut = () => {
-    revokeAccess();
+    logout();
     navigate("/login");
   };
 
