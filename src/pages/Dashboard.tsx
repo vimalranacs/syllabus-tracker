@@ -6,11 +6,6 @@ import { ProgressBar } from '../components/ui/ProgressBar';
 import { formatRelativeTime } from '../utils/dates';
 import {
   ArrowRight,
-  BookOpen,
-  Sparkles,
-  CheckCircle2,
-  Clock,
-  RotateCcw,
   Compass
 } from 'lucide-react';
 
@@ -19,8 +14,6 @@ export default function Dashboard() {
     syllabusTree,
     progress,
     activity,
-    revisions,
-    user,
     loadSyllabus,
     syllabusLoading
   } = useStudyStore();
@@ -120,7 +113,7 @@ export default function Dashboard() {
           {/* Quick Metrics Columns */}
           <div className="grid grid-cols-3 gap-3 sm:gap-6 bg-zinc-50/80 p-4 rounded-2xl border border-zinc-100 min-w-[280px]">
             <div>
-              <div className="text-lg font-bold text-zinc-900">{overallStats.completed}</div>
+              <div className="text-lg font-bold text-emerald-600">{overallStats.completed}</div>
               <div className="text-[11px] text-zinc-400 font-medium">Completed</div>
             </div>
             <div>
@@ -135,7 +128,7 @@ export default function Dashboard() {
         </div>
 
         <div className="mt-6">
-          <ProgressBar value={overallStats.percentage} height="md" color="pink" />
+          <ProgressBar value={overallStats.percentage} height="md" color="auto" />
         </div>
       </div>
 
@@ -194,7 +187,7 @@ export default function Dashboard() {
               </div>
 
               <div className="space-y-2">
-                <ProgressBar value={stats.percentage} height="sm" />
+                <ProgressBar value={stats.percentage} height="sm" color="auto" />
                 <div className="flex items-center justify-between text-[11px] text-zinc-400 pt-1">
                   <span>{stats.completed} of {stats.active} done</span>
                   <span className="text-pink-500 font-medium group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
@@ -233,7 +226,7 @@ export default function Dashboard() {
                     {stats.percentage}%
                   </span>
                 </div>
-                <ProgressBar value={stats.percentage} height="xs" />
+                <ProgressBar value={stats.percentage} height="xs" color="auto" />
               </div>
               <div className="text-[11px] text-zinc-400 font-medium hidden sm:block whitespace-nowrap">
                 {stats.completed} / {stats.active}
@@ -260,7 +253,7 @@ export default function Dashboard() {
             {activity.slice(0, 7).map(act => (
               <div key={act.id} className="px-5 py-3 flex items-center justify-between gap-3 text-xs">
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <span className={'w-2 h-2 rounded-full flex-shrink-0 ' + (act.type === 'completed' ? 'bg-pink-500' : act.type === 'revised' ? 'bg-blue-500' : act.type === 'excluded' ? 'bg-zinc-400' : 'bg-amber-400')} />
+                  <span className={'w-2 h-2 rounded-full flex-shrink-0 ' + (act.type === 'completed' ? 'bg-emerald-500' : act.type === 'revised' ? 'bg-blue-500' : act.type === 'excluded' ? 'bg-rose-400' : 'bg-amber-400')} />
                   <span className="font-medium text-zinc-800 truncate">
                     {act.itemTitle}
                   </span>

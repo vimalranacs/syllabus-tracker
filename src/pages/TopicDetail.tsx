@@ -4,15 +4,13 @@ import { useStudyStore } from '../store/studyStore';
 import { findNodeById } from '../data/syllabusNormalizer';
 import { Breadcrumbs } from '../components/navigation/Breadcrumbs';
 import { StatusIcon } from '../components/ui/StatusIcon';
+import { STATUS_META, STATUS_ORDER } from '../utils/status';
 import { formatDate } from '../utils/dates';
 import { toast } from 'react-hot-toast';
 import {
   ArrowLeft,
-  CheckCircle2,
   RefreshCw,
   Save,
-  Ban,
-  Clock,
   BookMarked
 } from 'lucide-react';
 import type { ItemStatus } from '../types';
@@ -133,48 +131,59 @@ export default function TopicDetail() {
           <div className="flex items-center gap-2 self-start">
             <StatusIcon status={status} size="lg" />
             <div className="text-left">
-              <div className="text-xs font-bold text-zinc-800 capitalize">
-                {status.replace(/_/g, ' ')}
+              <div className={'text-xs font-bold ' + STATUS_META[status].iconColor}>
+                {STATUS_META[status].label}
               </div>
-              <div className="text-[10px] text-zinc-400">Current Status</div>
+              <div className="text-[10px] text-zinc-400 whitespace-nowrap">Current status</div>
             </div>
           </div>
         </div>
 
-        {/* Quick Action Buttons for Student */}
+        {/* Colour-coded status controls for Student */}
         {!isAdmin && (
-          <div className="flex items-center gap-2 flex-wrap pt-4 border-t border-zinc-100">
-            <button
-              onClick={() => handleStatusToggle(status === 'completed' ? 'not_started' : 'completed')}
-              className={'flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-medium transition-all ' + (status === 'completed' ? 'bg-zinc-100 text-zinc-700 hover:bg-zinc-200' : 'bg-pink-500 hover:bg-pink-600 text-white shadow-xs')}
-            >
-              <CheckCircle2 className="w-4 h-4" />
-              <span>{status === 'completed' ? 'Mark Incomplete' : 'Mark Completed'}</span>
-            </button>
+          <div className="pt-4 border-t border-zinc-100 space-y-3">
+            <div className="flex items-center justify-between gap-3 flex-wrap">
+              <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">
+                Set status — tap one
+              </span>
+              <button
+                onClick={handleRevisionClick}
+                className="flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-medium border border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50 transition-all"
+              >
+                <RefreshCw className="w-3.5 h-3.5 text-blue-500" />
+                <span>Record Revision</span>
+              </button>
+            </div>
 
-            <button
-              onClick={() => handleStatusToggle('in_progress')}
-              className={'flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-medium border transition-all ' + (status === 'in_progress' ? 'border-amber-300 bg-amber-50 text-amber-700' : 'border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50')}
-            >
-              <Clock className="w-4 h-4" />
-              <span>In Progress</span>
-            </button>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              {STATUS_ORDER.map(option => {
+                const meta = STATUS_META[option];
+                const OptionIcon = meta.icon;
+                const active = status === option;
+                return (
+                  <button
+                    key={option}
+                    onClick={() => handleStatusToggle(option)}
+                    aria-pressed={active}
+                    className={
+                      'flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl border text-xs transition-all ' +
+                      (active
+                        ? meta.chip + ' font-semibold shadow-xs ring-2 ring-offset-1 ring-zinc-200'
+                        : 'border-zinc-200 bg-white text-zinc-600 hover:bg-zinc-50 hover:border-zinc-300')
+                    }
+                  >
+                    <OptionIcon className={'w-4 h-4 ' + (active ? '' : meta.iconColor)} />
+                    <span>{meta.label}</span>
+                  </button>
+                );
+              })}
+            </div>
 
-            <button
-              onClick={handleRevisionClick}
-              className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-medium border border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50 transition-all"
-            >
-              <RefreshCw className="w-4 h-4 text-blue-500" />
-              <span>Record Revision</span>
-            </button>
-
-            <button
-              onClick={() => handleStatusToggle('out_of_syllabus')}
-              className={'flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-all ' + (status === 'out_of_syllabus' ? 'bg-zinc-800 text-white' : 'text-zinc-400 hover:text-zinc-700')}
-            >
-              <Ban className="w-3.5 h-3.5" />
-              <span>Out of Syllabus</span>
-            </button>
+            <p className="text-[10px] text-zinc-400 leading-relaxed">
+              <span className="font-semibold text-emerald-600">Green</span> counts toward progress ·{' '}
+              <span className="font-semibold text-amber-600">Amber</span> is in progress ·{' '}
+              <span className="font-semibold text-rose-500">Rose</span> is excluded from progress.
+            </p>
           </div>
         )}
 

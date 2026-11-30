@@ -2,7 +2,8 @@ interface ProgressBarProps {
   value: number;
   className?: string;
   height?: "xs" | "sm" | "md";
-  color?: "pink" | "green" | "blue";
+  /** `auto` turns green only when complete, amber while in progress, grey at zero. */
+  color?: "pink" | "green" | "blue" | "amber" | "rose" | "zinc" | "auto";
 }
 
 export function ProgressBar({ value, className = "", height = "sm", color = "pink" }: ProgressBarProps) {
@@ -11,14 +12,25 @@ export function ProgressBar({ value, className = "", height = "sm", color = "pin
     pink: "bg-pink-500",
     green: "bg-emerald-500",
     blue: "bg-blue-500",
+    amber: "bg-amber-400",
+    rose: "bg-rose-400",
+    zinc: "bg-zinc-300",
   };
 
   const clamped = Math.max(0, Math.min(100, Math.round(value || 0)));
+  const resolvedColor =
+    color === "auto"
+      ? clamped >= 100
+        ? "green"
+        : clamped > 0
+          ? "amber"
+          : "zinc"
+      : color;
 
   return (
     <div className={"w-full bg-zinc-100 rounded-full overflow-hidden " + heights[height] + " " + className}>
       <div
-        className={heights[height] + " " + colors[color] + " rounded-full transition-all duration-300"}
+        className={heights[height] + " " + colors[resolvedColor] + " rounded-full transition-all duration-300"}
         style={{ width: clamped + "%" }}
         role="progressbar"
         aria-valuenow={clamped}

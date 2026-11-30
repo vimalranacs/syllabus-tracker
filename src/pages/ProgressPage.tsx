@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
 import { calculateNodeStats, calculateOverallStats } from '../utils/progress';
 import { ProgressBar } from '../components/ui/ProgressBar';
-import { ChevronRight, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export default function ProgressPage() {
   const { syllabusTree, progress } = useStudyStore();
@@ -49,7 +49,7 @@ export default function ProgressPage() {
             {overall.percentage}%
           </span>
         </div>
-        <ProgressBar value={overall.percentage} height="md" color="pink" />
+        <ProgressBar value={overall.percentage} height="md" color="auto" />
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
           <div className="bg-emerald-50/60 p-3 rounded-xl border border-emerald-100">
             <div className="text-base font-bold text-emerald-700">{overall.completed}</div>
@@ -63,9 +63,9 @@ export default function ProgressPage() {
             <div className="text-base font-bold text-zinc-700">{overall.notStarted}</div>
             <div className="text-[10px] text-zinc-500 font-medium">Not Started</div>
           </div>
-          <div className="bg-zinc-50 p-3 rounded-xl border border-zinc-100">
-            <div className="text-base font-bold text-zinc-400">{overall.outOfSyllabus}</div>
-            <div className="text-[10px] text-zinc-400 font-medium">Excluded</div>
+          <div className="bg-rose-50/60 p-3 rounded-xl border border-rose-100">
+            <div className="text-base font-bold text-rose-600">{overall.outOfSyllabus}</div>
+            <div className="text-[10px] text-rose-500 font-medium">Excluded</div>
           </div>
         </div>
       </div>
@@ -82,7 +82,7 @@ export default function ProgressPage() {
                 {stageStats.percentage}%
               </span>
             </div>
-            <ProgressBar value={stageStats.percentage} height="sm" />
+            <ProgressBar value={stageStats.percentage} height="sm" color="auto" />
             <div className="flex items-center justify-between text-[11px] text-zinc-400 pt-2">
               <span>{stageStats.completed} of {stageStats.active} topics completed</span>
               <button
@@ -115,7 +115,7 @@ export default function ProgressPage() {
                     {paperStats.percentage}%
                   </span>
                 </div>
-                <ProgressBar value={paperStats.percentage} height="xs" />
+                <ProgressBar value={paperStats.percentage} height="xs" color="auto" />
               </div>
             ))}
           </div>

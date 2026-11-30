@@ -1,11 +1,12 @@
 import { memo, useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ChevronRight, ChevronDown, Search, CornerDownRight } from 'lucide-react';
+import { ChevronRight, ChevronDown, Search, CornerDownRight, Sparkles } from 'lucide-react';
 import type { SyllabusNode, ItemStatus } from '../../types';
 import { useStudyStore } from '../../store/studyStore';
 import { buildStatsMap } from '../../utils/progress';
 import { ProgressBar } from '../ui/ProgressBar';
-import { StatusIcon } from '../ui/StatusIcon';
+import { StatusMenu, StatusLegend } from '../ui/StatusMenu';
+import { STATUS_META } from '../../utils/status';
 
 interface SyllabusExplorerProps {
   root: SyllabusNode;
@@ -15,10 +16,27 @@ type StatusFilter = 'all' | ItemStatus;
 
 const FILTERS: { id: StatusFilter; label: string }[] = [
   { id: 'all', label: 'All' },
-  { id: 'not_started', label: 'Remaining' },
+  { id: 'not_started', label: 'Not started' },
   { id: 'in_progress', label: 'In progress' },
   { id: 'completed', label: 'Completed' },
+  { id: 'out_of_syllabus', label: 'Out of syllabus' },
 ];
+
+const FILTER_ACTIVE: Record<StatusFilter, string> = {
+  all: 'bg-zinc-800 text-white border-zinc-800',
+  not_started: 'bg-zinc-600 text-white border-zinc-600',
+  in_progress: 'bg-amber-500 text-white border-amber-500',
+  completed: 'bg-emerald-500 text-white border-emerald-500',
+  out_of_syllabus: 'bg-rose-500 text-white border-rose-500',
+};
+
+const FILTER_DOT: Record<StatusFilter, string> = {
+  all: 'bg-zinc-400',
+  not_started: STATUS_META.not_started.dot,
+  in_progress: STATUS_META.in_progress.dot,
+  completed: STATUS_META.completed.dot,
+  out_of_syllabus: STATUS_META.out_of_syllabus.dot,
+};
 
 function loadExpanded(key: string, rootId: string): Set<string> {
   try {
@@ -33,71 +51,56 @@ function loadExpanded(key: string, rootId: string): Set<string> {
   return new Set([rootId]);
 }
 
+function branchPercentBadge(percent: number): string {
+  if (percent >= 100) return 'bg-emerald-100 text-emerald-700';
+  if (percent > 0) return 'bg-amber-100 text-amber-700';
+  return 'bg-zinc-100 text-zinc-500';
+}
+
 /** Single row of the explorer tree. Chevron expands inline; title opens focused context. */
 const ExplorerRow = memo(function ExplorerRow({
   node,
   isExpanded,
   onToggle,
-  showGuide,
+  percent,
 }: {
   node: SyllabusNode;
   isExpanded: boolean;
   onToggle: (id: string) => void;
-  showGuide: boolean;
+  percent?: number;
 }) {
   const navigate = useNavigate();
   const { progress, getDisplayTitle, updateItemStatus, user } = useStudyStore();
   const isAdmin = user?.role === 'admin';
   const isLeaf = node.children.length === 0;
   const status = progress[node.id]?.status || 'not_started';
+  const meta = STATUS_META[status] || STATUS_META.not_started;
 
   const handleTitleClick = () => {
     if (isLeaf) navigate('/topic/' + node.id);
     else navigate('/node/' + node.id);
   };
 
-  const handleStatusClick = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    if (isAdmin) return;
-    const next: Record<ItemStatus, ItemStatus> = {
-      not_started: 'completed',
-      completed: 'not_started',
-      in_progress: 'completed',
-      out_of_syllabus: 'not_started',
-    };
-    updateItemStatus(node.id, next[status], node.displayTitle);
-  };
-
   return (
     <div
       className={
-        'group flex items-center gap-1.5 pr-2 py-1.5 rounded-lg hover:bg-zinc-50 transition-colors ' +
-        (showGuide ? 'border-l border-zinc-200 ' : '')
+        'group flex items-center gap-1.5 sm:gap-2 rounded-xl border-l-4 pr-1.5 sm:pr-2 py-1.5 transition-colors hover:bg-zinc-50/80 ' +
+        (isLeaf ? meta.row + ' ' + meta.accent : 'border-l-transparent')
       }
-      style={{ paddingLeft: showGuide ? 8 : 2 }}
     >
-      {/* Expand / collapse control */}
+      {/* Expand / collapse control, or the status colour dot for leaves */}
       {!isLeaf ? (
         <button
           onClick={() => onToggle(node.id)}
           aria-label={isExpanded ? 'Collapse' : 'Expand'}
           aria-expanded={isExpanded}
-          className="p-1 rounded-md text-zinc-400 hover:text-pink-600 hover:bg-pink-50 transition-colors flex-shrink-0"
+          className="p-1.5 -my-0.5 rounded-lg text-zinc-400 hover:text-pink-600 hover:bg-pink-50 transition-colors flex-shrink-0"
         >
           {isExpanded ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
         </button>
       ) : (
         <span className="w-6 flex justify-center flex-shrink-0" aria-hidden>
-          <span className="text-zinc-200 text-xs leading-none">·</span>
-        </span>
-      )}
-
-      {/* Status indicator */}
-      {isLeaf ? (
-        <StatusIcon status={status} size="sm" interactive={!isAdmin} onClick={handleStatusClick} />
-      ) : (
-        <span className="w-5 flex justify-center flex-shrink-0" aria-hidden>
-          <span className="w-1.5 h-1.5 rounded-full bg-zinc-200" />
+          <span className={'w-2.5 h-2.5 rounded-full ' + meta.dot} />
         </span>
       )}
 
@@ -108,8 +111,12 @@ const ExplorerRow = memo(function ExplorerRow({
         className={
           'flex-1 min-w-0 text-left text-[13px] rounded px-1 py-0.5 transition-colors ' +
           (isLeaf
-            ? 'font-medium text-zinc-700 hover:text-pink-600 ' +
-              (status === 'out_of_syllabus' ? 'opacity-40 line-through' : '')
+            ? 'font-medium hover:text-pink-600 ' +
+              (status === 'out_of_syllabus'
+                ? 'text-zinc-400 line-through'
+                : status === 'completed'
+                  ? 'text-zinc-600'
+                  : 'text-zinc-700')
             : 'font-semibold text-zinc-800 hover:text-pink-600')
         }
       >
@@ -120,6 +127,27 @@ const ExplorerRow = memo(function ExplorerRow({
           </span>
         )}
       </button>
+
+      {/* Branch completion badge */}
+      {!isLeaf && percent !== undefined && (
+        <span
+          className={
+            'text-[10px] font-bold px-1.5 py-0.5 rounded-md tabular-nums flex-shrink-0 ' +
+            branchPercentBadge(percent)
+          }
+        >
+          {percent}%
+        </span>
+      )}
+
+      {/* One-tap status picker for every topic */}
+      {isLeaf && (
+        <StatusMenu
+          status={status}
+          disabled={isAdmin}
+          onChange={newStatus => updateItemStatus(node.id, newStatus, node.displayTitle)}
+        />
+      )}
 
       {/* Leaf open affordance */}
       {isLeaf && (
@@ -135,24 +163,6 @@ const ExplorerRow = memo(function ExplorerRow({
   );
 });
 
-/** Small progress dot for branch nodes (avoids repeating full bars on every row). */
-function ExplorerDot({ nodeId, depth: _depth }: { nodeId: string; depth: number }) {
-  const { syllabusTree, progress } = useStudyStore();
-  void syllabusTree;
-  void _depth;
-  const pct = useMemo(() => {
-    // Cheap lookup: stats map lives in parent; dot only needs completion signal.
-    // We read progress version via subscription above; compute lazily is fine.
-    return progress[nodeId + '__pct'] as unknown as number | undefined;
-  }, [progress, nodeId]);
-  void pct;
-  return (
-    <span className="w-5 flex justify-center flex-shrink-0" aria-hidden>
-      <span className="w-1.5 h-1.5 rounded-full bg-zinc-200" />
-    </span>
-  );
-}
-
 interface FlatEntry {
   node: SyllabusNode;
   depth: number;
@@ -163,6 +173,9 @@ interface FlatEntry {
  * Expandable syllabus explorer (VS Code Explorer interaction principle,
  * original visual design): folders expand inline, depth is fully preserved
  * and dynamic — no hardcoded level limit, no per-level page navigation.
+ *
+ * Status colours:
+ *   grey = not started, amber = in progress, green = completed, rose = out of syllabus.
  */
 export function SyllabusExplorer({ root }: SyllabusExplorerProps) {
   const navigate = useNavigate();
@@ -270,9 +283,17 @@ export function SyllabusExplorer({ root }: SyllabusExplorerProps) {
 
   const rootStats = statsMap.get(root.id);
 
+  const filterCounts: Record<StatusFilter, number> = {
+    all: rootStats?.total ?? 0,
+    not_started: rootStats?.notStarted ?? 0,
+    in_progress: rootStats?.inProgress ?? 0,
+    completed: rootStats?.completed ?? 0,
+    out_of_syllabus: rootStats?.outOfSyllabus ?? 0,
+  };
+
   return (
     <div className="space-y-3">
-      {/* Header: context + progress visibility */}
+      {/* Header: context, legend and filters */}
       <div className="bg-white rounded-2xl p-4 sm:p-5 border border-zinc-200/80 shadow-xs space-y-3">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
@@ -280,8 +301,9 @@ export function SyllabusExplorer({ root }: SyllabusExplorerProps) {
               {getDisplayTitle(root)}
             </h2>
             <p className="text-[11px] text-zinc-400 mt-0.5">
-              {rootStats ? `${rootStats.completed} of ${rootStats.active} done` : ''} · click ▸ to
-              expand inline, click a title for focused view
+              {rootStats
+                ? `${rootStats.completed} of ${rootStats.active} done · ${rootStats.inProgress} in progress · ${rootStats.outOfSyllabus} excluded`
+                : ''}
             </p>
           </div>
           {rootStats && (
@@ -290,7 +312,17 @@ export function SyllabusExplorer({ root }: SyllabusExplorerProps) {
             </div>
           )}
         </div>
-        {rootStats && <ProgressBar value={rootStats.percentage} height="sm" />}
+        {rootStats && <ProgressBar value={rootStats.percentage} height="sm" color="auto" />}
+
+        {/* Status legend — explains the colour language */}
+        <div className="flex items-center justify-between gap-3 flex-wrap rounded-xl bg-zinc-50/80 border border-zinc-100 px-3 py-2">
+          <StatusLegend />
+          <span className="inline-flex items-center gap-1 text-[10px] text-zinc-400">
+            <Sparkles className="w-3 h-3 text-pink-400" />
+            Tap a coloured status chip to mark a topic
+          </span>
+        </div>
+
         <div className="flex items-center gap-2 flex-wrap">
           <div className="relative flex-1 min-w-[160px]">
             <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-zinc-400" />
@@ -314,21 +346,29 @@ export function SyllabusExplorer({ root }: SyllabusExplorerProps) {
             Collapse
           </button>
         </div>
+
+        {/* Colour-coded filter chips with live counts */}
         <div className="flex items-center gap-1.5 flex-wrap">
-          {FILTERS.map(f => (
-            <button
-              key={f.id}
-              onClick={() => setStatusFilter(f.id)}
-              className={
-                'px-2.5 py-1 rounded-lg text-[11px] font-medium transition-colors ' +
-                (statusFilter === f.id
-                  ? 'bg-pink-500 text-white'
-                  : 'bg-zinc-100 text-zinc-600 hover:bg-zinc-200')
-              }
-            >
-              {f.label}
-            </button>
-          ))}
+          {FILTERS.map(f => {
+            const active = statusFilter === f.id;
+            const count = filterCounts[f.id];
+            return (
+              <button
+                key={f.id}
+                onClick={() => setStatusFilter(f.id)}
+                className={
+                  'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-medium transition-colors ' +
+                  (active
+                    ? FILTER_ACTIVE[f.id]
+                    : 'bg-white border-zinc-200 text-zinc-600 hover:bg-zinc-50 hover:border-zinc-300')
+                }
+              >
+                <span className={'w-1.5 h-1.5 rounded-full ' + (active ? 'bg-white/80' : FILTER_DOT[f.id])} />
+                <span>{f.label}</span>
+                <span className={'tabular-nums ' + (active ? 'opacity-80' : 'text-zinc-400')}>{count}</span>
+              </button>
+            );
+          })}
         </div>
       </div>
 
@@ -361,17 +401,17 @@ export function SyllabusExplorer({ root }: SyllabusExplorerProps) {
                       node={node}
                       isExpanded={isOpen}
                       onToggle={toggle}
-                      showGuide={depth > 0}
+                      percent={isBranch && st ? st.percentage : undefined}
                     />
                     {isBranch && st && (
-                      <div
-                        className="flex items-center gap-2 pr-2 pb-1"
-                        style={{ paddingLeft: 34 }}
-                      >
-                        <ProgressBar value={st.percentage} height="xs" className="max-w-[120px]" />
+                      <div className="flex items-center gap-2 pr-2 pb-1.5" style={{ paddingLeft: 40 }}>
+                        <ProgressBar value={st.percentage} height="xs" color="auto" className="max-w-[140px]" />
                         <span className="text-[10px] text-zinc-400 font-medium whitespace-nowrap">
-                          {st.percentage}% · {st.completed}/{st.active}
-                          {node.children.length > 0 && ` · ${node.children.length} items`}
+                          {st.completed}/{st.active} done
+                          {st.inProgress > 0 && ` · ${st.inProgress} doing`}
+                          {st.outOfSyllabus > 0 && (
+                            <span className="text-rose-400"> · {st.outOfSyllabus} skipped</span>
+                          )}
                         </span>
                       </div>
                     )}

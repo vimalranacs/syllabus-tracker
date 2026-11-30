@@ -1,4 +1,5 @@
-﻿import type { ItemStatus } from '../../types';
+﻿import { Circle, Clock3, CheckCircle2, Ban } from 'lucide-react';
+import type { ItemStatus } from '../../types';
 
 interface StatusIconProps {
   status: ItemStatus;
@@ -9,35 +10,42 @@ interface StatusIconProps {
 
 export function StatusIcon({ status, size = 'md', interactive = false, onClick }: StatusIconProps) {
   const sizes = {
-    sm: 'w-5 h-5 text-xs',
-    md: 'w-6 h-6 text-sm',
-    lg: 'w-7 h-7 text-base',
+    sm: 'w-5 h-5',
+    md: 'w-6 h-6',
+    lg: 'w-9 h-9',
+  };
+
+  const iconSizes = {
+    sm: 'w-3 h-3',
+    md: 'w-4 h-4',
+    lg: 'w-5 h-5',
   };
 
   const configs = {
     not_started: {
-      label: '○',
-      className: 'border-2 border-zinc-300 text-zinc-400 bg-white hover:border-pink-300',
-      title: 'Not Started (Click to complete)'
+      Icon: Circle,
+      className: 'border-2 border-zinc-200 text-zinc-400 bg-white',
+      title: 'Not started',
     },
     in_progress: {
-      label: '◐',
-      className: 'border-2 border-amber-400 text-amber-500 bg-amber-50',
-      title: 'In Progress'
+      Icon: Clock3,
+      className: 'border-2 border-amber-300 text-amber-600 bg-amber-50',
+      title: 'In progress',
     },
     completed: {
-      label: '✓',
-      className: 'bg-pink-500 border-2 border-pink-500 text-white shadow-sm',
-      title: 'Completed (Click to uncheck)'
+      Icon: CheckCircle2,
+      className: 'border-2 border-emerald-500 text-white bg-emerald-500 shadow-sm',
+      title: 'Completed',
     },
     out_of_syllabus: {
-      label: '⊘',
-      className: 'border-2 border-zinc-200 text-zinc-400 bg-zinc-100',
-      title: 'Out of Syllabus'
+      Icon: Ban,
+      className: 'border-2 border-rose-300 text-rose-500 bg-rose-50',
+      title: 'Out of syllabus',
     },
   };
 
   const config = configs[status] || configs.not_started;
+  const Icon = config.Icon;
 
   return (
     <button
@@ -46,9 +54,14 @@ export function StatusIcon({ status, size = 'md', interactive = false, onClick }
       disabled={!interactive}
       title={config.title}
       aria-label={config.title}
-      className={sizes[size] + ' rounded-full flex items-center justify-center flex-shrink-0 font-medium transition-all ' + config.className + (interactive ? ' cursor-pointer' : ' cursor-default')}
+      className={
+        sizes[size] +
+        ' rounded-full flex items-center justify-center flex-shrink-0 transition-all ' +
+        config.className +
+        (interactive ? ' cursor-pointer hover:scale-105' : ' cursor-default')
+      }
     >
-      <span className="leading-none select-none">{config.label}</span>
+      <Icon className={iconSizes[size]} />
     </button>
   );
 }
