@@ -1,5 +1,5 @@
 import { Circle, Clock3, CheckCircle2, Ban } from 'lucide-react';
-import type { ItemStatus } from '../types';
+import type { ItemStatus, SyllabusNode } from '../types';
 
 export interface StatusMeta {
   label: string;
@@ -76,3 +76,20 @@ export const STATUS_ORDER: ItemStatus[] = [
   'completed',
   'out_of_syllabus',
 ];
+
+/** Markable units under a node — a leaf is itself, a branch yields all its leaves. */
+export function collectLeaves(node: SyllabusNode): SyllabusNode[] {
+  if (node.children.length === 0) return [node];
+  const leaves: SyllabusNode[] = [];
+  for (const child of node.children) {
+    for (const leaf of collectLeaves(child)) leaves.push(leaf);
+  }
+  return leaves;
+}
+
+export function countLeaves(node: SyllabusNode): number {
+  if (node.children.length === 0) return 1;
+  let total = 0;
+  for (const child of node.children) total += countLeaves(child);
+  return total;
+}

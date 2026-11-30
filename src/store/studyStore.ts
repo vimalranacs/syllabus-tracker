@@ -13,6 +13,7 @@ import type {
 } from '../types';
 import { loadSyllabusData } from '../data/syllabusLoader';
 import { normalizeSyllabus, flattenNodes } from '../data/syllabusNormalizer';
+import { collectLeaves } from '../utils/status';
 import {
   getAllProgress,
   getAllNotes,
@@ -20,6 +21,7 @@ import {
   getAllCustomTopics,
   getAllOverrides,
   updateProgress,
+  updateProgressBulk,
   updateNote,
   addRevision,
   logActivity,
@@ -61,6 +63,8 @@ interface StudyState {
   unsubscribeAll: () => void;
 
   updateItemStatus: (itemId: string, status: ItemStatus, itemTitle: string) => Promise<void>;
+  /** Applies one status to every markable unit under a node. Returns how many changed. */
+  bulkUpdateStatus: (node: SyllabusNode, status: ItemStatus) => Promise<number>;
   updateItemPriority: (itemId: string, priority: Priority) => Promise<void>;
   saveNote: (itemId: string, content: string) => Promise<void>;
   markRevised: (itemId: string, itemTitle: string) => Promise<void>;
@@ -167,6 +171,38 @@ export const useStudyStore = create<StudyState>((set, get) => ({
       itemTitle
     });
     await updateLastActive();
+  },
+
+  bulkUpdateStatus: async (node, status) => {
+    const uid = get().user?.uid;
+    if (!uid) return 0;
+    const leaves = collectLeaves(node);
+    if (leaves.length === 0) return 0;
+
+    const currentProgress = get().progress;
+    const now = new Date().toISOString();
+    const items = leaves.map(leaf => ({
+      itemId: leaf.id,
+      priority: currentProgress[leaf.id]?.priority || ('medium' as Priority),
+    }));
+
+    await updateProgressBulk(uid, items, status);
+
+    set(state => {
+      const next = { ...state.progress };
+      for (const item of items) {
+        next[item.itemId] = { itemId: item.itemId, status, priority: item.priority, updatedAt: now };
+      }
+      return { progress: next };
+    });
+
+    await logActivity(uid, {
+      type: status === 'completed' ? 'completed' : status === 'out_of_syllabus' ? 'excluded' : 'in_progress',
+      itemId: node.id,
+      itemTitle: `${node.displayTitle} (${leaves.length} topics)`,
+    });
+    await updateLastActive();
+    return leaves.length;
   },
 
   updateItemPriority: async (itemId, priority) => {

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { toast } from 'react-hot-toast';
 import {
   ArrowLeft,
   ArrowRight,
@@ -10,12 +11,12 @@ import {
   Search,
   X,
 } from 'lucide-react';
-import type { SyllabusNode } from '../../types';
+import type { ItemStatus, SyllabusNode } from '../../types';
 import { useStudyStore } from '../../store/studyStore';
 import { buildStatsMap } from '../../utils/progress';
 import { ProgressBar } from '../ui/ProgressBar';
-import { StatusMenu, StatusLegend } from '../ui/StatusMenu';
-import { STATUS_META } from '../../utils/status';
+import { StatusMenu, StatusLegend, BulkStatusMenu } from '../ui/StatusMenu';
+import { STATUS_META, countLeaves } from '../../utils/status';
 
 interface SyllabusNavigatorProps {
   root: SyllabusNode;
@@ -63,12 +64,99 @@ function routeFor(node: SyllabusNode): string {
   return '/node/' + node.id;
 }
 
+/**
+ * The smallest unit in the syllabus. Tapping the row opens the status picker
+ * right here — no page change — while the arrow opens the notes/revision page.
+ */
+function TopicRow({
+  leaf,
+  via,
+  isFirst,
+  isLast,
+}: {
+  leaf: SyllabusNode;
+  via: SyllabusNode | null;
+  isFirst: boolean;
+  isLast: boolean;
+}) {
+  const navigate = useNavigate();
+  const { progress, getDisplayTitle, updateItemStatus, user } = useStudyStore();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const isAdmin = user?.role === 'admin';
+  const status = progress[leaf.id]?.status || 'not_started';
+  const meta = STATUS_META[status];
+
+  return (
+    <div
+      onClick={() => {
+        if (!isAdmin) setMenuOpen(true);
+      }}
+      title={isAdmin ? undefined : 'Tap to mark this topic'}
+      className={
+        'group flex items-center gap-2.5 px-3 sm:px-4 py-2.5 border-l-4 transition-colors hover:bg-zinc-50/80 ' +
+        meta.row +
+        ' ' +
+        meta.accent +
+        (isFirst ? ' rounded-t-2xl' : '') +
+        (isLast ? ' rounded-b-2xl' : '') +
+        (!isFirst ? ' border-t border-t-zinc-100' : '') +
+        (isAdmin ? '' : ' cursor-pointer')
+      }
+    >
+      <span className={'w-2.5 h-2.5 rounded-full flex-shrink-0 ' + meta.dot} />
+      <div className="flex-1 min-w-0 px-1 py-0.5">
+        {via && (
+          <span className="block text-[9px] font-bold uppercase tracking-wider text-zinc-400 mb-0.5">
+            {getDisplayTitle(via)}
+          </span>
+        )}
+        <span
+          className={
+            'text-[13px] break-words ' +
+            (status === 'out_of_syllabus'
+              ? 'line-through text-zinc-400'
+              : status === 'completed'
+                ? 'text-zinc-600'
+                : 'text-zinc-700 font-medium')
+          }
+        >
+          {getDisplayTitle(leaf)}
+        </span>
+        {leaf.isStateSpecific && (
+          <span className="ml-1.5 align-middle text-[9px] font-bold bg-blue-50 text-blue-600 border border-blue-100 px-1 py-px rounded">
+            UP
+          </span>
+        )}
+      </div>
+      <StatusMenu
+        status={status}
+        open={menuOpen}
+        onOpenChange={setMenuOpen}
+        disabled={isAdmin}
+        onChange={newStatus => updateItemStatus(leaf.id, newStatus, leaf.displayTitle)}
+      />
+      <button
+        onClick={event => {
+          event.stopPropagation();
+          navigate('/topic/' + leaf.id);
+        }}
+        aria-label="Open notes and revisions"
+        title="Notes & revisions"
+        className="p-1 rounded-md text-zinc-300 hover:text-pink-600 hover:bg-white transition-colors flex-shrink-0"
+      >
+        <CornerDownRight className="w-3.5 h-3.5" />
+      </button>
+    </div>
+  );
+}
+
 export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
   const navigate = useNavigate();
   const {
     progress,
     getDisplayTitle,
     updateItemStatus,
+    bulkUpdateStatus,
     user,
     syllabusTree,
     syllabusFlat,
@@ -77,6 +165,15 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
 
   const statsMap = useMemo(() => buildStatsMap(root, progress), [root, progress]);
   const rootStats = statsMap.get(root.id);
+
+  const handleBulk = async (node: SyllabusNode, status: ItemStatus) => {
+    const changed = await bulkUpdateStatus(node, status);
+    if (changed > 0) {
+      toast.success(
+        `${changed} ${changed === 1 ? 'topic' : 'topics'} marked as ${STATUS_META[status].label.toLowerCase()}`
+      );
+    }
+  };
 
   /**
    * Split the direct children into what deserves its own browsing card and what
@@ -189,7 +286,15 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
             </div>
           )}
         </div>
-        {rootStats && <ProgressBar value={rootStats.percentage} height="md" color="auto" />}
+        <div className="flex items-center gap-3">
+          {rootStats && <ProgressBar value={rootStats.percentage} height="md" color="auto" className="flex-1" />}
+          {!isAdmin && root.children.length > 0 && (
+            <BulkStatusMenu
+              count={countLeaves(root)}
+              onApply={status => handleBulk(root, status)}
+            />
+          )}
+        </div>
       </div>
 
       {/* Dedicated subtopics panel */}
@@ -367,7 +472,7 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
                         </button>
 
                         {preview.length > 0 && (
-                          <div className="border-t border-zinc-100 bg-zinc-50/60 px-2 py-2 rounded-b-2xl space-y-0.5">
+                          <div className="border-t border-zinc-100 bg-zinc-50/60 px-2 py-2 space-y-0.5">
                             <div className="px-1.5 pb-0.5 text-[9px] font-bold uppercase tracking-wider text-zinc-400">
                               Inside
                             </div>
@@ -400,6 +505,18 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
                             )}
                           </div>
                         )}
+
+                        <div className="flex items-center justify-between gap-2 border-t border-zinc-100 px-3 py-2 rounded-b-2xl">
+                          <span className="text-[10px] text-zinc-400">
+                            {countLeaves(child)} topics inside
+                          </span>
+                          {!isAdmin && (
+                            <BulkStatusMenu
+                              count={countLeaves(child)}
+                              onApply={status => handleBulk(child, status)}
+                            />
+                          )}
+                        </div>
                       </div>
                     );
                   })}
@@ -417,73 +534,15 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
                   <StatusLegend />
                 </div>
                 <div className="rounded-2xl border border-zinc-200/90">
-                  {topicRows.map(({ leaf, via }, index) => {
-                    const status = progress[leaf.id]?.status || 'not_started';
-                    const meta = STATUS_META[status];
-                    return (
-                      <div
-                        key={leaf.id}
-                        className={
-                          'group flex items-center gap-2.5 px-3 sm:px-4 py-2.5 border-l-4 transition-colors hover:bg-zinc-50/80 ' +
-                          meta.row +
-                          ' ' +
-                          meta.accent +
-                          (index === 0 ? ' rounded-t-2xl' : '') +
-                          (index === topicRows.length - 1 ? ' rounded-b-2xl' : '') +
-                          (index > 0 ? ' border-t border-t-zinc-100' : '')
-                        }
-                      >
-                        <span className={'w-2.5 h-2.5 rounded-full flex-shrink-0 ' + meta.dot} />
-                        <button
-                          onClick={() => navigate('/topic/' + leaf.id)}
-                          title={getDisplayTitle(leaf)}
-                          className={
-                            'flex-1 min-w-0 text-left rounded px-1 py-0.5 transition-colors hover:text-pink-600 ' +
-                            (status === 'out_of_syllabus'
-                              ? 'text-zinc-400'
-                              : status === 'completed'
-                                ? 'text-zinc-600'
-                                : 'text-zinc-700')
-                          }
-                        >
-                          {via && (
-                            <span className="block text-[9px] font-bold uppercase tracking-wider text-zinc-400 mb-0.5">
-                              {getDisplayTitle(via)}
-                            </span>
-                          )}
-                          <span
-                            className={
-                              'text-[13px] break-words ' +
-                              (status === 'out_of_syllabus'
-                                ? 'line-through'
-                                : status === 'in_progress' || status === 'not_started'
-                                  ? 'font-medium'
-                                  : '')
-                            }
-                          >
-                            {getDisplayTitle(leaf)}
-                          </span>
-                          {leaf.isStateSpecific && (
-                            <span className="ml-1.5 align-middle text-[9px] font-bold bg-blue-50 text-blue-600 border border-blue-100 px-1 py-px rounded">
-                              UP
-                            </span>
-                          )}
-                        </button>
-                        <StatusMenu
-                          status={status}
-                          disabled={isAdmin}
-                          onChange={newStatus => updateItemStatus(leaf.id, newStatus, leaf.displayTitle)}
-                        />
-                        <button
-                          onClick={() => navigate('/topic/' + leaf.id)}
-                          aria-label="Open study item"
-                          className="p-1 rounded-md text-zinc-300 hover:text-pink-600 opacity-0 group-hover:opacity-100 focus:opacity-100 transition-opacity flex-shrink-0"
-                        >
-                          <CornerDownRight className="w-3.5 h-3.5" />
-                        </button>
-                      </div>
-                    );
-                  })}
+                  {topicRows.map(({ leaf, via }, index) => (
+                    <TopicRow
+                      key={leaf.id}
+                      leaf={leaf}
+                      via={via}
+                      isFirst={index === 0}
+                      isLast={index === topicRows.length - 1}
+                    />
+                  ))}
                 </div>
               </div>
             )}

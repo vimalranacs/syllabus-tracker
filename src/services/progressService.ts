@@ -66,6 +66,40 @@ export async function updateProgress(
   }, { merge: true });
 }
 
+/** Writes many statuses at once (used when a whole topic/section is marked). */
+export async function updateProgressBulk(
+  studentId: string,
+  items: { itemId: string; priority: Priority }[],
+  status: ItemStatus
+): Promise<void> {
+  if (items.length === 0) return;
+  const now = new Date().toISOString();
+
+  if (!isFirebaseConfigured) {
+    const key = 'prog_' + studentId;
+    const existing = getLocal<Record<string, ProgressEntry>>(key, {});
+    for (const item of items) {
+      existing[item.itemId] = { itemId: item.itemId, status, priority: item.priority, updatedAt: now };
+    }
+    setLocal(key, existing);
+    return;
+  }
+
+  // Firestore allows 500 writes per batch — chunk to stay well inside the limit.
+  const CHUNK = 400;
+  for (let start = 0; start < items.length; start += CHUNK) {
+    const batch = writeBatch(db);
+    for (const item of items.slice(start, start + CHUNK)) {
+      batch.set(
+        doc(db, 'students', studentId, 'progress', item.itemId),
+        { itemId: item.itemId, status, priority: item.priority, updatedAt: serverTimestamp() },
+        { merge: true }
+      );
+    }
+    await batch.commit();
+  }
+}
+
 export async function getAllProgress(studentId: string): Promise<Record<string, ProgressEntry>> {
   if (!isFirebaseConfigured) {
     return getLocal<Record<string, ProgressEntry>>('prog_' + studentId, {});
