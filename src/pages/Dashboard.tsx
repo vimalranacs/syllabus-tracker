@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
 import { calculateNodeStats, calculateOverallStats } from '../utils/progress';

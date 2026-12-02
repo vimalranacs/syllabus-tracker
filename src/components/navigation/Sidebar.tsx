@@ -73,10 +73,10 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
       ]
     },
     {
-      title: "ADMIN",
+      title: "INSIGHTS",
       items: [
-        { to: "/admin", label: "Overview", icon: Shield },
-        { to: "/admin/mocks", label: "Mock Performance", icon: ClipboardList },
+        { to: "/insights", label: "Overview", icon: Shield },
+        { to: "/insights/mocks", label: "Mock Performance", icon: ClipboardList },
       ]
     }
   ];

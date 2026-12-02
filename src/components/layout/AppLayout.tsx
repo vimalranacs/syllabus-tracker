@@ -1,7 +1,6 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Outlet, Navigate } from 'react-router-dom';
 import { useStudyStore } from '../../store/studyStore';
-import { isAccessGranted } from '../../services/authService';
 import { Sidebar } from '../navigation/Sidebar';
 import { MobileNav } from '../navigation/MobileNav';
 import { Toaster } from 'react-hot-toast';
@@ -27,7 +26,7 @@ export function AppLayout() {
     );
   }
 
-  if (!isAccessGranted() || !user) {
+  if (!user) {
     return <Navigate to="/login" replace />;
   }
 

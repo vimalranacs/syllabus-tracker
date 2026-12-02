@@ -1,4 +1,4 @@
-﻿export type ItemStatus = 'not_started' | 'in_progress' | 'completed' | 'out_of_syllabus';
+export type ItemStatus = 'not_started' | 'in_progress' | 'completed' | 'out_of_syllabus';
 export type UserRole = 'student' | 'admin';
 export type Priority = 'low' | 'medium' | 'high';
 

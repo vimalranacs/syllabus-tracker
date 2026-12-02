@@ -11,7 +11,6 @@ import {
 import { loadMock, formatDuration } from '../mocks/registry';
 import { getMockAttempt, updateMockAttemptFlags } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
-import { getActiveStudentId } from '../services/authService';
 import { formatDate } from '../utils/dates';
 import { Modal } from '../components/ui/Modal';
 import type { MockAttempt, MockDefinition, QuestionFilter, FlagReason } from '../mocks/types';
@@ -35,7 +34,7 @@ export default function MockResultPage() {
   const { mockId, attemptId } = useParams();
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || getActiveStudentId();
+  const uid = user?.uid;
 
   const [def, setDef] = useState<MockDefinition | null>(null);
   const [attempt, setAttempt] = useState<MockAttempt | null>(null);
@@ -48,7 +47,7 @@ export default function MockResultPage() {
     let cancelled = false;
     (async () => {
       const [a, loadedDef] = await Promise.all([
-        attemptId ? getMockAttempt(uid, attemptId) : Promise.resolve(null),
+        uid && attemptId ? getMockAttempt(uid, attemptId) : Promise.resolve(null),
         mockId ? loadMock(mockId) : Promise.resolve(null),
       ]);
       if (!cancelled) {
@@ -84,7 +83,7 @@ export default function MockResultPage() {
   }, [def, attempt, filter, flaggedSet]);
 
   const toggleFlag = async (questionId: string, reason?: string) => {
-    if (!attempt || !attemptId) return;
+    if (!attempt || !attemptId || !uid) return;
     const next = new Set(flaggedSet);
     const reasons = { ...(attempt.flagReasons || {}) };
     if (next.has(questionId)) {

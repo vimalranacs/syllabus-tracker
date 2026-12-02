@@ -12,6 +12,16 @@ dist
 dist-ssr
 *.local
 
+# Environment and local privileged files
+.env
+.env.*
+!.env.example
+netlify.env
+*service-account*.json
+scripts/*.local.json
+.firebase/
+firebase-debug.log*
+
 # Generated at dev/build time from src/data/mocks/*.json
 public/mocks/
 

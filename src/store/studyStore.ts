@@ -1,4 +1,4 @@
-﻿import { create } from 'zustand';
+import { create } from 'zustand';
 import type {
   SyllabusNode,
   ProgressEntry,
@@ -32,7 +32,7 @@ import {
   addCustomTopic as addCustomTopicService,
   deleteCustomTopic as deleteCustomTopicService
 } from '../services/progressService';
-import { updateLastActive, revokeAccess } from '../services/authService';
+import { updateLastActive, signOutUser } from '../services/authService';
 import type { Unsubscribe } from 'firebase/firestore';
 
 interface StudyState {
@@ -97,7 +97,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
 
   logout: () => {
     get().unsubscribeAll();
-    revokeAccess();
+    void signOutUser();
     set({
       user: null,
       progress: {},

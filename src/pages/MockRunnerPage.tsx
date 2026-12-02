@@ -13,7 +13,6 @@ import { loadMock, formatDuration } from '../mocks/registry';
 import { gradeAttempt } from '../mocks/mockUtils';
 import { saveMockAttempt } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
-import { getActiveStudentId } from '../services/authService';
 import { Modal } from '../components/ui/Modal';
 import type { FlagReason, MockDefinition } from '../mocks/types';
 
@@ -28,7 +27,7 @@ export default function MockRunnerPage() {
   const { mockId } = useParams();
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || getActiveStudentId();
+  const uid = user?.uid;
 
   const [def, setDef] = useState<MockDefinition | null>(null);
   const [defLoading, setDefLoading] = useState(true);
@@ -82,7 +81,7 @@ export default function MockRunnerPage() {
   }, [started, def]);
 
   const doSubmit = async () => {
-    if (!def || submittedRef.current || submitting) return;
+    if (!def || !uid || submittedRef.current || submitting) return;
     submittedRef.current = true;
     setSubmitting(true);
     try {

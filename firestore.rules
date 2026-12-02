@@ -1,12 +1,32 @@
-﻿rules_version = '2';
+rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Allow users to read and update their progress records
-    match /users/{userId} {
-      allow read, write: if request.auth != null;
-    }
-    match /students/{studentId}/{document=**} {
-      allow read, write: if request.auth != null;
+    function isOwner(uid) { return request.auth != null && request.auth.uid == uid; }
+    function okStatus(s)  { return s in ['not_started','in_progress','completed','out_of_syllabus']; }
+    function okPriority(p){ return p in ['low','medium','high']; }
+
+    match /users/{uid} { allow read, write: if isOwner(uid); }
+
+    match /students/{uid} {
+      match /progress/{itemId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.status is string && okStatus(request.resource.data.status)
+          && request.resource.data.get('priority', 'medium') is string
+          && okPriority(request.resource.data.get('priority', 'medium'));
+      }
+      match /notes/{itemId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.content is string
+          && request.resource.data.content.size() <= 20000;
+      }
+      match /revisions/{itemId}  { allow read, write: if isOwner(uid); }
+      match /activity/{id}       { allow read, write: if isOwner(uid); }
+      match /customSyllabus/{id} { allow read, write: if isOwner(uid); }
+      match /overrides/{itemId}  { allow read, write: if isOwner(uid); }
+      match /mockAttempts/{id}   { allow read, write: if isOwner(uid); }
+      match /settings/{id}       { allow read, write: if isOwner(uid); }
     }
   }
 }
