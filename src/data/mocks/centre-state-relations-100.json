@@ -1,0 +1,2421 @@
+{
+  "mockId": "centre-state-relations-100",
+  "title": "Centre-State Relations",
+  "category": "Indian Polity",
+  "description": "100 MCQs (40 easy, 40 moderate, 20 hard) on Centre-State Relations: legislative, administrative and financial relations, Sarkaria and Punchhi Commissions, GST Council, inter-State councils and landmark cases, with source-provided explanations where available.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "centre-state-relations",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "CSR-Q1",
+      "question": "Legislative and administrative relations between the Union and States are in which Part?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Part X"
+        },
+        {
+          "id": "b",
+          "text": "Part XI"
+        },
+        {
+          "id": "c",
+          "text": "Part XII"
+        },
+        {
+          "id": "d",
+          "text": "Part XIII"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Part XI covers Arts 245–263. Financial relations are in Part XII."
+    },
+    {
+      "id": "CSR-Q2",
+      "question": "Which Articles deal with legislative relations?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Articles 245–255"
+        },
+        {
+          "id": "b",
+          "text": "Articles 256–263"
+        },
+        {
+          "id": "c",
+          "text": "Articles 264–267"
+        },
+        {
+          "id": "d",
+          "text": "Articles 268–293"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q3",
+      "question": "Which Articles deal with administrative relations?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Articles 245–255"
+        },
+        {
+          "id": "b",
+          "text": "Articles 264–267"
+        },
+        {
+          "id": "c",
+          "text": "Articles 256–263"
+        },
+        {
+          "id": "d",
+          "text": "Articles 301–307"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q4",
+      "question": "Which Articles deal with the distribution of revenues between Union and States?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Articles 245–255"
+        },
+        {
+          "id": "b",
+          "text": "Articles 256–263"
+        },
+        {
+          "id": "c",
+          "text": "Articles 301–307"
+        },
+        {
+          "id": "d",
+          "text": "Articles 268–293"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q5",
+      "question": "The division of legislative subjects is given in which Schedule?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fifth"
+        },
+        {
+          "id": "b",
+          "text": "Sixth"
+        },
+        {
+          "id": "c",
+          "text": "Seventh"
+        },
+        {
+          "id": "d",
+          "text": "Eighth"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q6",
+      "question": "How many Lists does the Seventh Schedule contain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three (Union, State, Concurrent)"
+        },
+        {
+          "id": "b",
+          "text": "Two"
+        },
+        {
+          "id": "c",
+          "text": "Four"
+        },
+        {
+          "id": "d",
+          "text": "Five"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q7",
+      "question": "Defence of India falls in the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "State List"
+        },
+        {
+          "id": "b",
+          "text": "Concurrent List"
+        },
+        {
+          "id": "c",
+          "text": "Union List"
+        },
+        {
+          "id": "d",
+          "text": "Residuary List"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q8",
+      "question": "Public order falls in the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union List"
+        },
+        {
+          "id": "b",
+          "text": "State List"
+        },
+        {
+          "id": "c",
+          "text": "Concurrent List"
+        },
+        {
+          "id": "d",
+          "text": "None of these"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q9",
+      "question": "Education is at present in the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union List"
+        },
+        {
+          "id": "b",
+          "text": "State List"
+        },
+        {
+          "id": "c",
+          "text": "Residuary subjects"
+        },
+        {
+          "id": "d",
+          "text": "Concurrent List"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q10",
+      "question": "Residuary powers of legislation are vested in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parliament"
+        },
+        {
+          "id": "b",
+          "text": "State Legislatures"
+        },
+        {
+          "id": "c",
+          "text": "President alone"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q11",
+      "question": "Residuary powers are dealt with in which Article?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 246"
+        },
+        {
+          "id": "b",
+          "text": "Article 248"
+        },
+        {
+          "id": "c",
+          "text": "Article 249"
+        },
+        {
+          "id": "d",
+          "text": "Article 250"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q12",
+      "question": "On Concurrent List subjects, who can make laws?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parliament only"
+        },
+        {
+          "id": "b",
+          "text": "State Legislatures only"
+        },
+        {
+          "id": "c",
+          "text": "Both Parliament and State Legislatures"
+        },
+        {
+          "id": "d",
+          "text": "President only"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q13",
+      "question": "Article 356 deals with:",
+      "options": [
+        {
+          "id": "a",
+          "text": "National Emergency"
+        },
+        {
+          "id": "b",
+          "text": "Financial Emergency"
+        },
+        {
+          "id": "c",
+          "text": "Governor's discretion"
+        },
+        {
+          "id": "d",
+          "text": "Failure of constitutional machinery in a State (President's Rule)"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q14",
+      "question": "Financial Emergency is provided in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 352"
+        },
+        {
+          "id": "b",
+          "text": "Article 356"
+        },
+        {
+          "id": "c",
+          "text": "Article 360"
+        },
+        {
+          "id": "d",
+          "text": "Article 365"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q15",
+      "question": "The Finance Commission is constituted under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 275"
+        },
+        {
+          "id": "b",
+          "text": "Article 280"
+        },
+        {
+          "id": "c",
+          "text": "Article 282"
+        },
+        {
+          "id": "d",
+          "text": "Article 292"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q16",
+      "question": "The Finance Commission is constituted every:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Five years"
+        },
+        {
+          "id": "b",
+          "text": "Three years"
+        },
+        {
+          "id": "c",
+          "text": "Four years"
+        },
+        {
+          "id": "d",
+          "text": "Ten years"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q17",
+      "question": "The Finance Commission is appointed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Finance Minister"
+        },
+        {
+          "id": "c",
+          "text": "President"
+        },
+        {
+          "id": "d",
+          "text": "CAG"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q18",
+      "question": "The Inter-State Council is provided for in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 260"
+        },
+        {
+          "id": "b",
+          "text": "Article 261"
+        },
+        {
+          "id": "c",
+          "text": "Article 262"
+        },
+        {
+          "id": "d",
+          "text": "Article 263"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q19",
+      "question": "Adjudication of inter-State river water disputes is provided in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 262"
+        },
+        {
+          "id": "b",
+          "text": "Article 263"
+        },
+        {
+          "id": "c",
+          "text": "Article 264"
+        },
+        {
+          "id": "d",
+          "text": "Article 261"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q20",
+      "question": "The Sarkaria Commission on Centre-State relations was set up in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1978"
+        },
+        {
+          "id": "b",
+          "text": "1983"
+        },
+        {
+          "id": "c",
+          "text": "1988"
+        },
+        {
+          "id": "d",
+          "text": "1990"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q21",
+      "question": "Who headed the Commission on Centre-State Relations set up in 1983?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P.V. Rajamannar"
+        },
+        {
+          "id": "b",
+          "text": "M.M. Punchhi"
+        },
+        {
+          "id": "c",
+          "text": "R.S. Sarkaria"
+        },
+        {
+          "id": "d",
+          "text": "M.C. Setalvad"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q22",
+      "question": "The Punchhi Commission on Centre-State Relations was set up in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "2000"
+        },
+        {
+          "id": "b",
+          "text": "2003"
+        },
+        {
+          "id": "c",
+          "text": "2007"
+        },
+        {
+          "id": "d",
+          "text": "2010"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q23",
+      "question": "The Governor of a State is appointed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Chief Minister"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of the High Court"
+        },
+        {
+          "id": "d",
+          "text": "President"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q24",
+      "question": "The normal term of a Governor is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 years"
+        },
+        {
+          "id": "b",
+          "text": "5 years (subject to the President's pleasure)"
+        },
+        {
+          "id": "c",
+          "text": "6 years"
+        },
+        {
+          "id": "d",
+          "text": "Till the age of 65"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q25",
+      "question": "Which Article casts a duty on the Union to protect States against external aggression and internal disturbance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 355"
+        },
+        {
+          "id": "b",
+          "text": "Article 356"
+        },
+        {
+          "id": "c",
+          "text": "Article 352"
+        },
+        {
+          "id": "d",
+          "text": "Article 360"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q26",
+      "question": "All India Services are provided for in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 308"
+        },
+        {
+          "id": "b",
+          "text": "Article 309"
+        },
+        {
+          "id": "c",
+          "text": "Article 312"
+        },
+        {
+          "id": "d",
+          "text": "Article 315"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q27",
+      "question": "Which of the following is an All India Service?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Indian Administrative Service"
+        },
+        {
+          "id": "b",
+          "text": "Indian Revenue Service"
+        },
+        {
+          "id": "c",
+          "text": "Indian Postal Service"
+        },
+        {
+          "id": "d",
+          "text": "Indian Audit and Accounts Service"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q28",
+      "question": "The GST Council is provided for in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 246A"
+        },
+        {
+          "id": "b",
+          "text": "Article 279A"
+        },
+        {
+          "id": "c",
+          "text": "Article 269A"
+        },
+        {
+          "id": "d",
+          "text": "Article 270"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q29",
+      "question": "The GST Council is chaired by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Vice-Chairperson of NITI Aayog"
+        },
+        {
+          "id": "d",
+          "text": "Union Finance Minister"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q30",
+      "question": "GST was rolled out in India on:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 July 2017"
+        },
+        {
+          "id": "b",
+          "text": "1 April 2017"
+        },
+        {
+          "id": "c",
+          "text": "1 January 2018"
+        },
+        {
+          "id": "d",
+          "text": "26 January 2017"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q31",
+      "question": "GST was introduced by which Constitutional Amendment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "99th"
+        },
+        {
+          "id": "b",
+          "text": "100th"
+        },
+        {
+          "id": "c",
+          "text": "101st"
+        },
+        {
+          "id": "d",
+          "text": "102nd"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q32",
+      "question": "NITI Aayog replaced the Planning Commission in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "2014"
+        },
+        {
+          "id": "b",
+          "text": "2015"
+        },
+        {
+          "id": "c",
+          "text": "2016"
+        },
+        {
+          "id": "d",
+          "text": "2012"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q33",
+      "question": "The Chairperson of NITI Aayog is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Finance Minister"
+        },
+        {
+          "id": "c",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "Home Minister"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q34",
+      "question": "Zonal Councils were established by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Constitution"
+        },
+        {
+          "id": "b",
+          "text": "The 7th Amendment"
+        },
+        {
+          "id": "c",
+          "text": "A Presidential Order"
+        },
+        {
+          "id": "d",
+          "text": "The States Reorganisation Act, 1956"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q35",
+      "question": "How many Zonal Councils are there (excluding the North-Eastern Council)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Four"
+        },
+        {
+          "id": "b",
+          "text": "Five"
+        },
+        {
+          "id": "c",
+          "text": "Six"
+        },
+        {
+          "id": "d",
+          "text": "Seven"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q36",
+      "question": "Zonal Councils are chaired by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union Home Minister"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "President"
+        },
+        {
+          "id": "d",
+          "text": "Chief Minister of the largest State in the zone"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q37",
+      "question": "K.C. Wheare described the Indian Constitution as:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Purely federal"
+        },
+        {
+          "id": "b",
+          "text": "Unitary"
+        },
+        {
+          "id": "c",
+          "text": "Quasi-federal"
+        },
+        {
+          "id": "d",
+          "text": "Confederal"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q38",
+      "question": "Which of these is a unitary feature of the Constitution?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Written Constitution"
+        },
+        {
+          "id": "b",
+          "text": "Division of powers"
+        },
+        {
+          "id": "c",
+          "text": "Single citizenship"
+        },
+        {
+          "id": "d",
+          "text": "Rigid Constitution"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q39",
+      "question": "Statutory grants-in-aid to needy States are given under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 268"
+        },
+        {
+          "id": "b",
+          "text": "Article 275"
+        },
+        {
+          "id": "c",
+          "text": "Article 280"
+        },
+        {
+          "id": "d",
+          "text": "Article 293"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q40",
+      "question": "Under Article 293, a State can borrow:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Within India only"
+        },
+        {
+          "id": "b",
+          "text": "From abroad freely"
+        },
+        {
+          "id": "c",
+          "text": "Only from the Union"
+        },
+        {
+          "id": "d",
+          "text": "From the IMF directly"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy"
+    },
+    {
+      "id": "CSR-Q41",
+      "question": "Under Article 249, Parliament can legislate on a State List subject in the national interest if:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both Houses pass a simple majority resolution"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha passes a resolution by two-thirds of members present and voting"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha passes a resolution by two-thirds majority"
+        },
+        {
+          "id": "d",
+          "text": "Rajya Sabha passes it by an absolute majority"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q42",
+      "question": "A Rajya Sabha resolution under Article 249 remains in force for a maximum of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Six months"
+        },
+        {
+          "id": "b",
+          "text": "Two years"
+        },
+        {
+          "id": "c",
+          "text": "One year (renewable)"
+        },
+        {
+          "id": "d",
+          "text": "Till the Lok Sabha is dissolved"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q43",
+      "question": "A law made under Article 249 ceases to have effect after the resolution lapses, within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Six months"
+        },
+        {
+          "id": "b",
+          "text": "One year"
+        },
+        {
+          "id": "c",
+          "text": "Immediately"
+        },
+        {
+          "id": "d",
+          "text": "Three months"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q44",
+      "question": "Under Article 250, Parliament can legislate on State List subjects:",
+      "options": [
+        {
+          "id": "a",
+          "text": "During a Financial Emergency"
+        },
+        {
+          "id": "b",
+          "text": "During President's Rule"
+        },
+        {
+          "id": "c",
+          "text": "In any session"
+        },
+        {
+          "id": "d",
+          "text": "While a Proclamation of Emergency is in operation"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q45",
+      "question": "Article 252 empowers Parliament to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Implement international treaties"
+        },
+        {
+          "id": "b",
+          "text": "Legislate for two or more States with their consent"
+        },
+        {
+          "id": "c",
+          "text": "Legislate during an Emergency"
+        },
+        {
+          "id": "d",
+          "text": "Settle inter-State water disputes"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q46",
+      "question": "Which Article lets Parliament legislate on any subject, including State List subjects, to implement international agreements?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 249"
+        },
+        {
+          "id": "b",
+          "text": "Article 250"
+        },
+        {
+          "id": "c",
+          "text": "Article 253"
+        },
+        {
+          "id": "d",
+          "text": "Article 252"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q47",
+      "question": "In a conflict between Union and State laws on a Concurrent subject, which ordinarily prevails?",
+      "options": [
+        {
+          "id": "a",
+          "text": "State law"
+        },
+        {
+          "id": "b",
+          "text": "The law passed earlier"
+        },
+        {
+          "id": "c",
+          "text": "The law decided by the Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "Union law"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q48",
+      "question": "Which subject was transferred from the State List to the Concurrent List by the 42nd Amendment, 1976?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Police"
+        },
+        {
+          "id": "b",
+          "text": "Education"
+        },
+        {
+          "id": "c",
+          "text": "Agriculture"
+        },
+        {
+          "id": "d",
+          "text": "Public health"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q49",
+      "question": "How many subjects did the 42nd Amendment transfer from the State List to the Concurrent List?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three"
+        },
+        {
+          "id": "b",
+          "text": "Four"
+        },
+        {
+          "id": "c",
+          "text": "Five"
+        },
+        {
+          "id": "d",
+          "text": "Six"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Education, forests, weights and measures, protection of wild animals and birds, administration of justice."
+    },
+    {
+      "id": "CSR-Q50",
+      "question": "How many subjects did the Union List originally contain in 1950?",
+      "options": [
+        {
+          "id": "a",
+          "text": "66"
+        },
+        {
+          "id": "b",
+          "text": "97"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The original counts were Union 97, State 66, Concurrent 47. Current counts vary by source; Laxmikanth gives 98/59/52."
+    },
+    {
+      "id": "CSR-Q51",
+      "question": "How many subjects does the Concurrent List contain at present?",
+      "options": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "66"
+        },
+        {
+          "id": "c",
+          "text": "52"
+        },
+        {
+          "id": "d",
+          "text": "59"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q52",
+      "question": "The Inter-State Council was set up in 1990 on the recommendation of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajamannar Committee"
+        },
+        {
+          "id": "b",
+          "text": "Punchhi Commission"
+        },
+        {
+          "id": "c",
+          "text": "Administrative Reforms Commission"
+        },
+        {
+          "id": "d",
+          "text": "Sarkaria Commission"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q53",
+      "question": "The Inter-State Council is chaired by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Union Home Minister"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q54",
+      "question": "The Standing Committee of the Inter-State Council is chaired by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Union Home Minister"
+        },
+        {
+          "id": "c",
+          "text": "Union Finance Minister"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q55",
+      "question": "The Inter-State Council was established by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "An Act of Parliament"
+        },
+        {
+          "id": "b",
+          "text": "A Constitutional Amendment"
+        },
+        {
+          "id": "c",
+          "text": "A Presidential Order under Article 263"
+        },
+        {
+          "id": "d",
+          "text": "A Supreme Court order"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q56",
+      "question": "The Rajamannar Committee (1969) on Centre-State relations was appointed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tamil Nadu Government"
+        },
+        {
+          "id": "b",
+          "text": "Central Government"
+        },
+        {
+          "id": "c",
+          "text": "President of India"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q57",
+      "question": "Who was the first chairman of the Administrative Reforms Commission (1966)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K. Hanumanthaiya"
+        },
+        {
+          "id": "b",
+          "text": "M.C. Setalvad"
+        },
+        {
+          "id": "c",
+          "text": "K. Santhanam"
+        },
+        {
+          "id": "d",
+          "text": "Morarji Desai"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q58",
+      "question": "The ARC Study Team on Centre-State Relations was headed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "K. Santhanam"
+        },
+        {
+          "id": "b",
+          "text": "M.C. Setalvad"
+        },
+        {
+          "id": "c",
+          "text": "P.V. Rajamannar"
+        },
+        {
+          "id": "d",
+          "text": "M.M. Punchhi"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q59",
+      "question": "The Sarkaria Commission submitted its report in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1985"
+        },
+        {
+          "id": "b",
+          "text": "1986"
+        },
+        {
+          "id": "c",
+          "text": "1988"
+        },
+        {
+          "id": "d",
+          "text": "1990"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q60",
+      "question": "The Sarkaria Commission made how many recommendations?",
+      "options": [
+        {
+          "id": "a",
+          "text": "247"
+        },
+        {
+          "id": "b",
+          "text": "180"
+        },
+        {
+          "id": "c",
+          "text": "310"
+        },
+        {
+          "id": "d",
+          "text": "215"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q61",
+      "question": "The Punchhi Commission submitted its report in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "2008"
+        },
+        {
+          "id": "b",
+          "text": "2010"
+        },
+        {
+          "id": "c",
+          "text": "2007"
+        },
+        {
+          "id": "d",
+          "text": "2012"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q62",
+      "question": "The Sarkaria Commission recommended that Article 356 be used:",
+      "options": [
+        {
+          "id": "a",
+          "text": "As a first resort"
+        },
+        {
+          "id": "b",
+          "text": "Routinely"
+        },
+        {
+          "id": "c",
+          "text": "Never"
+        },
+        {
+          "id": "d",
+          "text": "Very sparingly, as a last resort"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q63",
+      "question": "President's Rule under Article 356 was first imposed in which State?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kerala"
+        },
+        {
+          "id": "b",
+          "text": "Bihar"
+        },
+        {
+          "id": "c",
+          "text": "Punjab (1951)"
+        },
+        {
+          "id": "d",
+          "text": "Haryana"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q64",
+      "question": "A proclamation under Article 356 must be approved by Parliament within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two months"
+        },
+        {
+          "id": "b",
+          "text": "One month"
+        },
+        {
+          "id": "c",
+          "text": "Six months"
+        },
+        {
+          "id": "d",
+          "text": "Three months"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q65",
+      "question": "The maximum duration of President's Rule is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One year"
+        },
+        {
+          "id": "b",
+          "text": "Three years"
+        },
+        {
+          "id": "c",
+          "text": "Six months"
+        },
+        {
+          "id": "d",
+          "text": "Five years"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q66",
+      "question": "Extension of President's Rule beyond one year requires:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supreme Court approval"
+        },
+        {
+          "id": "b",
+          "text": "A two-thirds majority in the Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "A National Emergency in force plus an Election Commission certificate that elections cannot be held"
+        },
+        {
+          "id": "d",
+          "text": "The Governor's report"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q67",
+      "question": "The Governor reserves a Bill for the President's consideration under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 163"
+        },
+        {
+          "id": "b",
+          "text": "Article 164"
+        },
+        {
+          "id": "c",
+          "text": "Article 213"
+        },
+        {
+          "id": "d",
+          "text": "Article 200"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q68",
+      "question": "Article 257 empowers the Union to give directions to States regarding:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Communications of national or military importance and protection of railways"
+        },
+        {
+          "id": "b",
+          "text": "Police reforms"
+        },
+        {
+          "id": "c",
+          "text": "Taxation"
+        },
+        {
+          "id": "d",
+          "text": "Elections"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q69",
+      "question": "The 7th Amendment (1956) inserted which Article, allowing a State to entrust its functions to the Union?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 258"
+        },
+        {
+          "id": "b",
+          "text": "Article 258A"
+        },
+        {
+          "id": "c",
+          "text": "Article 259"
+        },
+        {
+          "id": "d",
+          "text": "Article 260"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q70",
+      "question": "\"Full faith and credit\" to public acts, records and judicial proceedings of the Union and every State is in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 258"
+        },
+        {
+          "id": "b",
+          "text": "Article 259"
+        },
+        {
+          "id": "c",
+          "text": "Article 260"
+        },
+        {
+          "id": "d",
+          "text": "Article 261"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q71",
+      "question": "Which of these is levied by the Union but collected and appropriated by States (Article 268)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Corporation tax"
+        },
+        {
+          "id": "b",
+          "text": "Customs duty"
+        },
+        {
+          "id": "c",
+          "text": "Stamp duties on bills of exchange etc."
+        },
+        {
+          "id": "d",
+          "text": "Service tax"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "The service tax provision (Art 268A) was repealed by the 101st Amendment."
+    },
+    {
+      "id": "CSR-Q72",
+      "question": "Article 270 deals with:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Taxes levied and wholly assigned to States"
+        },
+        {
+          "id": "b",
+          "text": "Taxes levied and collected by the Union and distributed between Union and States"
+        },
+        {
+          "id": "c",
+          "text": "Taxes levied by States"
+        },
+        {
+          "id": "d",
+          "text": "Surcharges for Union purposes"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q73",
+      "question": "Proceeds of a surcharge under Article 271 belong to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shared equally with States"
+        },
+        {
+          "id": "b",
+          "text": "States exclusively"
+        },
+        {
+          "id": "c",
+          "text": "Local bodies"
+        },
+        {
+          "id": "d",
+          "text": "The Union exclusively"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q74",
+      "question": "The 14th Finance Commission recommended what share of the divisible pool for States?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32%"
+        },
+        {
+          "id": "b",
+          "text": "42%"
+        },
+        {
+          "id": "c",
+          "text": "40%"
+        },
+        {
+          "id": "d",
+          "text": "50%"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q75",
+      "question": "The 15th Finance Commission was headed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y.V. Reddy"
+        },
+        {
+          "id": "b",
+          "text": "Vijay Kelkar"
+        },
+        {
+          "id": "c",
+          "text": "N.K. Singh"
+        },
+        {
+          "id": "d",
+          "text": "C. Rangarajan"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q76",
+      "question": "The 15th Finance Commission recommended a States' share of (2021–26):",
+      "options": [
+        {
+          "id": "a",
+          "text": "41%"
+        },
+        {
+          "id": "b",
+          "text": "42%"
+        },
+        {
+          "id": "c",
+          "text": "45%"
+        },
+        {
+          "id": "d",
+          "text": "40%"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q77",
+      "question": "Grants-in-aid to States in need of assistance are paid under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 282"
+        },
+        {
+          "id": "b",
+          "text": "Article 280"
+        },
+        {
+          "id": "c",
+          "text": "Article 293"
+        },
+        {
+          "id": "d",
+          "text": "Article 275"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q78",
+      "question": "Discretionary grants by the Union or a State for any public purpose are authorised by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 275"
+        },
+        {
+          "id": "b",
+          "text": "Article 282"
+        },
+        {
+          "id": "c",
+          "text": "Article 273"
+        },
+        {
+          "id": "d",
+          "text": "Article 266"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q79",
+      "question": "Under Article 276, the maximum tax on professions, trades, callings and employments is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "₹1,000 per person per year"
+        },
+        {
+          "id": "b",
+          "text": "₹5,000"
+        },
+        {
+          "id": "c",
+          "text": "₹2,500"
+        },
+        {
+          "id": "d",
+          "text": "₹10,000"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q80",
+      "question": "Article 273 provides grants in lieu of export duty on jute to which States?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assam, Bihar, Odisha, West Bengal"
+        },
+        {
+          "id": "b",
+          "text": "Gujarat, Maharashtra, Punjab, Haryana"
+        },
+        {
+          "id": "c",
+          "text": "Uttar Pradesh, Bihar, Jharkhand, Odisha"
+        },
+        {
+          "id": "d",
+          "text": "Kerala, Tamil Nadu, Karnataka, Andhra Pradesh"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate"
+    },
+    {
+      "id": "CSR-Q81",
+      "question": "Consider the following statements: 1. Article 249 requires a Rajya Sabha resolution. 2. Under Article 250, Parliament's power operates only while a Proclamation of Emergency is in operation. 3. During such an Emergency, State Legislatures lose the power to legislate on State List subjects. 4. Under Article 251, the Union law prevails over the State law in case of inconsistency. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 3 is wrong. State legislatures keep their power; Parliament gets a concurrent power."
+    },
+    {
+      "id": "CSR-Q82",
+      "question": "Assertion (A): A law implementing an international treaty can be made by Parliament on a State List subject without a Rajya Sabha resolution. Reason (R): Article 253 operates \"notwithstanding\" the normal distribution of legislative powers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both A and R are true; R correctly explains A"
+        },
+        {
+          "id": "b",
+          "text": "Both are true; R does not explain A"
+        },
+        {
+          "id": "c",
+          "text": "A is true; R is false"
+        },
+        {
+          "id": "d",
+          "text": "A is false; R is true"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q83",
+      "question": "Match the body or document with its recommendation: A. Rajamannar Committee — 1. Centre confined to defence, foreign affairs, communications, currency; B. Sarkaria Commission — 2. Permanent Inter-State Council; C. Punchhi Commission — 3. \"Localised emergency\" and Governor's removal by State Legislature impeachment; D. Anandpur Sahib Resolution — 4. Abolition of Art 356 and All India Services",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3, D-4"
+        },
+        {
+          "id": "b",
+          "text": "A-4, B-3, C-2, D-1"
+        },
+        {
+          "id": "c",
+          "text": "A-4, B-2, C-3, D-1"
+        },
+        {
+          "id": "d",
+          "text": "A-2, B-4, C-1, D-3"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q84",
+      "question": "In S.R. Bommai v. Union of India (1994), the Supreme Court held that: 1. Federalism is part of the basic structure. 2. A proclamation under Article 356 is subject to judicial review. 3. The majority of a State government must be tested on the floor of the House. 4. Secularism is part of the basic structure. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "c",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q85",
+      "question": "In Mohit Minerals v. Union of India (2022), the Supreme Court held that GST Council recommendations are:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Binding on the Union only"
+        },
+        {
+          "id": "b",
+          "text": "Binding on the States only"
+        },
+        {
+          "id": "c",
+          "text": "Of persuasive value, not binding"
+        },
+        {
+          "id": "d",
+          "text": "Binding on both Union and States"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q86",
+      "question": "Consider the following statements on GST: 1. Article 246A empowers both Parliament and State Legislatures to make laws on GST. 2. Parliament has exclusive power over GST on inter-State supply. 3. The Centre has one-third weightage of votes in the GST Council. 4. Alcohol for human consumption is subject to GST. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3 only"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q87",
+      "question": "In which case did the Supreme Court observe that the Indian Constitution is not truly federal and that the Union is strong in structure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kesavananda Bharati v. State of Kerala"
+        },
+        {
+          "id": "b",
+          "text": "S.R. Bommai v. Union of India"
+        },
+        {
+          "id": "c",
+          "text": "State of West Bengal v. Union of India (1963)"
+        },
+        {
+          "id": "d",
+          "text": "Rameshwar Prasad v. Union of India"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q88",
+      "question": "The dissolution of the Bihar Assembly in 2005 was declared unconstitutional in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rameshwar Prasad v. Union of India (2006)"
+        },
+        {
+          "id": "b",
+          "text": "S.R. Bommai v. Union of India"
+        },
+        {
+          "id": "c",
+          "text": "State of Rajasthan v. Union of India"
+        },
+        {
+          "id": "d",
+          "text": "Minerva Mills v. Union of India"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q89",
+      "question": "Which case upheld the Union's dissolution of several State Assemblies after the 1977 Lok Sabha elections?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S.R. Bommai v. Union of India"
+        },
+        {
+          "id": "b",
+          "text": "Rameshwar Prasad v. Union of India"
+        },
+        {
+          "id": "c",
+          "text": "State of Rajasthan v. Union of India (1977)"
+        },
+        {
+          "id": "d",
+          "text": "Maneka Gandhi v. Union of India"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q90",
+      "question": "Consider the following statements on Article 254(2): 1. A State law on a Concurrent subject, reserved for the President and assented to by him, prevails in that State. 2. Parliament can later override such a State law by enacting a law on the same matter. 3. A State law prevails if made first, even without the President's assent. 4. A Union law prevails over a State law in every case. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "2 and 4 only"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q91",
+      "question": "Under which Article may the President hold that the constitutional machinery has failed because a State did not comply with Union directions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 355"
+        },
+        {
+          "id": "b",
+          "text": "Article 365"
+        },
+        {
+          "id": "c",
+          "text": "Article 257"
+        },
+        {
+          "id": "d",
+          "text": "Article 360"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q92",
+      "question": "Which constitutionally provided body for inter-State trade, commerce and intercourse (Art 307) has never been set up?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inter-State Commerce Commission"
+        },
+        {
+          "id": "b",
+          "text": "Inter-State Council"
+        },
+        {
+          "id": "c",
+          "text": "Zonal Council"
+        },
+        {
+          "id": "d",
+          "text": "Finance Commission"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q93",
+      "question": "Introducing a Bill in a State Legislature imposing reasonable restrictions on trade within the State (Article 304(b)) requires previous sanction of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Governor"
+        },
+        {
+          "id": "b",
+          "text": "Parliament"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "President"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q94",
+      "question": "Amendment of which of the following requires ratification by the legislatures of at least half of the States?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 21"
+        },
+        {
+          "id": "b",
+          "text": "The Seventh Schedule"
+        },
+        {
+          "id": "c",
+          "text": "Alteration of State boundaries under Article 3"
+        },
+        {
+          "id": "d",
+          "text": "The Fifth Schedule"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q95",
+      "question": "Consider the following statements on the Finance Commission: 1. Its recommendations are binding on the Government. 2. It consists of a Chairman and four other members. 3. The President lays its recommendations before Parliament with an explanatory memorandum on action taken (Art 281). 4. The first Finance Commission (1951) was chaired by K.C. Neogy. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "1, 3 and 4"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q96",
+      "question": "The 16th Finance Commission (period 2026–31) is chaired by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "N.K. Singh"
+        },
+        {
+          "id": "b",
+          "text": "Arvind Panagariya"
+        },
+        {
+          "id": "c",
+          "text": "Y.V. Reddy"
+        },
+        {
+          "id": "d",
+          "text": "Vijay Kelkar"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q97",
+      "question": "Consider the following statements: 1. Union property is exempt from State taxation (Art 285), unless Parliament provides otherwise. 2. State property is exempt from Union taxation (Art 289). 3. The Union may tax a State's commercial business if Parliament so provides by law. 4. Parliament can never permit States to tax Union property. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3 only"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q98",
+      "question": "Consider the following statements on the Governor's tenure: 1. The Governor holds office during the pleasure of the President. 2. The Governor has no security of tenure. 3. In B.P. Singhal v. Union of India (2010), the Supreme Court held that removal must not be arbitrary and needs compelling reasons. 4. The Governor can be removed by impeachment by the State Legislature. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "1, 3 and 4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard"
+    },
+    {
+      "id": "CSR-Q99",
+      "question": "Consider the following statements on inter-State water disputes: 1. Article 262 empowers Parliament to provide for adjudication of such disputes. 2. Parliament may exclude the jurisdiction of the Supreme Court and other courts over them. 3. \"Water\" (State List, Entry 17) is subject to Entry 56 of the Union List. 4. The Cauvery Water Disputes Tribunal was constituted in 1976. Which are CORRECT?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Cauvery Tribunal was constituted in 1990, so statement 4 is wrong."
+    },
+    {
+      "id": "CSR-Q100",
+      "question": "The Sarkaria Commission recommended that residuary powers of legislation, other than taxation, be placed in the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "State List"
+        },
+        {
+          "id": "b",
+          "text": "Union List"
+        },
+        {
+          "id": "c",
+          "text": "Ninth Schedule"
+        },
+        {
+          "id": "d",
+          "text": "Concurrent List"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Residuary power of taxation was to remain with Parliament."
+    }
+  ]
+}

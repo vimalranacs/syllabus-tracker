@@ -6,6 +6,7 @@ import statesUt100 from '../data/mocks/states-ut-100.json';
 import fundamentalRights100 from '../data/mocks/fundamental-rights-100.json';
 import dpsp100 from '../data/mocks/dpsp-100.json';
 import fundamentalDuties100 from '../data/mocks/fundamental-duties-100.json';
+import centreStateRelations100 from '../data/mocks/centre-state-relations-100.json';
 
 /**
  * Central mock registry.
@@ -121,6 +122,18 @@ const MOCK_REGISTRY: RegistryEntry[] = [
       tags: ['polity', 'fundamental-duties', 'prelims'],
     },
     load: () => asDefinition(fundamentalDuties100),
+  },
+  {
+    meta: {
+      mockId: 'centre-state-relations-100',
+      title: 'Centre-State Relations',
+      category: 'Indian Polity',
+      description:
+        '100 MCQs (40 easy, 40 moderate, 20 hard) on Centre-State Relations: legislative, administrative and financial relations, Sarkaria and Punchhi Commissions, GST Council, inter-State councils and landmark cases.',
+      secondsPerQuestion: 51,
+      tags: ['polity', 'centre-state-relations', 'prelims'],
+    },
+    load: () => asDefinition(centreStateRelations100),
   },
   // Future mocks: append entries here, e.g.
   // { meta: { mockId: 'future-mock-1', title: '...', category: 'History', secondsPerQuestion: 51 }, load: () => asDefinition(futureMock1) },
