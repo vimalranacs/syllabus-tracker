@@ -1,4 +1,4 @@
-﻿import type { RawSyllabusRecord, SyllabusNode } from '../types';
+import type { RawSyllabusRecord, SyllabusNode } from '../types';
 
 export function formatTitle(raw: string): string {
   if (!raw || raw === 'NA') return '';

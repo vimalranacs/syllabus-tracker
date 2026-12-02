@@ -1,4 +1,4 @@
-﻿import { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { useStudyStore } from '../store/studyStore';
 import { exportJSON, exportCSV, validateImportFile } from '../services/exportService';
 import { updateProgress, updateNote } from '../services/progressService';

@@ -1,8 +1,7 @@
-﻿import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { collection, onSnapshot, getDocs } from 'firebase/firestore';
 import { db, isFirebaseConfigured } from '../lib/firebase';
-import { getActiveStudentId } from '../services/authService';
 import { useStudyStore } from '../store/studyStore';
 import { calculateNodeStats, calculateOverallStats } from '../utils/progress';
 import { ProgressBar } from '../components/ui/ProgressBar';
@@ -32,7 +31,11 @@ export default function AdminDashboard({ initialTab = 'overview' }: { initialTab
   }, [loadSyllabus]);
 
   useEffect(() => {
-    const studentUid = user?.uid || getActiveStudentId();
+    const studentUid = user?.uid;
+    if (!studentUid) {
+      setLoading(false);
+      return;
+    }
 
     if (!isFirebaseConfigured) {
       try {
@@ -158,15 +161,16 @@ export default function AdminDashboard({ initialTab = 'overview' }: { initialTab
           <div className="flex items-center gap-2">
             <Shield className="w-5 h-5 text-pink-500" />
             <h1 className="text-xl font-bold text-zinc-900 tracking-tight">
-              Admin Progress Monitor
+              Preparation Insights
             </h1>
           </div>
           <span className="flex items-center gap-1.5 text-[11px] font-bold text-pink-600 bg-pink-50 border border-pink-100 px-3 py-1 rounded-full">
-            <Eye className="w-3.5 h-3.5" /> Read-Only Remote Observation
+            <Eye className="w-3.5 h-3.5" /> Private to your account
           </span>
         </div>
         <p className="text-xs text-zinc-400">
-          Live stream of <span className="font-semibold text-zinc-600">{user?.displayName || 'candidate'}</span>'s preparation metrics and syllabus completion.
+          Your preparation metrics and syllabus completion for{' '}
+          <span className="font-semibold text-zinc-600">{user?.displayName || 'candidate'}</span>.
         </p>
 
         {/* Tabs */}

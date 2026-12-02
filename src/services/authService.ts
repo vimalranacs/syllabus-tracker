@@ -1,173 +1,174 @@
-import { signInAnonymously } from "firebase/auth";
-import { doc, getDoc, setDoc, updateDoc, serverTimestamp } from "firebase/firestore";
-import { auth, db, isFirebaseConfigured } from "../lib/firebase";
-import type { UserProfile } from "../types";
-
-/**
- * Simple two-account separation (not security).
- *
- * Each account is mapped to its own student data namespace
- * (`students/{studentId}/...`), so progress, notes, revisions,
- * custom topics and mock attempts never mix between users.
- *
- * IMPORTANT:
- * - `ayushigupta` keeps `student_main`, which is where all the
- *   existing study/mock data already lives. Nothing is migrated
- *   or deleted, so her data stays exactly as it is.
- * - `alkarana` gets a brand-new namespace, so she starts fresh.
- */
-export interface AppAccount {
-  username: string;
-  password: string;
-  studentId: string;
-  displayName: string;
-}
-
-export const ACCOUNTS: AppAccount[] = [
-  {
-    username: "ayushigupta",
-    password: "ayushigupta778",
-    studentId: "student_main",
-    displayName: "Ayushi Gupta",
-  },
-  {
-    username: "alkarana",
-    password: "alkarana778",
-    studentId: "student_alkarana",
-    displayName: "Alkarana",
-  },
-];
-
-/** Existing data namespace. Do not change or existing progress will be orphaned. */
-export const SHARED_STUDENT_ID = "student_main";
-
-const SESSION_STORAGE_KEY = "ro_aro_session";
-const LEGACY_ACCESS_KEY = "ro_aro_access_granted";
-
-export interface StoredSession {
-  username: string;
-  studentId: string;
-  displayName: string;
-}
-
-function readSession(): StoredSession | null {
-  try {
-    const raw = localStorage.getItem(SESSION_STORAGE_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw) as Partial<StoredSession>;
-    if (!parsed?.username || !parsed?.studentId) return null;
-    return {
-      username: parsed.username,
-      studentId: parsed.studentId,
-      displayName: parsed.displayName || parsed.username,
-    };
-  } catch {
-    return null;
-  }
-}
-
-function writeSession(session: StoredSession): void {
-  localStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(session));
-}
-
-export function getActiveSession(): StoredSession | null {
-  return readSession();
-}
-
-export function getActiveStudentId(): string {
-  return readSession()?.studentId || SHARED_STUDENT_ID;
-}
-
-export function getActiveUsername(): string | null {
-  return readSession()?.username || null;
-}
-
-export function isAccessGranted(): boolean {
-  return readSession() !== null;
-}
-
-export function revokeAccess(): void {
-  localStorage.removeItem(SESSION_STORAGE_KEY);
-  // Clear the old single-user gate so the new login is always shown.
-  localStorage.removeItem(LEGACY_ACCESS_KEY);
-}
+import {
+  onAuthStateChanged,
+  sendPasswordResetEmail,
+  signInWithEmailAndPassword,
+  signOut,
+  type User,
+} from 'firebase/auth';
+import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
+import { auth, db, isFirebaseConfigured, isLocalMode } from '../lib/firebase';
+import type { UserProfile } from '../types';
 
 export type LoginResult =
   | { ok: true; profile: UserProfile }
   | { ok: false; error: string };
 
-export async function login(username: string, password: string): Promise<LoginResult> {
-  const normalizedUsername = username.trim().toLowerCase();
-  const account = ACCOUNTS.find(a => a.username === normalizedUsername);
+export type ResetResult =
+  | { ok: true }
+  | { ok: false; error: string };
 
-  if (!account || account.password !== password) {
-    return { ok: false, error: "Incorrect username or password." };
-  }
+const LOCAL_UID = 'local';
 
-  const session: StoredSession = {
-    username: account.username,
-    studentId: account.studentId,
-    displayName: account.displayName,
-  };
-  writeSession(session);
-  localStorage.removeItem(LEGACY_ACCESS_KEY);
-
-  await ensureFirebaseSession(account.studentId, account.displayName);
-
-  const profile = await getActiveProfile();
-  if (!profile) {
-    return { ok: false, error: "Could not start your session. Please try again." };
-  }
-  return { ok: true, profile };
-}
-
-async function ensureFirebaseSession(studentId: string, displayName: string): Promise<void> {
-  if (!isFirebaseConfigured) return;
-  try {
-    if (!auth.currentUser) {
-      await signInAnonymously(auth);
-    }
-    const userRef = doc(db, "users", studentId);
-    const snap = await getDoc(userRef);
-    if (!snap.exists()) {
-      await setDoc(userRef, {
-        uid: studentId,
-        displayName,
-        createdAt: serverTimestamp(),
-        lastActiveAt: serverTimestamp(),
-      });
-    } else {
-      await updateDoc(userRef, {
-        displayName,
-        lastActiveAt: serverTimestamp(),
-      });
-    }
-  } catch (err) {
-    console.warn("Background Firebase session notice:", err);
-  }
-}
-
-export async function getActiveProfile(): Promise<UserProfile | null> {
-  const session = readSession();
-  if (!session) return null;
-
+function localProfile(email = 'local@local.tracker'): UserProfile {
   return {
-    uid: session.studentId,
-    displayName: session.displayName,
-    email: `${session.username}@local.tracker`,
-    role: "student",
+    uid: LOCAL_UID,
+    displayName: email.split('@')[0] || 'Local User',
+    email,
+    role: 'student',
     createdAt: null,
     lastActiveAt: new Date().toISOString(),
   };
 }
 
-export async function updateLastActive(): Promise<void> {
+function toProfile(user: User): UserProfile {
+  return {
+    uid: user.uid,
+    displayName: user.displayName || user.email?.split('@')[0] || 'Candidate',
+    email: user.email || '',
+    role: 'student',
+    createdAt: user.metadata.creationTime || null,
+    lastActiveAt: user.metadata.lastSignInTime || null,
+  };
+}
+
+function authErrorMessage(error: unknown): string {
+  const code = (error as { code?: string })?.code;
+  switch (code) {
+    case 'auth/invalid-credential':
+    case 'auth/wrong-password':
+    case 'auth/user-not-found':
+      return 'Incorrect email or password.';
+    case 'auth/invalid-email':
+      return 'Please enter a valid email address.';
+    case 'auth/too-many-requests':
+      return 'Too many attempts. Please wait a few minutes and try again.';
+    case 'auth/network-request-failed':
+      return 'Network error. Check your connection and try again.';
+    default:
+      return 'Sign-in failed. Please try again.';
+  }
+}
+
+function resetErrorMessage(error: unknown): string {
+  const code = (error as { code?: string })?.code;
+  switch (code) {
+    case 'auth/invalid-email':
+      return 'Please enter a valid email address.';
+    case 'auth/too-many-requests':
+      return 'Too many requests. Please wait a few minutes and try again.';
+    case 'auth/network-request-failed':
+      return 'Network error. Check your connection and try again.';
+    default:
+      return 'Could not send the reset email. Please try again.';
+  }
+}
+
+/** Writes/updates the public profile document for the signed-in Firebase user. */
+export async function ensureUserDoc(user: {
+  uid: string;
+  displayName?: string | null;
+  email?: string | null;
+}): Promise<void> {
   if (!isFirebaseConfigured) return;
-  const session = readSession();
-  if (!session) return;
+
+  const ref = doc(db, 'users', user.uid);
+  const profile = {
+    uid: user.uid,
+    displayName: user.displayName || user.email?.split('@')[0] || 'Candidate',
+    email: user.email || '',
+  };
+
+  const snap = await getDoc(ref);
+  if (!snap.exists()) {
+    await setDoc(ref, {
+      ...profile,
+      createdAt: serverTimestamp(),
+      lastActiveAt: serverTimestamp(),
+    });
+    return;
+  }
+
+  await setDoc(ref, { ...profile, lastActiveAt: serverTimestamp() }, { merge: true });
+}
+
+export async function signIn(email: string, password: string): Promise<LoginResult> {
+  const cleanEmail = email.trim();
+
+  if (!isFirebaseConfigured) {
+    if (!isLocalMode) {
+      return { ok: false, error: 'The application is not configured.' };
+    }
+    if (!cleanEmail || !password) {
+      return { ok: false, error: 'Please enter both email and password.' };
+    }
+    return { ok: true, profile: localProfile(cleanEmail) };
+  }
+
   try {
-    const userRef = doc(db, "users", session.studentId);
-    await updateDoc(userRef, { lastActiveAt: serverTimestamp() });
+    const credential = await signInWithEmailAndPassword(auth, cleanEmail, password);
+    await ensureUserDoc(credential.user);
+    return { ok: true, profile: toProfile(credential.user) };
+  } catch (error) {
+    return { ok: false, error: authErrorMessage(error) };
+  }
+}
+
+export async function signOutUser(): Promise<void> {
+  if (!isFirebaseConfigured) return;
+  await signOut(auth);
+}
+
+export async function resetPassword(email: string): Promise<ResetResult> {
+  if (!isFirebaseConfigured) {
+    return { ok: false, error: 'Password reset is unavailable in local mode.' };
+  }
+
+  try {
+    await sendPasswordResetEmail(auth, email.trim());
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: resetErrorMessage(error) };
+  }
+}
+
+/** Single auth subscription used by App.tsx. */
+export function subscribeAuth(callback: (profile: UserProfile | null) => void): () => void {
+  if (!isFirebaseConfigured) {
+    callback(isLocalMode ? localProfile() : null);
+    return () => {};
+  }
+
+  return onAuthStateChanged(auth, user => {
+    callback(user ? toProfile(user) : null);
+  });
+}
+
+let lastActiveWrite = 0;
+
+/** Updates lastActiveAt at most once every five minutes. */
+export async function updateLastActive(): Promise<void> {
+  if (!isFirebaseConfigured || !auth.currentUser) return;
+
+  const now = Date.now();
+  if (now - lastActiveWrite < 5 * 60 * 1000) return;
+  lastActiveWrite = now;
+
+  try {
+    await setDoc(
+      doc(db, 'users', auth.currentUser.uid),
+      { lastActiveAt: serverTimestamp() },
+      { merge: true }
+    );
   } catch {
     // non-critical
   }

@@ -1,4 +1,4 @@
-﻿import type { RawSyllabusRecord } from '../types';
+import type { RawSyllabusRecord } from '../types';
 import localSyllabus from '../uppsc_ro_aro_syllabus_database.json';
 
 let cachedData: RawSyllabusRecord[] | null = null;

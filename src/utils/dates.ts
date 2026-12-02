@@ -1,4 +1,4 @@
-﻿export function formatRelativeTime(dateStr: string | null | undefined): string {
+export function formatRelativeTime(dateStr: string | null | undefined): string {
   if (!dateStr) return 'Never';
   const date = new Date(dateStr);
   if (isNaN(date.getTime())) return 'Recently';

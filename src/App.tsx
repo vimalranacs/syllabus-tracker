@@ -1,7 +1,8 @@
-﻿import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { useStudyStore } from './store/studyStore';
-import { getActiveProfile, isAccessGranted } from './services/authService';
+import { ensureUserDoc, subscribeAuth } from './services/authService';
+import { isFirebaseConfigured, isLocalMode } from './lib/firebase';
 import { AppLayout } from './components/layout/AppLayout';
 
 import Login from './pages/Login';
@@ -28,25 +29,62 @@ function App() {
     loadSyllabus,
     loadStudentData,
     subscribeToStudentData,
+    unsubscribeAll,
   } = useStudyStore();
+  const lastUidRef = useRef<string | null>(null);
 
   useEffect(() => {
-    async function init() {
-      if (isAccessGranted()) {
-        const profile = await getActiveProfile();
-        setUser(profile);
+    let cancelled = false;
+    let unsubscribeAuth = () => {};
+
+    unsubscribeAuth = subscribeAuth(profile => {
+      if (cancelled) return;
+
+      if (!profile) {
+        lastUidRef.current = null;
+        unsubscribeAll();
+        setUser(null);
+        setAuthLoading(false);
+        return;
+      }
+
+      if (lastUidRef.current === profile.uid) return;
+      lastUidRef.current = profile.uid;
+      setUser(profile);
+
+      void (async () => {
+        try {
+          await ensureUserDoc(profile);
+        } catch {
+          // Profile metadata is non-critical; data access still uses the UID.
+        }
+
         await loadSyllabus();
-        if (profile) {
-          await loadStudentData(profile.uid);
+        await loadStudentData(profile.uid);
+        if (!cancelled) {
           subscribeToStudentData(profile.uid);
         }
-      } else {
-        setUser(null);
-      }
-      setAuthLoading(false);
-    }
-    init();
-  }, [setUser, setAuthLoading, loadSyllabus, loadStudentData, subscribeToStudentData]);
+        if (!cancelled) setAuthLoading(false);
+      })();
+    });
+
+    return () => {
+      cancelled = true;
+      unsubscribeAuth();
+      unsubscribeAll();
+    };
+  }, [
+    setUser,
+    setAuthLoading,
+    loadSyllabus,
+    loadStudentData,
+    subscribeToStudentData,
+    unsubscribeAll,
+  ]);
+
+  if (!isFirebaseConfigured && !isLocalMode) {
+    return <ConfigMissing />;
+  }
 
   return (
     <BrowserRouter>
@@ -71,11 +109,27 @@ function App() {
           <Route path="/manage" element={<ManageSyllabus />} />
           <Route path="/import-export" element={<ImportExport />} />
           <Route path="/settings" element={<Settings />} />
-          <Route path="/admin" element={<AdminDashboard />} />
-          <Route path="/admin/mocks" element={<AdminDashboard initialTab="mocks" />} />
+          <Route path="/insights" element={<AdminDashboard />} />
+          <Route path="/insights/mocks" element={<AdminDashboard initialTab="mocks" />} />
+          <Route path="/admin" element={<Navigate to="/insights" replace />} />
+          <Route path="/admin/mocks" element={<Navigate to="/insights/mocks" replace />} />
         </Route>
       </Routes>
     </BrowserRouter>
+  );
+}
+
+function ConfigMissing() {
+  return (
+    <div className="min-h-screen bg-[#faf8f9] flex items-center justify-center p-4">
+      <div className="max-w-md w-full bg-white rounded-2xl border border-zinc-200/80 shadow-xs p-6 text-center space-y-2">
+        <h1 className="text-lg font-bold text-zinc-900">The application is not configured</h1>
+        <p className="text-xs text-zinc-500 leading-relaxed">
+          Add the required <code className="font-mono">VITE_FIREBASE_*</code> environment
+          variables in Netlify, then start a new build.
+        </p>
+      </div>
+    </div>
   );
 }
 

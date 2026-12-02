@@ -1,4 +1,4 @@
-﻿import { Circle, Clock3, CheckCircle2, Ban } from 'lucide-react';
+import { Circle, Clock3, CheckCircle2, Ban } from 'lucide-react';
 import type { ItemStatus } from '../../types';
 
 interface StatusIconProps {

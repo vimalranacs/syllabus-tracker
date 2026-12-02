@@ -5,19 +5,22 @@ import { ClipboardList, Clock, History, Play } from 'lucide-react';
 import { listMocks, formatMinutes } from '../mocks/registry';
 import { listMockAttempts, clearMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
-import { getActiveStudentId } from '../services/authService';
 import type { MockAttempt, MockMeta } from '../mocks/types';
 
 export default function MocksPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || getActiveStudentId();
+  const uid = user?.uid;
   const [attempts, setAttempts] = useState<MockAttempt[]>([]);
   const [mocks, setMocks] = useState<MockMeta[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
+    if (!uid) {
+      setLoading(false);
+      return;
+    }
     let cancelled = false;
     (async () => {
       try {
@@ -59,6 +62,7 @@ export default function MocksPage() {
   }, [mocks]);
 
   const handleResetMock = async (mockId: string, title: string) => {
+    if (!uid) return;
     if (!window.confirm(`Reset "${title}"? All its attempts will be deleted. You can then give it fresh.`)) return;
     try {
       await clearMockAttempts(uid, mockId);

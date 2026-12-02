@@ -4,7 +4,6 @@ import { toast } from 'react-hot-toast';
 import { ArrowRight, Trash2 } from 'lucide-react';
 import { listMockAttempts, deleteMockAttempt, clearMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
-import { getActiveStudentId } from '../services/authService';
 import { formatDate } from '../utils/dates';
 import { formatDuration } from '../mocks/registry';
 import { Modal } from '../components/ui/Modal';
@@ -13,17 +12,22 @@ import type { MockAttempt } from '../mocks/types';
 export default function MockHistoryPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
-  const uid = user?.uid || getActiveStudentId();
+  const uid = user?.uid;
   const [attempts, setAttempts] = useState<MockAttempt[]>([]);
   const [loading, setLoading] = useState(true);
   const [confirmClear, setConfirmClear] = useState(false);
   const [busy, setBusy] = useState(false);
 
   const reload = async () => {
+    if (!uid) return;
     setAttempts(await listMockAttempts(uid));
   };
 
   useEffect(() => {
+    if (!uid) {
+      setLoading(false);
+      return;
+    }
     let cancelled = false;
     (async () => {
       const list = await listMockAttempts(uid);
@@ -38,6 +42,7 @@ export default function MockHistoryPage() {
   }, [uid]);
 
   const handleDeleteOne = async (attemptId: string) => {
+    if (!uid) return;
     if (!window.confirm('Delete this attempt? This cannot be undone.')) return;
     setBusy(true);
     try {
@@ -52,6 +57,7 @@ export default function MockHistoryPage() {
   };
 
   const handleClearAll = async () => {
+    if (!uid) return;
     setBusy(true);
     try {
       await clearMockAttempts(uid);
