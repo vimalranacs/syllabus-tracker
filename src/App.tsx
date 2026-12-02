@@ -37,6 +37,10 @@ function App() {
     let cancelled = false;
     let unsubscribeAuth = () => {};
 
+    // A fresh subscription starts a fresh session. Without this, React
+    // StrictMode's mount/cleanup/mount cycle would skip the second load.
+    lastUidRef.current = null;
+
     unsubscribeAuth = subscribeAuth(profile => {
       if (cancelled) return;
 
@@ -50,6 +54,7 @@ function App() {
 
       if (lastUidRef.current === profile.uid) return;
       lastUidRef.current = profile.uid;
+      unsubscribeAll();
       setUser(profile);
 
       void (async () => {

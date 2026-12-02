@@ -15,8 +15,8 @@ gets its own progress, notes, revisions, custom topics, mock attempts and settin
    ```
 
 3. Without Firebase configuration, a development-only local mode uses the fixed
-   user id `local` and browser storage. Local mode is never enabled in a
-   production build unless `VITE_LOCAL_MODE=true` is set deliberately.
+   user id `local` and browser storage. Production builds never fall back to
+   local mode.
 
 ## Checks
 

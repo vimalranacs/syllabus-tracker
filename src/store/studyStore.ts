@@ -123,7 +123,16 @@ export const useStudyStore = create<StudyState>((set, get) => ({
   },
 
   loadStudentData: async (uid: string) => {
-    set({ studentDataLoading: true });
+    // Never show the previous account's data while the new data is loading.
+    set({
+      studentDataLoading: true,
+      progress: {},
+      notes: {},
+      revisions: {},
+      activity: [],
+      customTopics: [],
+      overrides: {},
+    });
     try {
       const [progress, notes, revisions, customTopics, overrides] = await Promise.all([
         getAllProgress(uid),
@@ -132,9 +141,12 @@ export const useStudyStore = create<StudyState>((set, get) => ({
         getAllCustomTopics(uid),
         getAllOverrides(uid),
       ]);
+      if (get().user?.uid !== uid) return;
       set({ progress, notes, revisions, customTopics, overrides, studentDataLoading: false });
     } catch {
-      set({ studentDataLoading: false });
+      if (get().user?.uid === uid) {
+        set({ studentDataLoading: false });
+      }
     }
   },
 

@@ -18,6 +18,13 @@ export type ResetResult =
   | { ok: false; error: string };
 
 const LOCAL_UID = 'local';
+const localAuthListeners = new Set<(profile: UserProfile | null) => void>();
+let localUser: UserProfile | null = null;
+let localInitialised = false;
+
+function notifyLocalAuth(): void {
+  localAuthListeners.forEach(listener => listener(localUser));
+}
 
 function localProfile(email = 'local@local.tracker'): UserProfile {
   return {
@@ -111,7 +118,9 @@ export async function signIn(email: string, password: string): Promise<LoginResu
     if (!cleanEmail || !password) {
       return { ok: false, error: 'Please enter both email and password.' };
     }
-    return { ok: true, profile: localProfile(cleanEmail) };
+    localUser = localProfile(cleanEmail);
+    notifyLocalAuth();
+    return { ok: true, profile: localUser };
   }
 
   try {
@@ -124,7 +133,11 @@ export async function signIn(email: string, password: string): Promise<LoginResu
 }
 
 export async function signOutUser(): Promise<void> {
-  if (!isFirebaseConfigured) return;
+  if (!isFirebaseConfigured) {
+    localUser = null;
+    notifyLocalAuth();
+    return;
+  }
   await signOut(auth);
 }
 
@@ -144,8 +157,15 @@ export async function resetPassword(email: string): Promise<ResetResult> {
 /** Single auth subscription used by App.tsx. */
 export function subscribeAuth(callback: (profile: UserProfile | null) => void): () => void {
   if (!isFirebaseConfigured) {
-    callback(isLocalMode ? localProfile() : null);
-    return () => {};
+    localAuthListeners.add(callback);
+    if (!localInitialised) {
+      localInitialised = true;
+      localUser = isLocalMode ? localProfile() : null;
+    }
+    callback(localUser);
+    return () => {
+      localAuthListeners.delete(callback);
+    };
   }
 
   return onAuthStateChanged(auth, user => {

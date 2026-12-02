@@ -43,8 +43,8 @@ export function MobileNav() {
     { to: "/manage", label: "Manage Syllabus", icon: Sparkles },
     { to: "/import-export", label: "Import / Export", icon: FileDown },
     { to: "/settings", label: "Settings", icon: Settings },
-    { to: "/admin", label: "Admin Monitor", icon: Shield },
-    { to: "/admin/mocks", label: "Mock Performance", icon: ClipboardList },
+    { to: "/insights", label: "Overview", icon: Shield },
+    { to: "/insights/mocks", label: "Mock Performance", icon: ClipboardList },
   ];
 
   return (

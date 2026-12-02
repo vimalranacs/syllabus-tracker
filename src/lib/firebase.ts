@@ -13,16 +13,18 @@ const firebaseConfig = {
 
 export const isFirebaseConfigured = Boolean(
   import.meta.env.VITE_FIREBASE_API_KEY &&
-  import.meta.env.VITE_FIREBASE_PROJECT_ID
+  import.meta.env.VITE_FIREBASE_AUTH_DOMAIN &&
+  import.meta.env.VITE_FIREBASE_PROJECT_ID &&
+  import.meta.env.VITE_FIREBASE_STORAGE_BUCKET &&
+  import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID &&
+  import.meta.env.VITE_FIREBASE_APP_ID
 );
 
 /**
  * Development-only fallback. It is deliberately unavailable in a production
- * build unless VITE_LOCAL_MODE is explicitly set to "true".
+ * build, so a missing configuration can never fall back to browser storage.
  */
-export const isLocalMode =
-  !isFirebaseConfigured &&
-  (import.meta.env.DEV || import.meta.env.VITE_LOCAL_MODE === 'true');
+export const isLocalMode = !isFirebaseConfigured && import.meta.env.DEV;
 
 /**
  * Firebase modules require an initialized app even when local mode is active.
