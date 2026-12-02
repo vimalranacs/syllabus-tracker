@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { collection, onSnapshot, getDocs } from 'firebase/firestore';
 import { db, isFirebaseConfigured } from '../lib/firebase';

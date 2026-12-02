@@ -1,4 +1,4 @@
-﻿import type { SyllabusNode, ProgressEntry, ProgressStats } from '../types';
+import type { SyllabusNode, ProgressEntry, ProgressStats } from '../types';
 
 export function getLeafNodes(node: SyllabusNode): SyllabusNode[] {
   if (node.isLeaf && node.children.length === 0) return [node];

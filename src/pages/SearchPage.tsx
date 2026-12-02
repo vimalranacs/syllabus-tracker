@@ -1,4 +1,4 @@
-﻿import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
 import { Search, ChevronRight, BookOpen, Layers } from 'lucide-react';

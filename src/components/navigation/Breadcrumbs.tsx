@@ -1,4 +1,4 @@
-﻿import { Home, ChevronRight } from 'lucide-react';
+import { Home, ChevronRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 export interface Crumb {

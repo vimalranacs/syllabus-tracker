@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import { useParams, useNavigate, Navigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
 import { findNodeById, findNodePath } from '../data/syllabusNormalizer';

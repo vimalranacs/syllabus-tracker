@@ -1,4 +1,4 @@
-﻿import { useEffect } from 'react';
+import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { useStudyStore } from './store/studyStore';
 import { getActiveProfile, isAccessGranted } from './services/authService';

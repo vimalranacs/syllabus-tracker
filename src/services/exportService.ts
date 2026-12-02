@@ -1,4 +1,4 @@
-﻿import {
+import {
   getAllProgress,
   getAllNotes,
   getAllRevisions,

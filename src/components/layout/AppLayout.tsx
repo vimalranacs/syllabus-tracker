@@ -1,4 +1,4 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Outlet, Navigate } from 'react-router-dom';
 import { useStudyStore } from '../../store/studyStore';
 import { isAccessGranted } from '../../services/authService';

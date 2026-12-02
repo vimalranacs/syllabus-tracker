@@ -1,4 +1,4 @@
-﻿import {
+import {
   doc,
   collection,
   getDocs,

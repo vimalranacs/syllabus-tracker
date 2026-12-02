@@ -15,6 +15,12 @@ dist-ssr
 # Generated at dev/build time from src/data/mocks/*.json
 public/mocks/
 
+# Local privileged files (never commit)
+*service-account*.json
+scripts/*.local.json
+.firebase/
+firebase-debug.log*
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

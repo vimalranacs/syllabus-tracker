@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { useStudyStore } from '../store/studyStore';
 import { getActiveUsername } from '../services/authService';
 import { resetProgress, resetEverything } from '../services/progressService';
