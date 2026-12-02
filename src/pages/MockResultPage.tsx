@@ -14,7 +14,7 @@ import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
 import { formatDate } from '../utils/dates';
 import { Modal } from '../components/ui/Modal';
-import type { MockAttempt, QuestionFilter, FlagReason } from '../mocks/types';
+import type { MockAttempt, MockDefinition, QuestionFilter, FlagReason } from '../mocks/types';
 
 const FILTERS: { id: QuestionFilter; label: string }[] = [
   { id: 'all', label: 'All' },
@@ -37,7 +37,7 @@ export default function MockResultPage() {
   const { user } = useStudyStore();
   const uid = user?.uid || getActiveStudentId();
 
-  const def = useMemo(() => (mockId ? loadMock(mockId) : null), [mockId]);
+  const [def, setDef] = useState<MockDefinition | null>(null);
   const [attempt, setAttempt] = useState<MockAttempt | null>(null);
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState<QuestionFilter>('all');
@@ -47,20 +47,20 @@ export default function MockResultPage() {
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      if (attemptId) {
-        const a = await getMockAttempt(uid, attemptId);
-        if (!cancelled) {
-          setAttempt(a);
-          setLoading(false);
-        }
-      } else {
+      const [a, loadedDef] = await Promise.all([
+        attemptId ? getMockAttempt(uid, attemptId) : Promise.resolve(null),
+        mockId ? loadMock(mockId) : Promise.resolve(null),
+      ]);
+      if (!cancelled) {
+        setAttempt(a);
+        setDef(loadedDef);
         setLoading(false);
       }
     })();
     return () => {
       cancelled = true;
     };
-  }, [uid, attemptId]);
+  }, [uid, attemptId, mockId]);
 
   const flaggedSet = useMemo(() => new Set(attempt?.flaggedQuestionIds || []), [attempt]);
 

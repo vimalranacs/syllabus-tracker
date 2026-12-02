@@ -15,7 +15,7 @@ import { saveMockAttempt } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
 import { Modal } from '../components/ui/Modal';
-import type { FlagReason } from '../mocks/types';
+import type { FlagReason, MockDefinition } from '../mocks/types';
 
 const FLAG_REASONS: FlagReason[] = [
   'Wrong answer in source',
@@ -30,7 +30,28 @@ export default function MockRunnerPage() {
   const { user } = useStudyStore();
   const uid = user?.uid || getActiveStudentId();
 
-  const def = useMemo(() => (mockId ? loadMock(mockId) : null), [mockId]);
+  const [def, setDef] = useState<MockDefinition | null>(null);
+  const [defLoading, setDefLoading] = useState(true);
+
+  useEffect(() => {
+    let cancelled = false;
+    setDef(null);
+    setDefLoading(true);
+    if (!mockId) {
+      setDefLoading(false);
+      return;
+    }
+    loadMock(mockId).then(loaded => {
+      if (!cancelled) {
+        setDef(loaded);
+        setDefLoading(false);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [mockId]);
+
   const totalSeconds = def ? def.questions.length * def.secondsPerQuestion : 0;
 
   const [started, setStarted] = useState(false);
@@ -124,6 +145,10 @@ export default function MockRunnerPage() {
     const answered = def.questions.filter(q => answers[q.id]).length;
     return { answered, unanswered: def.questions.length - answered, flagged: flagged.size };
   }, [def, answers, flagged]);
+
+  if (defLoading) {
+    return <div className="py-16 text-center text-xs text-zinc-400">Loading mock…</div>;
+  }
 
   if (!def) {
     return (

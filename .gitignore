@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Generated at dev/build time from src/data/mocks/*.json
+public/mocks/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

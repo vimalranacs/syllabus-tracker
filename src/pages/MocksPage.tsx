@@ -6,24 +6,31 @@ import { listMocks, formatMinutes } from '../mocks/registry';
 import { listMockAttempts, clearMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
-import type { MockAttempt } from '../mocks/types';
+import type { MockAttempt, MockMeta } from '../mocks/types';
 
 export default function MocksPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
   const uid = user?.uid || getActiveStudentId();
   const [attempts, setAttempts] = useState<MockAttempt[]>([]);
+  const [mocks, setMocks] = useState<MockMeta[]>([]);
   const [loading, setLoading] = useState(true);
-
-  const mocks = useMemo(() => listMocks(), []);
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const list = await listMockAttempts(uid);
-      if (!cancelled) {
-        setAttempts(list);
-        setLoading(false);
+      try {
+        const [list, available] = await Promise.all([listMockAttempts(uid), listMocks()]);
+        if (!cancelled) {
+          setAttempts(list);
+          setMocks(available);
+        }
+      } catch (error) {
+        console.error('Failed to load mock tests', error);
+        if (!cancelled) setLoadError(true);
+      } finally {
+        if (!cancelled) setLoading(false);
       }
     })();
     return () => {
@@ -42,7 +49,7 @@ export default function MocksPage() {
   }, [attempts]);
 
   const grouped = useMemo(() => {
-    const map = new Map<string, typeof mocks>();
+    const map = new Map<string, MockMeta[]>();
     for (const m of mocks) {
       const arr = map.get(m.category) || [];
       arr.push(m);
@@ -82,6 +89,14 @@ export default function MocksPage() {
 
       {loading ? (
         <div className="py-16 text-center text-xs text-zinc-400">Loading available mocks…</div>
+      ) : loadError ? (
+        <div className="py-16 text-center text-xs text-zinc-400">
+          Could not load mock tests. Check your connection and refresh.
+        </div>
+      ) : grouped.length === 0 ? (
+        <div className="py-16 text-center text-xs text-zinc-400">
+          No mock tests available yet.
+        </div>
       ) : (
         grouped.map(([category, items]) => (
           <div key={category} className="space-y-3">

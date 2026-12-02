@@ -1,5 +1,12 @@
 # React + TypeScript + Vite
 
+## Mock tests
+
+Mock-test JSON files live in `src/data/mocks/` and are served as static files on
+demand. To add a mock, drop a valid JSON file into that folder — no registry or
+code edit is needed. See [MOCKS.md](./MOCKS.md) for the schema, validation rules
+and deployment workflow.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:

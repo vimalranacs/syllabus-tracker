@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "predev": "node scripts/build-mocks.mjs",
     "build": "tsc -b && vite build",
+    "prebuild": "node scripts/build-mocks.mjs",
+    "mocks:index": "node scripts/build-mocks.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },
