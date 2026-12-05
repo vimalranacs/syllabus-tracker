@@ -1,35 +1,321 @@
 @import "tailwindcss";
 
-@theme {
-  --color-primary-50: #fdf2f8;
-  --color-primary-100: #fce7f3;
-  --color-primary-200: #fbcfe8;
-  --color-primary-300: #f9a8d4;
-  --color-primary-400: #f472b6;
-  --color-primary-500: #ec4899;
-  --color-primary-600: #db2777;
-  --color-primary-700: #be185d;
-  --color-primary-800: #9d174d;
-  --color-primary-900: #831843;
+/* Class-based dark mode so the toggle can switch without a page reload. */
+@custom-variant dark (&:where(.dark, .dark *));
 
-  --color-surface-bg: #faf8f9;
+@theme {
+  /* Indigo + violet brand ramp. */
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+  --color-primary-900: #312e81;
+
+  /*
+   * The app was written against the pink ramp. Remapping it here re-tints the
+   * whole UI to indigo without touching 100+ component files.
+   */
+  --color-pink-50: #eef2ff;
+  --color-pink-100: #e0e7ff;
+  --color-pink-200: #c7d2fe;
+  --color-pink-300: #a5b4fc;
+  --color-pink-400: #818cf8;
+  --color-pink-500: #6366f1;
+  --color-pink-600: #4f46e5;
+  --color-pink-700: #4338ca;
+  --color-pink-800: #3730a3;
+  --color-pink-900: #312e81;
+
+  --color-surface-bg: #f6f7fb;
   --color-surface-card: #ffffff;
   --color-surface-border: #e4e4e7;
   --color-surface-muted: #71717a;
   --color-surface-text: #18181b;
+
+  --animate-fade-up: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade-in: fade-in 0.3s ease-out both;
+  --animate-float: float 8s ease-in-out infinite;
+}
+
+:root {
+  --toast-bg: #ffffff;
+  --toast-color: #18181b;
+  --toast-border: #f4f4f5;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-surface-bg: #0b0d14;
+  --toast-bg: #171a24;
+  --toast-color: #e4e4e7;
+  --toast-border: #262a3a;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  background-color: #faf8f9;
+  background-color: var(--color-surface-bg);
   color: #18181b;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+::selection {
+  background-color: rgba(99, 102, 241, 0.22);
+}
+
+/* Consistent, visible keyboard focus without changing mouse behaviour. */
+:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 2px;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0);
+  }
+}
+
+/* Staggered entrance for a page's direct children. */
+.stagger > * {
+  animation: var(--animate-fade-up);
+}
+.stagger > *:nth-child(1) { animation-delay: 0ms; }
+.stagger > *:nth-child(2) { animation-delay: 45ms; }
+.stagger > *:nth-child(3) { animation-delay: 90ms; }
+.stagger > *:nth-child(4) { animation-delay: 135ms; }
+.stagger > *:nth-child(5) { animation-delay: 180ms; }
+.stagger > *:nth-child(6) { animation-delay: 225ms; }
+.stagger > *:nth-child(7) { animation-delay: 270ms; }
+.stagger > *:nth-child(8) { animation-delay: 315ms; }
+
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px -18px rgba(79, 70, 229, 0.45);
+}
+
+/* Soft indigo aurora used behind hero cards. */
+.aurora {
+  background:
+    radial-gradient(38rem 18rem at 12% 0%, rgba(99, 102, 241, 0.16), transparent 60%),
+    radial-gradient(30rem 16rem at 92% 30%, rgba(139, 92, 246, 0.14), transparent 65%);
+}
+.dark .aurora {
+  background:
+    radial-gradient(38rem 18rem at 12% 0%, rgba(99, 102, 241, 0.22), transparent 60%),
+    radial-gradient(30rem 16rem at 92% 30%, rgba(139, 92, 246, 0.18), transparent 65%);
 }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Dark theme surface overrides                                        */
+/* The app uses light utility classes throughout, so we map the most   */
+/* common surfaces/tokens rather than rewriting every component.       */
+/* ------------------------------------------------------------------ */
+.dark body {
+  background-color: #0b0d14;
+  color: #e5e7eb;
+}
+
+.dark .stroke-zinc-100 {
+  stroke: #262a3a !important;
+}
+
+.dark .bg-white,
+.dark .bg-white\/95,
+.dark .bg-white\/90 {
+  background-color: #14161f !important;
+}
+.dark .bg-zinc-50,
+.dark .bg-zinc-50\/80,
+.dark .bg-zinc-50\/70,
+.dark .bg-zinc-50\/60,
+.dark .bg-zinc-50\/50 {
+  background-color: #10121a !important;
+}
+.dark .bg-zinc-100 {
+  background-color: #1b1e2b !important;
+}
+.dark .bg-zinc-900 {
+  background-color: #4f46e5 !important;
+}
+.dark .bg-zinc-800 {
+  background-color: #4338ca !important;
+}
+
+.dark .text-zinc-900 { color: #f4f4f5 !important; }
+.dark .text-zinc-800 { color: #e4e4e7 !important; }
+.dark .text-zinc-700 { color: #d4d4d8 !important; }
+.dark .text-zinc-600 { color: #a1a1aa !important; }
+.dark .text-zinc-500 { color: #8b8b96 !important; }
+.dark .text-zinc-400 { color: #6b7280 !important; }
+.dark .text-zinc-300 { color: #52525b !important; }
+
+.dark .border-zinc-200,
+.dark .border-zinc-200\/80,
+.dark .border-zinc-100 {
+  border-color: #262a3a !important;
+}
+.dark .border-t-zinc-100 {
+  border-top-color: #262a3a !important;
+}
+.dark .divide-zinc-50 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-zinc-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1f2330 !important;
+}
+
+.dark .hover\:bg-zinc-50:hover,
+.dark .hover\:bg-zinc-50\/80:hover,
+.dark .hover\:bg-zinc-100:hover {
+  background-color: #1b1e2b !important;
+}
+.dark .hover\:text-zinc-900:hover { color: #f4f4f5 !important; }
+.dark .hover\:text-zinc-700:hover { color: #d4d4d8 !important; }
+.dark .hover\:text-zinc-600:hover { color: #a1a1aa !important; }
+
+/* Accent tints need to stay soft on dark surfaces. */
+.dark .bg-pink-50,
+.dark .bg-pink-50\/70,
+.dark .bg-pink-50\/60,
+.dark .bg-pink-50\/50,
+.dark .bg-pink-50\/40 {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+}
+.dark .bg-pink-100 {
+  background-color: rgba(99, 102, 241, 0.22) !important;
+}
+.dark .bg-pink-500 {
+  background-color: #6366f1 !important;
+}
+.dark .bg-pink-600 {
+  background-color: #4f46e5 !important;
+}
+.dark .text-pink-600,
+.dark .text-pink-700 {
+  color: #a5b4fc !important;
+}
+.dark .text-pink-500 {
+  color: #818cf8 !important;
+}
+.dark .border-pink-100,
+.dark .border-pink-200,
+.dark .border-pink-100\/80 {
+  border-color: rgba(129, 140, 248, 0.35) !important;
+}
+.dark .border-pink-300 {
+  border-color: rgba(129, 140, 248, 0.5) !important;
+}
+.dark .hover\:bg-pink-50:hover,
+.dark .hover\:bg-pink-100:hover {
+  background-color: rgba(99, 102, 241, 0.22) !important;
+}
+.dark .hover\:text-pink-600:hover,
+.dark .hover\:text-pink-700:hover {
+  color: #c7d2fe !important;
+}
+.dark .hover\:border-pink-200:hover,
+.dark .hover\:border-pink-300:hover {
+  border-color: rgba(129, 140, 248, 0.5) !important;
+}
+
+/* Soft status tints (kept readable, not glowing). */
+.dark .bg-emerald-50 { background-color: rgba(16, 185, 129, 0.16) !important; }
+.dark .bg-emerald-100 { background-color: rgba(16, 185, 129, 0.24) !important; }
+.dark .bg-amber-50 { background-color: rgba(245, 158, 11, 0.16) !important; }
+.dark .bg-amber-100 { background-color: rgba(245, 158, 11, 0.24) !important; }
+.dark .bg-rose-50 { background-color: rgba(244, 63, 94, 0.16) !important; }
+.dark .bg-rose-100 { background-color: rgba(244, 63, 94, 0.24) !important; }
+.dark .bg-blue-50 { background-color: rgba(59, 130, 246, 0.16) !important; }
+.dark .bg-blue-100 { background-color: rgba(59, 130, 246, 0.24) !important; }
+.dark .bg-red-50 { background-color: rgba(239, 68, 68, 0.14) !important; }
+.dark .bg-red-100 { background-color: rgba(239, 68, 68, 0.22) !important; }
+
+.dark .bg-zinc-200 { background-color: #262a3a !important; }
+.dark .bg-zinc-300 { background-color: #32364a !important; }
+.dark .border-zinc-300 { border-color: #32364a !important; }
+
+/*
+ * Translucent utility variants (e.g. bg-white/80, bg-pink-50/60) are matched
+ * by class substring so the dark theme keeps every tinted surface readable
+ * without enumerating each opacity step.
+ */
+.dark [class*="bg-white/"] {
+  background-color: #14161f !important;
+}
+.dark [class*="bg-zinc-50/"] {
+  background-color: #10121a !important;
+}
+.dark [class*="bg-pink-50/"],
+.dark [class*="bg-pink-100/"] {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+}
+.dark [class*="bg-emerald-50/"],
+.dark [class*="bg-emerald-100/"] {
+  background-color: rgba(16, 185, 129, 0.16) !important;
+}
+.dark [class*="bg-amber-50/"],
+.dark [class*="bg-amber-100/"] {
+  background-color: rgba(245, 158, 11, 0.16) !important;
+}
+.dark [class*="bg-rose-50/"],
+.dark [class*="bg-rose-100/"] {
+  background-color: rgba(244, 63, 94, 0.16) !important;
+}
+.dark [class*="bg-blue-50/"],
+.dark [class*="bg-blue-100/"] {
+  background-color: rgba(59, 130, 246, 0.16) !important;
+}
+.dark [class*="bg-red-50/"] {
+  background-color: rgba(239, 68, 68, 0.14) !important;
+}
+.dark [class*="bg-violet-"] {
+  background-color: rgba(139, 92, 246, 0.18) !important;
+}
+

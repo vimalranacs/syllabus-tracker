@@ -19,7 +19,7 @@ export function AppLayout() {
 
   if (authLoading) {
     return (
-      <div className="min-h-screen bg-[#faf8f9] flex items-center justify-center">
+      <div className="min-h-screen bg-surface-bg flex items-center justify-center">
         <div className="text-center space-y-3">
           <div className="w-9 h-9 border-2 border-pink-500 border-t-transparent rounded-full animate-spin mx-auto" />
           <p className="text-xs text-zinc-400 font-medium">Initializing Cloud Tracker...</p>
@@ -33,7 +33,7 @@ export function AppLayout() {
   }
 
   return (
-    <div className="min-h-screen bg-[#faf8f9] text-zinc-900">
+    <div className="min-h-screen bg-surface-bg text-zinc-900">
       {/* Desktop Sidebar */}
       <div className="hidden lg:block">
         <Sidebar
@@ -44,7 +44,10 @@ export function AppLayout() {
 
       {/* Main Content Area */}
       <main
-        className={'ransition-all duration-300 min-h-screen pb-24 lg:pb-12'}
+        className={
+          'transition-all duration-300 min-h-screen pb-24 lg:pb-12 ' +
+          (sidebarCollapsed ? 'lg:pl-16' : 'lg:pl-64')
+        }
       >
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <Outlet />
@@ -66,10 +69,10 @@ export function AppLayout() {
             borderRadius: '16px',
             fontSize: '13px',
             fontWeight: 500,
-            background: '#ffffff',
-            color: '#18181b',
-            boxShadow: '0 10px 30px -5px rgba(0,0,0,0.08)',
-            border: '1px solid #f4f4f5'
+            background: 'var(--toast-bg)',
+            color: 'var(--toast-color)',
+            boxShadow: '0 10px 30px -5px rgba(0,0,0,0.18)',
+            border: '1px solid var(--toast-border)'
           }
         }}
       />

@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { useStudyStore } from "../../store/studyStore";
 import { openQuickJump } from "../../utils/quickJump";
+import { ThemeToggle } from "../ui/ThemeToggle";
 
 interface SidebarProps {
   collapsed: boolean;
@@ -181,6 +182,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
             </div>
           </div>
         )}
+        <ThemeToggle collapsed={collapsed} className="mb-1" />
         <button
           onClick={handleSignOut}
           className={"w-full flex items-center gap-2 px-3 py-2 rounded-xl text-xs text-zinc-500 hover:text-red-600 hover:bg-red-50 transition-colors " +

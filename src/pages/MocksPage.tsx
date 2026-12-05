@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-hot-toast';
-import { ClipboardList, Clock, History, Play } from 'lucide-react';
+import { ClipboardList, Clock, History, Play, Trophy, Target, Layers } from 'lucide-react';
 import { listMocks, formatMinutes } from '../mocks/registry';
 import { listMockAttempts, clearMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
+import { AnimatedNumber } from '../components/ui/AnimatedNumber';
+import { EmptyState } from '../components/ui/EmptyState';
 import type { MockAttempt, MockMeta } from '../mocks/types';
 
 export default function MocksPage() {
@@ -58,6 +60,11 @@ export default function MocksPage() {
     return [...map.entries()];
   }, [mocks]);
 
+  const bestOverall = useMemo(
+    () => attempts.reduce((best, a) => (a.percentage > best ? a.percentage : best), 0),
+    [attempts]
+  );
+
   const handleResetMock = async (mockId: string, title: string) => {
     if (!window.confirm(`Reset "${title}"? All its attempts will be deleted. You can then give it fresh.`)) return;
     try {
@@ -70,7 +77,7 @@ export default function MocksPage() {
   };
 
   return (
-    <div className="space-y-6 max-w-4xl">
+    <div className="stagger space-y-6 max-w-4xl">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
           <h1 className="text-xl font-bold text-zinc-900 tracking-tight">Mock Tests</h1>
@@ -80,23 +87,58 @@ export default function MocksPage() {
         </div>
         <button
           onClick={() => navigate('/mock-history')}
-          className="self-start sm:self-auto flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium border border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300"
+          className="self-start sm:self-auto flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium border border-zinc-200 bg-white text-zinc-600 transition-colors hover:border-pink-200 hover:text-pink-600"
         >
           <History className="w-3.5 h-3.5" />
           <span>Mock History</span>
         </button>
       </div>
 
+      {/* Quick stats */}
+      <div className="grid grid-cols-3 gap-3">
+        <div className="rounded-2xl border border-pink-100 bg-pink-50/60 p-3.5">
+          <Layers className="mb-1.5 h-3.5 w-3.5 text-pink-500" />
+          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
+            <AnimatedNumber value={mocks.length} />
+          </div>
+          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+            Available tests
+          </div>
+        </div>
+        <div className="rounded-2xl border border-blue-100 bg-blue-50/60 p-3.5">
+          <Target className="mb-1.5 h-3.5 w-3.5 text-blue-600" />
+          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
+            <AnimatedNumber value={attempts.length} />
+          </div>
+          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+            Attempts logged
+          </div>
+        </div>
+        <div className="rounded-2xl border border-emerald-100 bg-emerald-50/60 p-3.5">
+          <Trophy className="mb-1.5 h-3.5 w-3.5 text-emerald-600" />
+          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
+            <AnimatedNumber value={bestOverall} />%
+          </div>
+          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+            Best score
+          </div>
+        </div>
+      </div>
+
       {loading ? (
         <div className="py-16 text-center text-xs text-zinc-400">Loading available mocks…</div>
       ) : loadError ? (
-        <div className="py-16 text-center text-xs text-zinc-400">
-          Could not load mock tests. Check your connection and refresh.
-        </div>
+        <EmptyState
+          icon={ClipboardList}
+          title="Could not load mock tests"
+          description="Check your connection and refresh the page to try again."
+        />
       ) : grouped.length === 0 ? (
-        <div className="py-16 text-center text-xs text-zinc-400">
-          No mock tests available yet.
-        </div>
+        <EmptyState
+          icon={ClipboardList}
+          title="No mock tests available yet"
+          description="New practice sets will appear here as soon as they are published."
+        />
       ) : (
         grouped.map(([category, items]) => (
           <div key={category} className="space-y-3">
@@ -111,7 +153,7 @@ export default function MocksPage() {
                 return (
                   <div
                     key={m.mockId}
-                    className="bg-white rounded-2xl p-5 border border-zinc-200/80 shadow-xs flex flex-col gap-3"
+                    className="hover-lift bg-white rounded-2xl p-5 border border-zinc-200/80 shadow-xs flex flex-col gap-3 hover:border-pink-200"
                   >
                     <div>
                       <h3 className="text-sm font-bold text-zinc-900">{m.title}</h3>
@@ -141,7 +183,7 @@ export default function MocksPage() {
                     )}
                     <button
                       onClick={() => navigate('/mocks/' + m.mockId)}
-                      className="mt-auto flex items-center justify-center gap-2 px-4 py-2 bg-pink-500 hover:bg-pink-600 text-white rounded-xl text-xs font-semibold transition-colors"
+                      className="mt-auto flex items-center justify-center gap-2 px-4 py-2 bg-gradient-to-r from-pink-500 to-violet-500 hover:from-pink-600 hover:to-violet-600 text-white rounded-xl text-xs font-semibold transition-all hover:shadow-md active:scale-[0.99]"
                     >
                       <Play className="w-3.5 h-3.5" />
                       <span>{mockAttempts.length > 0 ? 'Attempt Again' : 'Start Mock'}</span>

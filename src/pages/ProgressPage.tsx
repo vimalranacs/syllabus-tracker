@@ -3,6 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
 import { calculateNodeStats, calculateOverallStats } from '../utils/progress';
 import { ProgressBar } from '../components/ui/ProgressBar';
+import { AnimatedNumber } from '../components/ui/AnimatedNumber';
+import { GoalRing } from '../components/ui/GoalRing';
 import { ArrowRight } from 'lucide-react';
 
 export default function ProgressPage() {
@@ -29,7 +31,7 @@ export default function ProgressPage() {
   }, [syllabusTree, progress]);
 
   return (
-    <div className="space-y-7 max-w-4xl">
+    <div className="stagger space-y-7 max-w-4xl">
       <div>
         <h1 className="text-xl font-bold text-zinc-900 tracking-tight">
           Comprehensive Progress Analytics
@@ -40,14 +42,35 @@ export default function ProgressPage() {
       </div>
 
       {/* Global Summary */}
-      <div className="bg-white rounded-3xl p-6 sm:p-8 border border-zinc-200/80 shadow-xs space-y-5">
-        <div className="flex items-baseline justify-between">
-          <span className="text-xs font-bold text-zinc-500 uppercase tracking-wider">
-            Total Syllabus Coverage
-          </span>
-          <span className="text-3xl font-extrabold text-zinc-900">
-            {overall.percentage}%
-          </span>
+      <div className="aurora relative overflow-hidden bg-white rounded-3xl p-6 sm:p-8 border border-zinc-200/80 shadow-xs space-y-5">
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-4">
+            <GoalRing value={overall.percentage} size={104} stroke={9}>
+              <div className="text-center">
+                <div className="flex items-baseline justify-center gap-0.5">
+                  <AnimatedNumber
+                    value={overall.percentage}
+                    className="text-2xl font-extrabold tracking-tight text-zinc-900"
+                  />
+                  <span className="text-xs font-bold text-zinc-400">%</span>
+                </div>
+                <span className="text-[9px] font-bold uppercase tracking-wider text-zinc-400">
+                  covered
+                </span>
+              </div>
+            </GoalRing>
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-zinc-500">
+                Total Syllabus Coverage
+              </span>
+              <p className="mt-1 text-sm font-semibold text-zinc-800">
+                {overall.completed} topics completed
+              </p>
+              <p className="text-[11px] text-zinc-400">
+                across {syllabusTree.length} examination stages
+              </p>
+            </div>
+          </div>
         </div>
         <ProgressBar value={overall.percentage} height="md" color="auto" />
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
@@ -100,7 +123,7 @@ export default function ProgressPage() {
               <div
                 key={paperNode.id}
                 onClick={() => navigate('/node/' + paperNode.id)}
-                className="bg-white rounded-2xl p-4 border border-zinc-200/80 hover:border-pink-300 hover:shadow-xs cursor-pointer transition-all space-y-2 group"
+                className="hover-lift bg-white rounded-2xl p-4 border border-zinc-200/80 hover:border-pink-300 cursor-pointer space-y-2 group"
               >
                 <div className="flex items-start justify-between">
                   <div>

@@ -19,6 +19,7 @@ import {
 import { useState } from "react";
 import { useStudyStore } from "../../store/studyStore";
 import { openQuickJump } from "../../utils/quickJump";
+import { ThemeToggle } from "../ui/ThemeToggle";
 
 const bottomTabs = [
   { to: "/dashboard", label: "Home", icon: LayoutDashboard },
@@ -95,6 +96,7 @@ export function MobileNav() {
             <div className="text-xs font-bold text-zinc-400 px-3 uppercase tracking-wider mb-2">
               Navigation Menu
             </div>
+            <ThemeToggle className="mb-2 bg-zinc-50/70 dark:bg-zinc-800/40" />
             {moreItems.map(item => {
               const Icon = item.icon;
               return (

@@ -2,7 +2,9 @@ import { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
 import { formatDate } from '../utils/dates';
-import { RefreshCw, ChevronRight, CheckCircle2 } from 'lucide-react';
+import { AnimatedNumber } from '../components/ui/AnimatedNumber';
+import { EmptyState } from '../components/ui/EmptyState';
+import { RefreshCw, ChevronRight, CheckCircle2, Repeat2, CircleDashed, Sparkles } from 'lucide-react';
 import { toast } from 'react-hot-toast';
 
 type RevFilter = 'all' | 'zero' | 'once' | 'multiple' | 'needs_attention';
@@ -42,8 +44,28 @@ export default function RevisionPage() {
     { id: 'multiple', label: 'Multiple Revisions' },
   ];
 
+  const revisionStats = useMemo(() => {
+    let completed = 0;
+    let untouched = 0;
+    let revised = 0;
+    for (const node of leafTopics) {
+      const p = progress[node.id];
+      if (p?.status === 'out_of_syllabus') continue;
+      const count = revisions[node.id]?.revisionCount || 0;
+      if (p?.status === 'completed') completed += 1;
+      if (count === 0) untouched += 1;
+      else revised += 1;
+    }
+    return {
+      completed,
+      untouched,
+      revised,
+      needsAttention: Math.max(0, completed - revised),
+    };
+  }, [leafTopics, progress, revisions]);
+
   return (
-    <div className="space-y-6 max-w-4xl">
+    <div className="stagger space-y-6 max-w-4xl">
       <div>
         <h1 className="text-xl font-bold text-zinc-900 tracking-tight">
           Revision Tracker
@@ -53,13 +75,44 @@ export default function RevisionPage() {
         </p>
       </div>
 
+      {/* Revision summary */}
+      <div className="grid grid-cols-3 gap-3">
+        <div className="rounded-2xl border border-pink-100 bg-pink-50/60 p-3.5">
+          <Sparkles className="mb-1.5 h-3.5 w-3.5 text-pink-500" />
+          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
+            <AnimatedNumber value={revisionStats.revised} />
+          </div>
+          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+            Revised topics
+          </div>
+        </div>
+        <div className="rounded-2xl border border-amber-100 bg-amber-50/60 p-3.5">
+          <CircleDashed className="mb-1.5 h-3.5 w-3.5 text-amber-600" />
+          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
+            <AnimatedNumber value={revisionStats.needsAttention} />
+          </div>
+          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+            Needs attention
+          </div>
+        </div>
+        <div className="rounded-2xl border border-zinc-200 bg-white p-3.5">
+          <Repeat2 className="mb-1.5 h-3.5 w-3.5 text-zinc-400" />
+          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
+            <AnimatedNumber value={revisionStats.untouched} />
+          </div>
+          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
+            Awaiting revision
+          </div>
+        </div>
+      </div>
+
       {/* Filter Tabs */}
       <div className="flex items-center gap-1.5 flex-wrap">
         {filters.map(f => (
           <button
             key={f.id}
             onClick={() => setActiveFilter(f.id as RevFilter)}
-            className={'px-3 py-1.5 rounded-xl text-xs font-medium transition-all ' + (activeFilter === f.id ? 'bg-pink-500 text-white shadow-xs' : 'bg-white border border-zinc-200 text-zinc-600 hover:border-zinc-300')}
+            className={'px-3 py-1.5 rounded-xl text-xs font-medium transition-all ' + (activeFilter === f.id ? 'bg-gradient-to-r from-pink-500 to-violet-500 text-white shadow-xs' : 'bg-white border border-zinc-200 text-zinc-600 hover:border-pink-200 hover:text-pink-600')}
           >
             {f.label}
           </button>
@@ -73,15 +126,15 @@ export default function RevisionPage() {
         </div>
 
         {filteredTopics.length === 0 ? (
-          <div className="py-12 text-center text-xs text-zinc-400 space-y-2">
-            <RefreshCw className="w-6 h-6 text-zinc-300 mx-auto" />
-            <p>No topics matching current revision category.</p>
-          </div>
+          <EmptyState
+            icon={CheckCircle2}
+            title="Nothing in this revision bucket"
+            description="Choose another filter or mark topics complete to build your revision queue."
+          />
         ) : (
           <div className="divide-y divide-zinc-50">
             {filteredTopics.map(node => {
               const rev = revisions[node.id];
-              const p = progress[node.id];
               const count = rev?.revisionCount || 0;
 
               return (

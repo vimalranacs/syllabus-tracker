@@ -3,7 +3,8 @@ import { useStudyStore } from '../store/studyStore';
 import { getActiveUsername } from '../services/authService';
 import { resetProgress, resetEverything } from '../services/progressService';
 import { toast } from 'react-hot-toast';
-import { AlertTriangle, UserCheck, Trash2 } from 'lucide-react';
+import { AlertTriangle, UserCheck, Palette } from 'lucide-react';
+import { ThemeToggle } from '../components/ui/ThemeToggle';
 
 export default function Settings() {
   const { user, loadStudentData } = useStudyStore();
@@ -43,7 +44,7 @@ export default function Settings() {
   };
 
   return (
-    <div className="space-y-6 max-w-2xl">
+    <div className="stagger space-y-6 max-w-2xl">
       <div>
         <h1 className="text-xl font-bold text-zinc-900 tracking-tight">
           Application Settings
@@ -79,6 +80,20 @@ export default function Settings() {
             <span className="font-medium text-emerald-600">Username &amp; Password Verified</span>
           </div>
         </div>
+      </div>
+
+      {/* Appearance */}
+      <div className="bg-white rounded-3xl p-6 border border-zinc-200/80 shadow-xs space-y-3">
+        <div className="flex items-center gap-2">
+          <Palette className="w-4 h-4 text-pink-500" />
+          <h2 className="text-sm font-bold text-zinc-800 uppercase tracking-wider">
+            Appearance
+          </h2>
+        </div>
+        <p className="text-[11px] text-zinc-400">
+          Choose the theme that is easiest on your eyes. Your preference is saved on this device.
+        </p>
+        <ThemeToggle className="rounded-xl border border-zinc-200 bg-zinc-50/60" />
       </div>
 
       {/* Danger Zone */}

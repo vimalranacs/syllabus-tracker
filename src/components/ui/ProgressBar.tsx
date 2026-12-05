@@ -9,7 +9,7 @@ interface ProgressBarProps {
 export function ProgressBar({ value, className = "", height = "sm", color = "pink" }: ProgressBarProps) {
   const heights = { xs: "h-1", sm: "h-1.5", md: "h-2" };
   const colors = {
-    pink: "bg-pink-500",
+    pink: "bg-gradient-to-r from-pink-500 to-violet-500",
     green: "bg-emerald-500",
     blue: "bg-blue-500",
     amber: "bg-amber-400",
@@ -30,7 +30,7 @@ export function ProgressBar({ value, className = "", height = "sm", color = "pin
   return (
     <div className={"w-full bg-zinc-100 rounded-full overflow-hidden " + heights[height] + " " + className}>
       <div
-        className={heights[height] + " " + colors[resolvedColor] + " rounded-full transition-all duration-300"}
+        className={heights[height] + " " + colors[resolvedColor] + " rounded-full transition-all duration-700 ease-out"}
         style={{ width: clamped + "%" }}
         role="progressbar"
         aria-valuenow={clamped}
