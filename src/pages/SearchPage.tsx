@@ -1,7 +1,7 @@
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useStudyStore } from '../store/studyStore';
-import { Search, ChevronRight, BookOpen, Layers } from 'lucide-react';
+import { Search, ChevronRight } from 'lucide-react';
 import { StatusIcon } from '../components/ui/StatusIcon';
 import type { SyllabusNode } from '../types';
 
@@ -9,17 +9,6 @@ export default function SearchPage() {
   const [query, setQuery] = useState('');
   const { syllabusFlat, progress, getDisplayTitle } = useStudyStore();
   const navigate = useNavigate();
-
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
-        e.preventDefault();
-        document.getElementById('global-search-input')?.focus();
-      }
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -49,7 +38,7 @@ export default function SearchPage() {
           Global Syllabus Search
         </h1>
         <p className="text-xs text-zinc-400 mt-0.5">
-          Quickly jump to any subject, topic, or subtopic across 1,500+ records · <kbd className="bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded text-[10px] font-mono">Ctrl+K</kbd>
+          Quickly jump to any subject, topic, or subtopic across 1,500+ records · press <kbd className="bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded text-[10px] font-mono">Ctrl+K</kbd> anywhere for the quick palette
         </p>
       </div>
 

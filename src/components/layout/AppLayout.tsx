@@ -4,6 +4,7 @@ import { useStudyStore } from '../../store/studyStore';
 import { isAccessGranted } from '../../services/authService';
 import { Sidebar } from '../navigation/Sidebar';
 import { MobileNav } from '../navigation/MobileNav';
+import { QuickJump } from '../navigation/QuickJump';
 import { Toaster } from 'react-hot-toast';
 
 export function AppLayout() {
@@ -54,6 +55,8 @@ export function AppLayout() {
       <div className="lg:hidden">
         <MobileNav />
       </div>
+
+      <QuickJump />
 
       <Toaster
         position="bottom-right"

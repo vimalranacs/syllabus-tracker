@@ -7,7 +7,6 @@ import {
   ChevronRight,
   Layers,
   ListChecks,
-  CornerDownRight,
   Search,
   X,
 } from 'lucide-react';
@@ -65,8 +64,8 @@ function routeFor(node: SyllabusNode): string {
 }
 
 /**
- * The smallest unit in the syllabus. Tapping the row opens the status picker
- * right here — no page change — while the arrow opens the notes/revision page.
+ * The smallest unit in the syllabus. Tapping the row opens the notes/revision
+ * page, while the status chip opens the picker without leaving the list.
  */
 function TopicRow({
   leaf,
@@ -81,30 +80,34 @@ function TopicRow({
 }) {
   const navigate = useNavigate();
   const { progress, getDisplayTitle, updateItemStatus, user } = useStudyStore();
-  const [menuOpen, setMenuOpen] = useState(false);
   const isAdmin = user?.role === 'admin';
   const status = progress[leaf.id]?.status || 'not_started';
   const meta = STATUS_META[status];
 
   return (
     <div
-      onClick={() => {
-        if (!isAdmin) setMenuOpen(true);
-      }}
-      title={isAdmin ? undefined : 'Tap to mark this topic'}
+      onClick={() => navigate('/topic/' + leaf.id)}
+      title="Open topic"
       className={
-        'group flex items-center gap-2.5 px-3 sm:px-4 py-2.5 border-l-4 transition-colors hover:bg-zinc-50/80 ' +
+        'group flex items-center gap-2.5 px-3 sm:px-4 py-2.5 border-l-4 cursor-pointer transition-colors hover:bg-zinc-50/80 ' +
         meta.row +
         ' ' +
         meta.accent +
         (isFirst ? ' rounded-t-2xl' : '') +
         (isLast ? ' rounded-b-2xl' : '') +
-        (!isFirst ? ' border-t border-t-zinc-100' : '') +
-        (isAdmin ? '' : ' cursor-pointer')
+        (!isFirst ? ' border-t border-t-zinc-100' : '')
       }
     >
       <span className={'w-2.5 h-2.5 rounded-full flex-shrink-0 ' + meta.dot} />
-      <div className="flex-1 min-w-0 px-1 py-0.5">
+      <button
+        type="button"
+        onClick={event => {
+          event.stopPropagation();
+          navigate('/topic/' + leaf.id);
+        }}
+        title="Open topic"
+        className="min-w-0 flex-1 px-1 py-0.5 text-left"
+      >
         {via && (
           <span className="block text-[9px] font-bold uppercase tracking-wider text-zinc-400 mb-0.5">
             {getDisplayTitle(via)}
@@ -127,25 +130,13 @@ function TopicRow({
             UP
           </span>
         )}
-      </div>
+      </button>
       <StatusMenu
         status={status}
-        open={menuOpen}
-        onOpenChange={setMenuOpen}
         disabled={isAdmin}
         onChange={newStatus => updateItemStatus(leaf.id, newStatus, leaf.displayTitle)}
       />
-      <button
-        onClick={event => {
-          event.stopPropagation();
-          navigate('/topic/' + leaf.id);
-        }}
-        aria-label="Open notes and revisions"
-        title="Notes & revisions"
-        className="p-1 rounded-md text-zinc-300 hover:text-pink-600 hover:bg-white transition-colors flex-shrink-0"
-      >
-        <CornerDownRight className="w-3.5 h-3.5" />
-      </button>
+      <ChevronRight className="w-4 h-4 flex-shrink-0 text-zinc-300 transition-colors group-hover:text-pink-500" />
     </div>
   );
 }
@@ -306,8 +297,8 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
             </h2>
             <p className="text-[11px] text-zinc-400 mt-0.5">
               {sections.length > 0
-                ? `Open a ${nodeKindLabel(sections[0]).toLowerCase()} to browse what is inside`
-                : 'Tap a status chip to mark each topic'}
+                ? `Open a ${nodeKindLabel(sections[0]).toLowerCase()} to browse what is inside, or tap a topic to see its notes`
+                : 'Open a topic to see its notes, or tap a status chip to mark it'}
             </p>
           </div>
           <span className="text-[10px] font-bold text-zinc-500 bg-zinc-100 px-2 py-1 rounded-md tabular-nums flex-shrink-0">
@@ -529,7 +520,7 @@ export function SyllabusNavigator({ root }: SyllabusNavigatorProps) {
                 <div className="flex items-center justify-between gap-2 flex-wrap">
                   <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-zinc-400">
                     <ListChecks className="w-3.5 h-3.5" />
-                    <span>Topics to mark</span>
+                    <span>Topics</span>
                   </div>
                   <StatusLegend />
                 </div>

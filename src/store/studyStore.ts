@@ -318,9 +318,12 @@ export const useStudyStore = create<StudyState>((set, get) => ({
     const uid = get().user?.uid;
     if (!uid) return 'error';
 
-    const duplicate = Boolean(input.itemId) && get().planEntries.some(
-      entry => entry.date === input.date && entry.itemId === input.itemId
-    );
+    const customTitle = input.title.trim().toLowerCase();
+    const duplicate = get().planEntries.some(entry => {
+      if (entry.date !== input.date) return false;
+      if (input.itemId) return entry.itemId === input.itemId;
+      return !entry.itemId && entry.title.trim().toLowerCase() === customTitle;
+    });
     if (duplicate) return 'duplicate';
 
     try {

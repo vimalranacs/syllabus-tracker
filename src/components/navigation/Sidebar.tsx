@@ -17,6 +17,7 @@ import {
   CalendarDays
 } from "lucide-react";
 import { useStudyStore } from "../../store/studyStore";
+import { openQuickJump } from "../../utils/quickJump";
 
 interface SidebarProps {
   collapsed: boolean;
@@ -107,6 +108,27 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
           title={collapsed ? "Expand sidebar" : "Collapse sidebar"}
         >
           <ChevronLeft className={"w-4 h-4 transition-transform duration-300 " + (collapsed ? "rotate-180" : "")} />
+        </button>
+      </div>
+
+      <div className="px-2 pt-3">
+        <button
+          onClick={openQuickJump}
+          title="Quick jump (Ctrl+K)"
+          className={
+            "flex w-full items-center gap-3 rounded-xl border border-zinc-200 bg-zinc-50/70 px-3 py-2 text-xs text-zinc-500 transition-colors hover:border-zinc-300 hover:bg-white hover:text-zinc-800 " +
+            (collapsed ? "justify-center px-0" : "")
+          }
+        >
+          <Search className="w-4 h-4 flex-shrink-0" />
+          {!collapsed && (
+            <>
+              <span className="flex-1 text-left font-medium">Quick jump</span>
+              <kbd className="rounded border border-zinc-200 bg-white px-1.5 py-0.5 font-mono text-[9px] text-zinc-400">
+                Ctrl K
+              </kbd>
+            </>
+          )}
         </button>
       </div>
 

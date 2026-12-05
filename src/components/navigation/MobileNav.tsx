@@ -18,13 +18,13 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { useStudyStore } from "../../store/studyStore";
+import { openQuickJump } from "../../utils/quickJump";
 
 const bottomTabs = [
   { to: "/dashboard", label: "Home", icon: LayoutDashboard },
   { to: "/prelims", label: "Prelims", icon: BookOpen },
   { to: "/mocks", label: "Mocks", icon: ClipboardList },
   { to: "/revision", label: "Revision", icon: RefreshCw },
-  { to: "/search", label: "Search", icon: Search },
 ];
 
 export function MobileNav() {
@@ -68,6 +68,13 @@ export function MobileNav() {
             </NavLink>
           );
         })}
+        <button
+          onClick={openQuickJump}
+          className="flex flex-col items-center py-1.5 px-3 rounded-lg text-[10px] font-medium text-zinc-500 hover:text-zinc-900"
+        >
+          <Search className="w-4 h-4 mb-0.5" />
+          <span>Search</span>
+        </button>
         <button
           onClick={() => setDrawerOpen(true)}
           className="flex flex-col items-center py-1.5 px-3 rounded-lg text-[10px] font-medium text-zinc-500 hover:text-zinc-900"

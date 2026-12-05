@@ -44,6 +44,7 @@ interface PlanRowProps {
   onToggle: () => void;
   onRemove: () => void;
   onOpen?: () => void;
+  custom?: boolean;
   moveLabel?: string;
   onMove?: () => void;
 }
@@ -55,6 +56,7 @@ function PlanRow({
   onToggle,
   onRemove,
   onOpen,
+  custom = false,
   moveLabel,
   onMove,
 }: PlanRowProps) {
@@ -84,14 +86,21 @@ function PlanRow({
           <button
             onClick={onOpen}
             className={titleClass + ' hover:text-pink-600'}
-            title="Open topic"
+            title={title}
           >
             {title}
           </button>
         ) : (
-          <div className={titleClass}>{title}</div>
+          <div className={titleClass} title={title}>{title}</div>
         )}
-        <div className="text-[10px] text-zinc-400 truncate">{path}</div>
+        <div className="flex items-center gap-1 text-[10px] text-zinc-400">
+          {custom && (
+            <span className="shrink-0 rounded bg-zinc-100 px-1 py-px text-[9px] font-bold uppercase tracking-wide text-zinc-500">
+              Custom
+            </span>
+          )}
+          <span className="truncate">{path}</span>
+        </div>
       </div>
 
       {moveLabel && onMove && (
@@ -133,6 +142,9 @@ export default function WeeklyPlan() {
   const [addDate, setAddDate] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [addingId, setAddingId] = useState<string | null>(null);
+  const [customOpen, setCustomOpen] = useState(false);
+  const [customTitle, setCustomTitle] = useState('');
+  const [customAdding, setCustomAdding] = useState(false);
 
   const todayKey = toDateKey(new Date());
   const weekDays = useMemo(() => getWeekDays(weekStart), [weekStart]);
@@ -241,11 +253,15 @@ export default function WeeklyPlan() {
   const openAdd = (dateKey: string) => {
     setAddDate(dateKey);
     setQuery('');
+    setCustomOpen(false);
+    setCustomTitle('');
   };
 
   const closeAdd = () => {
     setAddDate(null);
     setQuery('');
+    setCustomOpen(false);
+    setCustomTitle('');
   };
 
   const handleAdd = async (node: SyllabusNode) => {
@@ -268,6 +284,31 @@ export default function WeeklyPlan() {
       toast('Already planned for this day', { id: 'plan-add' });
     } else {
       toast.error('Could not add this topic', { id: 'plan-add' });
+    }
+  };
+
+  const handleAddCustom = async () => {
+    if (!addDate) return;
+    const title = customTitle.trim();
+    if (!title) return;
+
+    setCustomAdding(true);
+    const result = await addPlanEntry({
+      date: addDate,
+      title,
+      subject: 'Custom',
+      path: ['Custom'],
+    });
+    setCustomAdding(false);
+
+    if (result === 'ok') {
+      toast.success(`Added "${title}" to ${formatDayShort(addDate)}`, { id: 'plan-custom' });
+      setCustomOpen(false);
+      setCustomTitle('');
+    } else if (result === 'duplicate') {
+      toast('That topic is already planned for this day', { id: 'plan-custom' });
+    } else {
+      toast.error('Could not add your topic', { id: 'plan-custom' });
     }
   };
 
@@ -431,6 +472,7 @@ export default function WeeklyPlan() {
                               onToggle={() => handleToggle(entry)}
                               onRemove={() => handleRemove(entry)}
                               onOpen={node ? () => navigate('/topic/' + node.id) : undefined}
+                              custom={!entry.itemId}
                             />
                           );
                         })}
@@ -487,6 +529,7 @@ export default function WeeklyPlan() {
                           onToggle={() => handleToggle(entry)}
                           onRemove={() => handleRemove(entry)}
                           onOpen={node ? () => navigate('/topic/' + node.id) : undefined}
+                          custom={!entry.itemId}
                           moveLabel="Move to today"
                           onMove={() => handleMoveToToday(entry)}
                         />
@@ -578,6 +621,71 @@ export default function WeeklyPlan() {
                   );
                 })}
               </div>
+            )}
+          </div>
+
+          <div className="rounded-2xl border border-dashed border-zinc-200 bg-zinc-50/50 p-3">
+            {!customOpen ? (
+              <button
+                onClick={() => setCustomOpen(true)}
+                className="flex w-full items-center gap-3 text-left"
+              >
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-zinc-200 bg-white text-pink-600">
+                  <Plus className="w-3.5 h-3.5" />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-xs font-semibold text-zinc-800">
+                    Write your own topic
+                  </span>
+                  <span className="block text-[10px] text-zinc-400">
+                    Not in the syllabus? Add it just for this day.
+                  </span>
+                </span>
+                <ChevronRight className="w-4 h-4 shrink-0 text-zinc-300" />
+              </button>
+            ) : (
+              <form
+                onSubmit={event => {
+                  event.preventDefault();
+                  handleAddCustom();
+                }}
+                className="space-y-2"
+              >
+                <label
+                  htmlFor="custom-topic-title"
+                  className="block text-[10px] font-bold uppercase tracking-wider text-zinc-400"
+                >
+                  Your own topic
+                </label>
+                <input
+                  id="custom-topic-title"
+                  value={customTitle}
+                  onChange={event => setCustomTitle(event.target.value)}
+                  maxLength={120}
+                  autoFocus
+                  placeholder="e.g. UP Special: Local self-government"
+                  className="w-full rounded-xl border border-zinc-200 bg-white px-3 py-2 text-sm text-zinc-800 placeholder:text-zinc-400 focus:outline-none focus:border-pink-400 focus:ring-2 focus:ring-pink-100"
+                />
+                <div className="flex items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setCustomOpen(false);
+                      setCustomTitle('');
+                    }}
+                    className="rounded-lg px-2 py-1 text-[11px] font-medium text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-zinc-700"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={!customTitle.trim() || customAdding}
+                    className="rounded-lg bg-pink-500 px-3 py-1.5 text-[11px] font-semibold text-white transition-colors hover:bg-pink-600 disabled:cursor-not-allowed disabled:opacity-50"
+                  >
+                    {customAdding ? 'Adding...' : 'Add to this day'}
+                  </button>
+                </div>
+              </form>
             )}
           </div>
 
