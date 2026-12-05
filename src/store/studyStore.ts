@@ -9,7 +9,10 @@ import type {
   OverrideEntry,
   UserProfile,
   ItemStatus,
-  Priority
+  Priority,
+  PlanEntry,
+  PlanEntryInput,
+  PlanStatus
 } from '../types';
 import { loadSyllabusData } from '../data/syllabusLoader';
 import { normalizeSyllabus, flattenNodes } from '../data/syllabusNormalizer';
@@ -33,6 +36,15 @@ import {
   deleteCustomTopic as deleteCustomTopicService
 } from '../services/progressService';
 import { updateLastActive, revokeAccess } from '../services/authService';
+import {
+  getAllPlanEntries,
+  createPlanEntry as createPlanEntryService,
+  updatePlanEntryStatus,
+  movePlanEntry as movePlanEntryService,
+  deletePlanEntry as deletePlanEntryService,
+  subscribePlan,
+  sortPlanEntries
+} from '../services/planService';
 import type { Unsubscribe } from 'firebase/firestore';
 
 interface StudyState {
@@ -50,6 +62,7 @@ interface StudyState {
   activity: ActivityEntry[];
   customTopics: CustomTopicEntry[];
   overrides: Record<string, OverrideEntry>;
+  planEntries: PlanEntry[];
   studentDataLoading: boolean;
 
   _unsubscribers: Unsubscribe[];
@@ -72,6 +85,10 @@ interface StudyState {
   deleteCustomTopic: (topicId: string) => Promise<void>;
   renameItem: (itemId: string, originalTitle: string, newTitle: string) => Promise<void>;
   restoreItemName: (itemId: string) => Promise<void>;
+  addPlanEntry: (input: PlanEntryInput) => Promise<'ok' | 'duplicate' | 'error'>;
+  togglePlanEntry: (entryId: string) => Promise<void>;
+  movePlanEntry: (entryId: string, date: string) => Promise<'ok' | 'duplicate' | 'error'>;
+  removePlanEntry: (entryId: string) => Promise<void>;
 
   getDisplayTitle: (node: SyllabusNode) => string;
 }
@@ -89,6 +106,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
   activity: [],
   customTopics: [],
   overrides: {},
+  planEntries: [],
   studentDataLoading: false,
   _unsubscribers: [],
 
@@ -106,6 +124,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
       activity: [],
       customTopics: [],
       overrides: {},
+      planEntries: [],
     });
   },
 
@@ -125,14 +144,15 @@ export const useStudyStore = create<StudyState>((set, get) => ({
   loadStudentData: async (uid: string) => {
     set({ studentDataLoading: true });
     try {
-      const [progress, notes, revisions, customTopics, overrides] = await Promise.all([
+      const [progress, notes, revisions, customTopics, overrides, planEntries] = await Promise.all([
         getAllProgress(uid),
         getAllNotes(uid),
         getAllRevisions(uid),
         getAllCustomTopics(uid),
         getAllOverrides(uid),
+        getAllPlanEntries(uid),
       ]);
-      set({ progress, notes, revisions, customTopics, overrides, studentDataLoading: false });
+      set({ progress, notes, revisions, customTopics, overrides, planEntries, studentDataLoading: false });
     } catch {
       set({ studentDataLoading: false });
     }
@@ -144,6 +164,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
 
     unsubs.push(subscribeProgress(uid, (progress) => set({ progress })));
     unsubs.push(subscribeActivity(uid, (activity) => set({ activity })));
+    unsubs.push(subscribePlan(uid, (planEntries) => set({ planEntries })));
 
     set({ _unsubscribers: unsubs });
   },
@@ -291,6 +312,94 @@ export const useStudyStore = create<StudyState>((set, get) => ({
       delete overrides[itemId];
       return { overrides };
     });
+  },
+
+  addPlanEntry: async (input) => {
+    const uid = get().user?.uid;
+    if (!uid) return 'error';
+
+    const duplicate = Boolean(input.itemId) && get().planEntries.some(
+      entry => entry.date === input.date && entry.itemId === input.itemId
+    );
+    if (duplicate) return 'duplicate';
+
+    try {
+      const entry = await createPlanEntryService(uid, input);
+      set(state => ({
+        planEntries: state.planEntries.some(item => item.id === entry.id)
+          ? state.planEntries
+          : sortPlanEntries([...state.planEntries, entry]),
+      }));
+      return 'ok';
+    } catch (error) {
+      console.error('Failed to add study plan item', error);
+      return 'error';
+    }
+  },
+
+  togglePlanEntry: async (entryId) => {
+    const uid = get().user?.uid;
+    if (!uid) return;
+    const entry = get().planEntries.find(item => item.id === entryId);
+    if (!entry) return;
+
+    const status: PlanStatus = entry.status === 'done' ? 'planned' : 'done';
+    try {
+      await updatePlanEntryStatus(uid, entryId, status);
+      set(state => ({
+        planEntries: state.planEntries.map(item =>
+          item.id === entryId
+            ? { ...item, status, updatedAt: new Date().toISOString() }
+            : item
+        ),
+      }));
+    } catch (error) {
+      console.error('Failed to update study plan item', error);
+      throw new Error('Could not update the plan item.');
+    }
+  },
+
+  movePlanEntry: async (entryId, date) => {
+    const uid = get().user?.uid;
+    if (!uid) return 'error';
+    const entry = get().planEntries.find(item => item.id === entryId);
+    if (!entry) return 'error';
+
+    const duplicate = Boolean(entry.itemId) && get().planEntries.some(
+      item => item.id !== entryId && item.date === date && item.itemId === entry.itemId
+    );
+    if (duplicate) return 'duplicate';
+
+    try {
+      await movePlanEntryService(uid, entryId, date);
+      set(state => ({
+        planEntries: sortPlanEntries(
+          state.planEntries.map(item =>
+            item.id === entryId
+              ? { ...item, date, updatedAt: new Date().toISOString() }
+              : item
+          )
+        ),
+      }));
+      return 'ok';
+    } catch (error) {
+      console.error('Failed to move study plan item', error);
+      return 'error';
+    }
+  },
+
+  removePlanEntry: async (entryId) => {
+    const uid = get().user?.uid;
+    if (!uid) return;
+    try {
+      await deletePlanEntryService(uid, entryId);
+      set(state => ({
+        planEntries: state.planEntries.filter(item => item.id !== entryId),
+      }));
+    } catch (error) {
+      console.error('Failed to remove study plan item', error);
+      throw new Error('Could not remove the plan item.');
+    }
   },
 
   getDisplayTitle: (node: SyllabusNode) => {

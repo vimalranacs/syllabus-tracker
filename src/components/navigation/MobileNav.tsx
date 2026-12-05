@@ -13,7 +13,8 @@ import {
   Shield,
   ClipboardList,
   History,
-  LogOut
+  LogOut,
+  CalendarDays
 } from "lucide-react";
 import { useState } from "react";
 import { useStudyStore } from "../../store/studyStore";
@@ -37,6 +38,7 @@ export function MobileNav() {
   };
 
   const moreItems = [
+    { to: "/plan", label: "Weekly Plan", icon: CalendarDays },
     { to: "/mains", label: "Mains Syllabus", icon: GraduationCap },
     { to: "/mock-history", label: "Mock History", icon: History },
     { to: "/progress", label: "Progress Analytics", icon: BarChart3 },

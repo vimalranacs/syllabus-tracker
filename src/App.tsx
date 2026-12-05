@@ -11,6 +11,7 @@ import TopicDetail from './pages/TopicDetail';
 import SearchPage from './pages/SearchPage';
 import RevisionPage from './pages/RevisionPage';
 import ProgressPage from './pages/ProgressPage';
+import WeeklyPlan from './pages/WeeklyPlan';
 import StagePage from './pages/StagePage';
 import ManageSyllabus from './pages/ManageSyllabus';
 import ImportExport from './pages/ImportExport';
@@ -62,6 +63,7 @@ function App() {
           <Route path="/node/:nodeId" element={<SyllabusNodePage />} />
           <Route path="/topic/:topicId" element={<TopicDetail />} />
           <Route path="/progress" element={<ProgressPage />} />
+          <Route path="/plan" element={<WeeklyPlan />} />
           <Route path="/revision" element={<RevisionPage />} />
           <Route path="/search" element={<SearchPage />} />
           <Route path="/mocks" element={<MocksPage />} />

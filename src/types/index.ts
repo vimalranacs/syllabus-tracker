@@ -85,6 +85,24 @@ export interface OverrideEntry {
   updatedAt: string | null;
 }
 
+export type PlanStatus = 'planned' | 'done';
+
+export interface PlanEntry {
+  id: string;
+  /** Local calendar date in YYYY-MM-DD form. */
+  date: string;
+  /** Syllabus leaf id when the plan item came from the syllabus. */
+  itemId?: string;
+  title: string;
+  subject: string;
+  path: string[];
+  status: PlanStatus;
+  createdAt: string | null;
+  updatedAt: string | null;
+}
+
+export type PlanEntryInput = Omit<PlanEntry, 'id' | 'createdAt' | 'updatedAt' | 'status'>;
+
 export interface UserProfile {
   uid: string;
   displayName: string;

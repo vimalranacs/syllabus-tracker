@@ -6,6 +6,7 @@ import { ProgressBar } from '../components/ui/ProgressBar';
 import { formatRelativeTime } from '../utils/dates';
 import {
   ArrowRight,
+  CalendarDays,
   Compass
 } from 'lucide-react';
 
@@ -86,9 +87,18 @@ export default function Dashboard() {
             UPPSC Review Officer / Assistant Review Officer Preparation
           </p>
         </div>
-        <div className="flex items-center gap-2 text-xs text-zinc-400 self-start sm:self-auto">
-          <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-          <span>Online Progress Sync</span>
+        <div className="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+          <button
+            onClick={() => navigate('/plan')}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-semibold text-pink-600 bg-pink-50 border border-pink-100 hover:bg-pink-100 transition-colors"
+          >
+            <CalendarDays className="w-3.5 h-3.5" />
+            Weekly Plan
+          </button>
+          <div className="flex items-center gap-2 text-xs text-zinc-400">
+            <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span>Online Progress Sync</span>
+          </div>
         </div>
       </div>
 

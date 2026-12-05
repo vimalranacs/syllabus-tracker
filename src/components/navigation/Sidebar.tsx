@@ -13,7 +13,8 @@ import {
   LogOut,
   Sparkles,
   ClipboardList,
-  History
+  History,
+  CalendarDays
 } from "lucide-react";
 import { useStudyStore } from "../../store/studyStore";
 
@@ -40,6 +41,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
     {
       title: "PREPARATION",
       items: [
+        { to: "/plan", label: "Weekly Plan", icon: CalendarDays },
         { to: "/prelims", label: "Prelims", icon: BookOpen },
         { to: "/mains", label: "Mains", icon: GraduationCap },
       ]
