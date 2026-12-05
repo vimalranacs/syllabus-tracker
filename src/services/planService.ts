@@ -2,6 +2,7 @@ import {
   collection,
   deleteDoc,
   doc,
+  getDoc,
   getDocs,
   onSnapshot,
   serverTimestamp,
@@ -9,10 +10,12 @@ import {
   type Unsubscribe,
 } from 'firebase/firestore';
 import { db, isFirebaseConfigured } from '../lib/firebase';
-import type { PlanEntry, PlanEntryInput, PlanStatus } from '../types';
+import type { DayPlan, PlanEntry, PlanEntryInput, PlanStatus } from '../types';
 
 const LOCAL_STORAGE_PREFIX = 'ro_aro_';
 const PLAN_COLLECTION = 'plan';
+const PLAN_SETTINGS_COLLECTION = 'planSettings';
+const PLAN_DAYS_DOC = 'days';
 
 function getLocal<T>(key: string, fallback: T): T {
   try {
@@ -33,6 +36,10 @@ function setLocal<T>(key: string, value: T): void {
 
 function planLocalKey(studentId: string): string {
   return 'plan_' + studentId;
+}
+
+function planDaysLocalKey(studentId: string): string {
+  return 'planDays_' + studentId;
 }
 
 function makePlanId(): string {
@@ -62,9 +69,25 @@ function toPlanEntry(id: string, data: Record<string, unknown>): PlanEntry {
     subject: typeof data.subject === 'string' ? data.subject : '',
     path: rawPath.filter((part): part is string => typeof part === 'string'),
     status: data.status === 'done' ? 'done' : 'planned',
+    durationMins:
+      typeof data.durationMins === 'number' && data.durationMins > 0
+        ? data.durationMins
+        : null,
     createdAt: timestampToIso(data.createdAt),
     updatedAt: timestampToIso(data.updatedAt),
   };
+}
+
+function toDayPlan(date: string, data: Record<string, unknown>): DayPlan {
+  const studyMinutes =
+    typeof data.studyMinutes === 'number' && data.studyMinutes > 0
+      ? Math.round(data.studyMinutes)
+      : null;
+  const startTime =
+    typeof data.startTime === 'string' && /^\d{2}:\d{2}$/.test(data.startTime)
+      ? data.startTime
+      : null;
+  return { date, studyMinutes, startTime };
 }
 
 export function sortPlanEntries(entries: PlanEntry[]): PlanEntry[] {
@@ -206,6 +229,71 @@ export function subscribePlan(
     },
     error => {
       console.error('Failed to sync study plan', error);
+      onError?.(error);
+    }
+  );
+}
+
+function mapDayPlans(raw: unknown): Record<string, DayPlan> {
+  const days: Record<string, DayPlan> = {};
+  if (!raw || typeof raw !== 'object') return days;
+  for (const [date, value] of Object.entries(raw as Record<string, unknown>)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+    if (!value || typeof value !== 'object') continue;
+    days[date] = toDayPlan(date, value as Record<string, unknown>);
+  }
+  return days;
+}
+
+export async function getAllDayPlans(studentId: string): Promise<Record<string, DayPlan>> {
+  if (!isFirebaseConfigured) {
+    return mapDayPlans(getLocal<Record<string, DayPlan>>(planDaysLocalKey(studentId), {}));
+  }
+
+  try {
+    const snap = await getDoc(
+      doc(db, 'students', studentId, PLAN_SETTINGS_COLLECTION, PLAN_DAYS_DOC)
+    );
+    if (!snap.exists()) return {};
+    return mapDayPlans(snap.data().days);
+  } catch (error) {
+    console.error('Failed to load study-time settings', error);
+    return {};
+  }
+}
+
+export async function saveDayPlans(
+  studentId: string,
+  days: Record<string, DayPlan>
+): Promise<void> {
+  if (!isFirebaseConfigured) {
+    setLocal(planDaysLocalKey(studentId), days);
+    return;
+  }
+
+  await setDoc(
+    doc(db, 'students', studentId, PLAN_SETTINGS_COLLECTION, PLAN_DAYS_DOC),
+    { days, updatedAt: serverTimestamp() }
+  );
+}
+
+export function subscribeDayPlans(
+  studentId: string,
+  callback: (days: Record<string, DayPlan>) => void,
+  onError?: (error: unknown) => void
+): Unsubscribe {
+  if (!isFirebaseConfigured) {
+    callback(mapDayPlans(getLocal<Record<string, DayPlan>>(planDaysLocalKey(studentId), {})));
+    return () => {};
+  }
+
+  return onSnapshot(
+    doc(db, 'students', studentId, PLAN_SETTINGS_COLLECTION, PLAN_DAYS_DOC),
+    snap => {
+      callback(snap.exists() ? mapDayPlans(snap.data().days) : {});
+    },
+    error => {
+      console.error('Failed to sync study-time settings', error);
       onError?.(error);
     }
   );

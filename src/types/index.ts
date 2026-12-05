@@ -97,11 +97,23 @@ export interface PlanEntry {
   subject: string;
   path: string[];
   status: PlanStatus;
+  /** Optional explicit minutes for this topic; falls back to an even split. */
+  durationMins?: number | null;
   createdAt: string | null;
   updatedAt: string | null;
 }
 
 export type PlanEntryInput = Omit<PlanEntry, 'id' | 'createdAt' | 'updatedAt' | 'status'>;
+
+/** Optional per-day study-time settings. Every field can be left empty. */
+export interface DayPlan {
+  /** Local calendar date in YYYY-MM-DD form. */
+  date: string;
+  /** How many minutes are available to study that day. */
+  studyMinutes?: number | null;
+  /** Optional local start time in HH:mm (24-hour). */
+  startTime?: string | null;
+}
 
 export interface UserProfile {
   uid: string;

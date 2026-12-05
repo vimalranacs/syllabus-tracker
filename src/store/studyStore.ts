@@ -12,7 +12,8 @@ import type {
   Priority,
   PlanEntry,
   PlanEntryInput,
-  PlanStatus
+  PlanStatus,
+  DayPlan
 } from '../types';
 import { loadSyllabusData } from '../data/syllabusLoader';
 import { normalizeSyllabus, flattenNodes } from '../data/syllabusNormalizer';
@@ -43,6 +44,9 @@ import {
   movePlanEntry as movePlanEntryService,
   deletePlanEntry as deletePlanEntryService,
   subscribePlan,
+  getAllDayPlans,
+  saveDayPlans,
+  subscribeDayPlans,
   sortPlanEntries
 } from '../services/planService';
 import type { Unsubscribe } from 'firebase/firestore';
@@ -63,6 +67,7 @@ interface StudyState {
   customTopics: CustomTopicEntry[];
   overrides: Record<string, OverrideEntry>;
   planEntries: PlanEntry[];
+  dayPlans: Record<string, DayPlan>;
   studentDataLoading: boolean;
 
   _unsubscribers: Unsubscribe[];
@@ -89,6 +94,7 @@ interface StudyState {
   togglePlanEntry: (entryId: string) => Promise<void>;
   movePlanEntry: (entryId: string, date: string) => Promise<'ok' | 'duplicate' | 'error'>;
   removePlanEntry: (entryId: string) => Promise<void>;
+  setDayPlan: (date: string, patch: Partial<Omit<DayPlan, 'date'>>) => Promise<void>;
 
   getDisplayTitle: (node: SyllabusNode) => string;
 }
@@ -107,6 +113,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
   customTopics: [],
   overrides: {},
   planEntries: [],
+  dayPlans: {},
   studentDataLoading: false,
   _unsubscribers: [],
 
@@ -125,6 +132,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
       customTopics: [],
       overrides: {},
       planEntries: [],
+      dayPlans: {},
     });
   },
 
@@ -144,15 +152,16 @@ export const useStudyStore = create<StudyState>((set, get) => ({
   loadStudentData: async (uid: string) => {
     set({ studentDataLoading: true });
     try {
-      const [progress, notes, revisions, customTopics, overrides, planEntries] = await Promise.all([
+      const [progress, notes, revisions, customTopics, overrides, planEntries, dayPlans] = await Promise.all([
         getAllProgress(uid),
         getAllNotes(uid),
         getAllRevisions(uid),
         getAllCustomTopics(uid),
         getAllOverrides(uid),
         getAllPlanEntries(uid),
+        getAllDayPlans(uid),
       ]);
-      set({ progress, notes, revisions, customTopics, overrides, planEntries, studentDataLoading: false });
+      set({ progress, notes, revisions, customTopics, overrides, planEntries, dayPlans, studentDataLoading: false });
     } catch {
       set({ studentDataLoading: false });
     }
@@ -165,6 +174,7 @@ export const useStudyStore = create<StudyState>((set, get) => ({
     unsubs.push(subscribeProgress(uid, (progress) => set({ progress })));
     unsubs.push(subscribeActivity(uid, (activity) => set({ activity })));
     unsubs.push(subscribePlan(uid, (planEntries) => set({ planEntries })));
+    unsubs.push(subscribeDayPlans(uid, (dayPlans) => set({ dayPlans })));
 
     set({ _unsubscribers: unsubs });
   },
@@ -402,6 +412,21 @@ export const useStudyStore = create<StudyState>((set, get) => ({
     } catch (error) {
       console.error('Failed to remove study plan item', error);
       throw new Error('Could not remove the plan item.');
+    }
+  },
+
+  setDayPlan: async (date, patch) => {
+    const uid = get().user?.uid;
+    if (!uid) return;
+    const current = get().dayPlans[date] || { date };
+    const nextDay: DayPlan = { ...current, ...patch, date };
+    const next = { ...get().dayPlans, [date]: nextDay };
+    set({ dayPlans: next });
+    try {
+      await saveDayPlans(uid, next);
+    } catch (error) {
+      console.error('Failed to save study-time settings', error);
+      throw new Error('Could not save study time.');
     }
   },
 
