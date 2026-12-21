@@ -1,0 +1,2514 @@
+{
+  "mockId": "vice-president-100",
+  "title": "Vice-President of India",
+  "category": "Indian Polity",
+  "description": "100 MCQs (40 easy, 40 moderate, 20 hard) on the Vice-President of India: Articles 63–71, election, term, removal, ex-officio Chairman of Rajya Sabha and acting as President. Exam-pattern practice questions, not verified PYQs.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "vice-president",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "VP-Q1",
+      "question": "The Vice-President of India is dealt with under Articles:",
+      "options": [
+        {
+          "id": "a",
+          "text": "52–62"
+        },
+        {
+          "id": "b",
+          "text": "63–71"
+        },
+        {
+          "id": "c",
+          "text": "72–78"
+        },
+        {
+          "id": "d",
+          "text": "79–122"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Articles 63–71 deal with the Vice-President."
+    },
+    {
+      "id": "VP-Q2",
+      "question": "The Vice-President is elected by an electoral college consisting of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elected MPs only"
+        },
+        {
+          "id": "b",
+          "text": "Elected MLAs only"
+        },
+        {
+          "id": "c",
+          "text": "Members of both Houses of Parliament (elected and nominated)"
+        },
+        {
+          "id": "d",
+          "text": "Members of State Legislatures"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 66: electoral college of both Houses (elected + nominated)."
+    },
+    {
+      "id": "VP-Q3",
+      "question": "The Vice-President holds office for a term of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 years"
+        },
+        {
+          "id": "b",
+          "text": "4 years"
+        },
+        {
+          "id": "c",
+          "text": "5 years"
+        },
+        {
+          "id": "d",
+          "text": "6 years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 67: term of five years."
+    },
+    {
+      "id": "VP-Q4",
+      "question": "The Vice-President is ex-officio:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Speaker of Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 64: VP is ex-officio Chairman of the Council of States."
+    },
+    {
+      "id": "VP-Q5",
+      "question": "The Vice-President acts as President when there is a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vacancy in the Vice-President's office"
+        },
+        {
+          "id": "b",
+          "text": "Vacancy in the President's office"
+        },
+        {
+          "id": "c",
+          "text": "Dissolution of Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "National Emergency"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 65: VP acts as President during a casual vacancy."
+    },
+    {
+      "id": "VP-Q6",
+      "question": "The first Vice-President of India was:",
+      "options": [
+        {
+          "id": "a",
+          "text": "S. Radhakrishnan"
+        },
+        {
+          "id": "b",
+          "text": "V.V. Giri"
+        },
+        {
+          "id": "c",
+          "text": "Zakir Husain"
+        },
+        {
+          "id": "d",
+          "text": "Rajendra Prasad"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Dr. Sarvepalli Radhakrishnan was the first Vice-President (1952–1962)."
+    },
+    {
+      "id": "VP-Q7",
+      "question": "The Vice-President can be removed by a resolution passed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha alone"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha by a majority of all its members, agreed by Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Parliament by simple majority"
+        },
+        {
+          "id": "d",
+          "text": "The President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 67(b): removal by Rajya Sabha effective majority agreed to by Lok Sabha."
+    },
+    {
+      "id": "VP-Q8",
+      "question": "The minimum age to become Vice-President is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 years"
+        },
+        {
+          "id": "b",
+          "text": "30 years"
+        },
+        {
+          "id": "c",
+          "text": "35 years"
+        },
+        {
+          "id": "d",
+          "text": "40 years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 66(3): completed 35 years of age and qualified for election as a member of Rajya Sabha."
+    },
+    {
+      "id": "VP-Q9",
+      "question": "The Vice-President's oath is administered by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "c",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 69: oath administered by the President or a person appointed by him."
+    },
+    {
+      "id": "VP-Q10",
+      "question": "The Vice-President's salary is that of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "As ex-officio Chairman of Rajya Sabha, he draws that salary."
+    },
+    {
+      "id": "VP-Q11",
+      "question": "The Vice-President is not a member of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Parliament"
+        },
+        {
+          "id": "c",
+          "text": "State Legislature"
+        },
+        {
+          "id": "d",
+          "text": "None of these"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 66: VP shall not be a member of either House of Parliament or State Legislature."
+    },
+    {
+      "id": "VP-Q12",
+      "question": "When the Vice-President acts as President, the duties of Chairman of Rajya Sabha are performed by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Deputy Chairman of Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Deputy Chairman performs Chairman's duties during the VP's absence/acting as President."
+    },
+    {
+      "id": "VP-Q13",
+      "question": "The Vice-President can resign by addressing his resignation to the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha Chairman (himself) — to the Deputy Chairman"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "The VP resigns by writing to the President."
+    },
+    {
+      "id": "VP-Q14",
+      "question": "The Vice-President's election uses the system of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "First-past-the-post"
+        },
+        {
+          "id": "b",
+          "text": "Proportional representation by single transferable vote"
+        },
+        {
+          "id": "c",
+          "text": "Cumulative"
+        },
+        {
+          "id": "d",
+          "text": "Single transferable vote only"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 66: proportional representation by single transferable vote."
+    },
+    {
+      "id": "VP-Q15",
+      "question": "A vacancy in the Vice-President's office must be filled within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One month"
+        },
+        {
+          "id": "b",
+          "text": "Six months"
+        },
+        {
+          "id": "c",
+          "text": "As soon as practicable"
+        },
+        {
+          "id": "d",
+          "text": "One year"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 67/68: election to fill vacancy as soon as practicable."
+    },
+    {
+      "id": "VP-Q16",
+      "question": "The Vice-President is the second-highest constitutional office after:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Vice-President ranks after the President in the warrant of precedence."
+    },
+    {
+      "id": "VP-Q17",
+      "question": "The Vice-President can be re-elected:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only once"
+        },
+        {
+          "id": "b",
+          "text": "Any number of times"
+        },
+        {
+          "id": "c",
+          "text": "Twice"
+        },
+        {
+          "id": "d",
+          "text": "Three times"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "No bar on re-election."
+    },
+    {
+      "id": "VP-Q18",
+      "question": "The Vice-President presides over Rajya Sabha and can cast a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deciding vote in case of tie"
+        },
+        {
+          "id": "b",
+          "text": "Veto"
+        },
+        {
+          "id": "c",
+          "text": "Regular vote every time"
+        },
+        {
+          "id": "d",
+          "text": "No vote at all"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "As Chairman, he casts a casting vote in case of equality of votes."
+    },
+    {
+      "id": "VP-Q19",
+      "question": "The Vice-President is elected by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Direct election by people"
+        },
+        {
+          "id": "b",
+          "text": "Indirect election by elected MPs"
+        },
+        {
+          "id": "c",
+          "text": "Indirect election by members of both Houses (elected + nominated)"
+        },
+        {
+          "id": "d",
+          "text": "Elected MLAs"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 66 electoral college includes elected and nominated members of both Houses."
+    },
+    {
+      "id": "VP-Q20",
+      "question": "When acting as President, the Vice-President does not perform the duties of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Head of the Union Executive"
+        },
+        {
+          "id": "c",
+          "text": "Supreme Commander"
+        },
+        {
+          "id": "d",
+          "text": "Chief of State"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "He does not perform Chairman duties; Deputy Chairman does."
+    },
+    {
+      "id": "VP-Q21",
+      "question": "The Vice-President's office is part of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Union Executive"
+        },
+        {
+          "id": "b",
+          "text": "The Legislature"
+        },
+        {
+          "id": "c",
+          "text": "The Judiciary"
+        },
+        {
+          "id": "d",
+          "text": "The State Government"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "The VP is part of the Union Executive."
+    },
+    {
+      "id": "VP-Q22",
+      "question": "The Vice-President's election disputes are decided by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parliament"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "c",
+          "text": "Election Commission"
+        },
+        {
+          "id": "d",
+          "text": "Rajya Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 71 covers disputes relating to election of President and VP."
+    },
+    {
+      "id": "VP-Q23",
+      "question": "The Vice-President can be removed on grounds of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Violation of Constitution"
+        },
+        {
+          "id": "b",
+          "text": "Incapacity or misbehaviour"
+        },
+        {
+          "id": "c",
+          "text": "Inefficiency"
+        },
+        {
+          "id": "d",
+          "text": "Loss of confidence"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Implied removal for incapacity/misbehaviour via the resolution process."
+    },
+    {
+      "id": "VP-Q24",
+      "question": "The Vice-President addresses:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Both Houses when acting as President"
+        },
+        {
+          "id": "c",
+          "text": "Only Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Neither House"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "When acting as President, he can address Parliament under Article 86/87."
+    },
+    {
+      "id": "VP-Q25",
+      "question": "The Vice-President's oath is to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bear true faith and allegiance to the Constitution"
+        },
+        {
+          "id": "b",
+          "text": "Uphold the sovereignty"
+        },
+        {
+          "id": "c",
+          "text": "Defend the President"
+        },
+        {
+          "id": "d",
+          "text": "Protect Parliament"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Third Schedule: oath of allegiance to the Constitution."
+    },
+    {
+      "id": "VP-Q26",
+      "question": "The Vice-President cannot be a member of any House of Parliament or State Legislature under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "63"
+        },
+        {
+          "id": "b",
+          "text": "64"
+        },
+        {
+          "id": "c",
+          "text": "66"
+        },
+        {
+          "id": "d",
+          "text": "67"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 66(1)(b): shall not be a member of either House or State Legislature."
+    },
+    {
+      "id": "VP-Q27",
+      "question": "The Vice-President's removal resolution can be introduced only in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Either House"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 67(b): Rajya Sabha moves the resolution."
+    },
+    {
+      "id": "VP-Q28",
+      "question": "The Vice-President's acting as President ends when:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha is dissolved"
+        },
+        {
+          "id": "b",
+          "text": "A new President is elected and enters office"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha is dissolved"
+        },
+        {
+          "id": "d",
+          "text": "One year passes"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Until a new President is elected (within six months)."
+    },
+    {
+      "id": "VP-Q29",
+      "question": "The Vice-President's salary and allowances are charged on the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consolidated Fund of India"
+        },
+        {
+          "id": "b",
+          "text": "Contingency Fund"
+        },
+        {
+          "id": "c",
+          "text": "Public Account"
+        },
+        {
+          "id": "d",
+          "text": "State Consolidated Fund"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Charged on the Consolidated Fund of India."
+    },
+    {
+      "id": "VP-Q30",
+      "question": "The Vice-President can be removed by a resolution passed by a majority of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "All members of Rajya Sabha then present and voting"
+        },
+        {
+          "id": "b",
+          "text": "All members of Rajya Sabha (total membership)"
+        },
+        {
+          "id": "c",
+          "text": "Two-thirds of both Houses"
+        },
+        {
+          "id": "d",
+          "text": "Simple majority of Lok Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 67(b): majority of all the then members of Rajya Sabha."
+    },
+    {
+      "id": "VP-Q31",
+      "question": "When the Vice-President acts as President, he receives the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Salary of Vice-President"
+        },
+        {
+          "id": "b",
+          "text": "Salary of President"
+        },
+        {
+          "id": "c",
+          "text": "Salary of both"
+        },
+        {
+          "id": "d",
+          "text": "No salary"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 65: entitled to the salary and privileges of the President."
+    },
+    {
+      "id": "VP-Q32",
+      "question": "The Vice-President presides over Rajya Sabha but is not a member of it under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "64"
+        },
+        {
+          "id": "b",
+          "text": "65"
+        },
+        {
+          "id": "c",
+          "text": "66"
+        },
+        {
+          "id": "d",
+          "text": "67"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 66(1)(b): shall not be a member of either House of Parliament."
+    },
+    {
+      "id": "VP-Q33",
+      "question": "The Vice-President is elected for a term of five years and continues until his successor:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is nominated"
+        },
+        {
+          "id": "b",
+          "text": "Enters upon office"
+        },
+        {
+          "id": "c",
+          "text": "Resigns"
+        },
+        {
+          "id": "d",
+          "text": "Is removed"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 67: holds office until successor enters upon office."
+    },
+    {
+      "id": "VP-Q34",
+      "question": "The Vice-President can be re-elected to the office:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only once"
+        },
+        {
+          "id": "b",
+          "text": "Twice"
+        },
+        {
+          "id": "c",
+          "text": "Any number of times"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "No term limit on re-election."
+    },
+    {
+      "id": "VP-Q35",
+      "question": "The Vice-President is elected by proportional representation by means of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Single transferable vote"
+        },
+        {
+          "id": "b",
+          "text": "First-past-the-post"
+        },
+        {
+          "id": "c",
+          "text": "Cumulative vote"
+        },
+        {
+          "id": "d",
+          "text": "List system"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Article 66: single transferable vote."
+    },
+    {
+      "id": "VP-Q36",
+      "question": "The Vice-President's resolution for removal must be agreed to by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses separately"
+        },
+        {
+          "id": "d",
+          "text": "The President"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Agreed to by the House of the People (Lok Sabha)."
+    },
+    {
+      "id": "VP-Q37",
+      "question": "The Vice-President can be removed only on grounds of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inefficiency"
+        },
+        {
+          "id": "b",
+          "text": "Violation of Constitution"
+        },
+        {
+          "id": "c",
+          "text": "Incapacity"
+        },
+        {
+          "id": "d",
+          "text": "Misbehaviour"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Removal for misbehaviour/incapacity through Article 67(b)."
+    },
+    {
+      "id": "VP-Q38",
+      "question": "The Vice-President's election is conducted by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Election Commission"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "Rajya Sabha Chairman"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Election Commission conducts the election."
+    },
+    {
+      "id": "VP-Q39",
+      "question": "The Vice-President is the ex-officio Chairman of Rajya Sabha under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "62"
+        },
+        {
+          "id": "b",
+          "text": "63"
+        },
+        {
+          "id": "c",
+          "text": "64"
+        },
+        {
+          "id": "d",
+          "text": "65"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 64 ex-officio Chairman of Council of States."
+    },
+    {
+      "id": "VP-Q40",
+      "question": "The Vice-President holds office during the pleasure of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Rajya Sabha"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "The Vice-President holds office during the pleasure of the President."
+    },
+    {
+      "id": "VP-Q41",
+      "question": "The electoral college for Vice-President includes nominated members of Parliament. True for:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President only"
+        },
+        {
+          "id": "b",
+          "text": "Vice-President only"
+        },
+        {
+          "id": "c",
+          "text": "Both"
+        },
+        {
+          "id": "d",
+          "text": "Neither"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "VP electoral college includes nominated MPs; President's does not."
+    },
+    {
+      "id": "VP-Q42",
+      "question": "The Vice-President acts as President during a casual vacancy. The vacancy must be filled within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three months"
+        },
+        {
+          "id": "b",
+          "text": "Six months"
+        },
+        {
+          "id": "c",
+          "text": "Nine months"
+        },
+        {
+          "id": "d",
+          "text": "One year"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 62: within six months."
+    },
+    {
+      "id": "VP-Q43",
+      "question": "When acting as President, the Vice-President cannot:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grant pardons"
+        },
+        {
+          "id": "b",
+          "text": "Address Parliament"
+        },
+        {
+          "id": "c",
+          "text": "Dissolve Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Act as Chairman of Rajya Sabha"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "He does not perform Chairman duties while acting as President."
+    },
+    {
+      "id": "VP-Q44",
+      "question": "The Vice-President's removal resolution requires 14 days' notice signed by at least:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/10th of Rajya Sabha members"
+        },
+        {
+          "id": "b",
+          "text": "1/4th of Rajya Sabha members"
+        },
+        {
+          "id": "c",
+          "text": "1/2 of Rajya Sabha members"
+        },
+        {
+          "id": "d",
+          "text": "2/3 of Rajya Sabha members"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Analogous to Article 61 practice; notice requirements under RS rules."
+    },
+    {
+      "id": "VP-Q45",
+      "question": "The Vice-President is not answerable to any court for the exercise of his duties under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "361"
+        },
+        {
+          "id": "b",
+          "text": "361-A"
+        },
+        {
+          "id": "c",
+          "text": "74"
+        },
+        {
+          "id": "d",
+          "text": "75"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 361: President/VP not answerable to courts for exercise of powers."
+    },
+    {
+      "id": "VP-Q46",
+      "question": "The Vice-President's conduct can be discussed in Rajya Sabha only on a substantive motion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        },
+        {
+          "id": "c",
+          "text": "Partly true"
+        },
+        {
+          "id": "d",
+          "text": "Not applicable"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Conduct of constitutional functionaries discussed only on substantive motions."
+    },
+    {
+      "id": "VP-Q47",
+      "question": "The Vice-President's resignation is addressed to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "The President"
+        },
+        {
+          "id": "c",
+          "text": "The Deputy Chairman"
+        },
+        {
+          "id": "d",
+          "text": "The Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Resignation addressed to the President under Article 67(a)."
+    },
+    {
+      "id": "VP-Q48",
+      "question": "The Vice-President presides over Rajya Sabha. In his absence, the House is presided by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leader of the House"
+        },
+        {
+          "id": "b",
+          "text": "Deputy Chairman"
+        },
+        {
+          "id": "c",
+          "text": "Panel of Vice-Chairmen"
+        },
+        {
+          "id": "d",
+          "text": "Any member chosen by the House"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Deputy Chairman presides in the Chairman's absence."
+    },
+    {
+      "id": "VP-Q49",
+      "question": "The Vice-President has no voting rights in Rajya Sabha except:",
+      "options": [
+        {
+          "id": "a",
+          "text": "On every Bill"
+        },
+        {
+          "id": "b",
+          "text": "In case of equality of votes (casting vote)"
+        },
+        {
+          "id": "c",
+          "text": "On Constitutional Amendments"
+        },
+        {
+          "id": "d",
+          "text": "On Money Bills"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Casting vote in case of tie."
+    },
+    {
+      "id": "VP-Q50",
+      "question": "The Vice-President is elected by an electoral college which does NOT include:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elected members of Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Elected members of Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Nominated members of both Houses"
+        },
+        {
+          "id": "d",
+          "text": "Elected members of State Legislatures"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "State Legislatures are not part of VP electoral college."
+    },
+    {
+      "id": "VP-Q51",
+      "question": "The Vice-President can be removed by a Rajya Sabha resolution passed by a majority of all members thereof and agreed to by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "The Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 67(b): agreed to by the House of the People."
+    },
+    {
+      "id": "VP-Q52",
+      "question": "While acting as President, the Vice-President does not draw the salary of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Vice-President"
+        },
+        {
+          "id": "d",
+          "text": "Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "He draws President's salary, not Chairman's salary."
+    },
+    {
+      "id": "VP-Q53",
+      "question": "The Vice-President's term of office is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Co-terminus with Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Five years"
+        },
+        {
+          "id": "c",
+          "text": "Until the President's pleasure"
+        },
+        {
+          "id": "d",
+          "text": "Six years"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 67: term of five years."
+    },
+    {
+      "id": "VP-Q54",
+      "question": "The Vice-President can be removed from office for:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proven misbehaviour or incapacity"
+        },
+        {
+          "id": "b",
+          "text": "Loss of majority"
+        },
+        {
+          "id": "c",
+          "text": "Disagreement with President"
+        },
+        {
+          "id": "d",
+          "text": "Party disqualification"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Removal on grounds analogous to misbehaviour/incapacity."
+    },
+    {
+      "id": "VP-Q55",
+      "question": "The Vice-President is part of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union Legislature"
+        },
+        {
+          "id": "b",
+          "text": "Union Executive"
+        },
+        {
+          "id": "c",
+          "text": "State Legislature"
+        },
+        {
+          "id": "d",
+          "text": "Judiciary"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Vice-President is part of the Union Executive."
+    },
+    {
+      "id": "VP-Q56",
+      "question": "The Vice-President's election disputes are inquired into by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Election Commission"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 71: Supreme Court decides election disputes."
+    },
+    {
+      "id": "VP-Q57",
+      "question": "The Vice-President discharges the functions of the President during a vacancy until:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Six months expire"
+        },
+        {
+          "id": "b",
+          "text": "A new President is elected"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister decides"
+        },
+        {
+          "id": "d",
+          "text": "Parliament decides"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Until a new President enters office."
+    },
+    {
+      "id": "VP-Q58",
+      "question": "The Vice-President's salary cannot be:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increased"
+        },
+        {
+          "id": "b",
+          "text": "Reduced during his term"
+        },
+        {
+          "id": "c",
+          "text": "Changed by the President"
+        },
+        {
+          "id": "d",
+          "text": "Voted by Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Cannot be diminished during term of office."
+    },
+    {
+      "id": "VP-Q59",
+      "question": "The Vice-President acts as President only when there is a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vacancy in the office of the President"
+        },
+        {
+          "id": "b",
+          "text": "Vacancy in the office of the Vice-President"
+        },
+        {
+          "id": "c",
+          "text": "Dissolution of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "National Emergency"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 65: casual vacancy in President's office."
+    },
+    {
+      "id": "VP-Q60",
+      "question": "The Vice-President's functions as Chairman of Rajya Sabha include:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only presiding over sessions"
+        },
+        {
+          "id": "b",
+          "text": "Presiding, maintaining order, casting vote"
+        },
+        {
+          "id": "c",
+          "text": "Introducing Bills"
+        },
+        {
+          "id": "d",
+          "text": "Voting on all Bills"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Chairman presides, maintains order, and casts vote in ties."
+    },
+    {
+      "id": "VP-Q61",
+      "question": "The Vice-President can be removed from office before the expiry of his term by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha resolution agreed by Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 67(b) removal mechanism."
+    },
+    {
+      "id": "VP-Q62",
+      "question": "The Vice-President is eligible for re-election:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once"
+        },
+        {
+          "id": "b",
+          "text": "Twice"
+        },
+        {
+          "id": "c",
+          "text": "Any number of times"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "No restriction on re-election."
+    },
+    {
+      "id": "VP-Q63",
+      "question": "The Vice-President's oath of office and secrecy is contained in the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "First Schedule"
+        },
+        {
+          "id": "b",
+          "text": "Second Schedule"
+        },
+        {
+          "id": "c",
+          "text": "Third Schedule"
+        },
+        {
+          "id": "d",
+          "text": "Fourth Schedule"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Third Schedule contains forms of oaths."
+    },
+    {
+      "id": "VP-Q64",
+      "question": "The Vice-President's removal requires prior notice of at least 14 days in Rajya Sabha.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        },
+        {
+          "id": "c",
+          "text": "Not specified"
+        },
+        {
+          "id": "d",
+          "text": "Requires 30 days"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Constitutional practice requires 14 days' notice for such resolutions."
+    },
+    {
+      "id": "VP-Q65",
+      "question": "The Vice-President's election is by secret ballot using:",
+      "options": [
+        {
+          "id": "a",
+          "text": "First-past-the-post"
+        },
+        {
+          "id": "b",
+          "text": "Single transferable vote"
+        },
+        {
+          "id": "c",
+          "text": "Proportional representation by list"
+        },
+        {
+          "id": "d",
+          "text": "Cumulative vote"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 66: proportional representation by single transferable vote."
+    },
+    {
+      "id": "VP-Q66",
+      "question": "When acting as President, the Vice-President enjoys the powers, privileges and immunities of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Chief Justice of India"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 65: discharges functions with powers of President."
+    },
+    {
+      "id": "VP-Q67",
+      "question": "The Vice-President is not a member of either House of Parliament under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "64"
+        },
+        {
+          "id": "b",
+          "text": "65"
+        },
+        {
+          "id": "c",
+          "text": "66"
+        },
+        {
+          "id": "d",
+          "text": "71"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Article 66(1)(b)."
+    },
+    {
+      "id": "VP-Q68",
+      "question": "The Vice-President acts as President during a vacancy in the President's office caused by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Death only"
+        },
+        {
+          "id": "b",
+          "text": "Resignation, death, removal or expiration of term"
+        },
+        {
+          "id": "c",
+          "text": "Impeachment only"
+        },
+        {
+          "id": "d",
+          "text": "Election only"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Any cause of casual vacancy."
+    },
+    {
+      "id": "VP-Q69",
+      "question": "The Vice-President's acting tenure as President ends when a new President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is nominated"
+        },
+        {
+          "id": "b",
+          "text": "Is declared elected"
+        },
+        {
+          "id": "c",
+          "text": "Enters upon office"
+        },
+        {
+          "id": "d",
+          "text": "Files nomination"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Until the successor enters upon office."
+    },
+    {
+      "id": "VP-Q70",
+      "question": "The Vice-President's office is a part of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Legislature only"
+        },
+        {
+          "id": "b",
+          "text": "Executive only"
+        },
+        {
+          "id": "c",
+          "text": "Both Legislature and Executive"
+        },
+        {
+          "id": "d",
+          "text": "Judiciary"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "He is part of Executive (VP) and presides over Legislature (RS)."
+    },
+    {
+      "id": "VP-Q71",
+      "question": "The Vice-President is elected by an electoral college consisting of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elected members of Lok Sabha only"
+        },
+        {
+          "id": "b",
+          "text": "Elected members of Rajya Sabha only"
+        },
+        {
+          "id": "c",
+          "text": "Members of both Houses of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Members of State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 66: members of both Houses of Parliament (elected and nominated)."
+    },
+    {
+      "id": "VP-Q72",
+      "question": "The Vice-President can be removed from office by a resolution of the Rajya Sabha agreed to by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 67(b): agreed to by the House of the People."
+    },
+    {
+      "id": "VP-Q73",
+      "question": "While acting as President, the Vice-President does not perform the duties of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head of the Union Executive"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Commander of the Defence Forces"
+        },
+        {
+          "id": "c",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Chief of State"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "He does not perform Chairman duties; the Deputy Chairman does."
+    },
+    {
+      "id": "VP-Q74",
+      "question": "The Vice-President's salary is charged on the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consolidated Fund of India"
+        },
+        {
+          "id": "b",
+          "text": "Contingency Fund of India"
+        },
+        {
+          "id": "c",
+          "text": "Public Account of India"
+        },
+        {
+          "id": "d",
+          "text": "State Consolidated Funds"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Charged on the Consolidated Fund of India."
+    },
+    {
+      "id": "VP-Q75",
+      "question": "The Vice-President's election disputes are decided by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parliament"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "c",
+          "text": "Election Commission"
+        },
+        {
+          "id": "d",
+          "text": "Rajya Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 71: Supreme Court decides election disputes."
+    },
+    {
+      "id": "VP-Q76",
+      "question": "The Vice-President can be re-elected to the office:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only once"
+        },
+        {
+          "id": "b",
+          "text": "Twice"
+        },
+        {
+          "id": "c",
+          "text": "Any number of times"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "No restriction on re-election."
+    },
+    {
+      "id": "VP-Q77",
+      "question": "The Vice-President's oath of office is administered by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "The President"
+        },
+        {
+          "id": "c",
+          "text": "The Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "The Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 69: oath administered by the President or a person appointed by him."
+    },
+    {
+      "id": "VP-Q78",
+      "question": "The Vice-President acts as President only when there is a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vacancy in the office of the Vice-President"
+        },
+        {
+          "id": "b",
+          "text": "Vacancy in the office of the President"
+        },
+        {
+          "id": "c",
+          "text": "Dissolution of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "National Emergency"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 65: casual vacancy in the President's office."
+    },
+    {
+      "id": "VP-Q79",
+      "question": "The Vice-President presides over Rajya Sabha but has a vote only:",
+      "options": [
+        {
+          "id": "a",
+          "text": "On every question"
+        },
+        {
+          "id": "b",
+          "text": "In case of equality of votes"
+        },
+        {
+          "id": "c",
+          "text": "On financial matters"
+        },
+        {
+          "id": "d",
+          "text": "On constitutional amendments"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Casting vote in case of equality of votes."
+    },
+    {
+      "id": "VP-Q80",
+      "question": "The Vice-President holds office for a term of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three years"
+        },
+        {
+          "id": "b",
+          "text": "Four years"
+        },
+        {
+          "id": "c",
+          "text": "Five years"
+        },
+        {
+          "id": "d",
+          "text": "Six years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Article 67: term of five years."
+    },
+    {
+      "id": "VP-Q81",
+      "question": "Consider: 1. VP electoral college includes nominated MPs. 2. President electoral college includes nominated MPs. 3. VP removal is by Rajya Sabha resolution agreed by Lok Sabha. 4. VP is ex-officio Chairman of Rajya Sabha. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 3 and 4"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statement 2 is false: President's electoral college excludes nominated members."
+    },
+    {
+      "id": "VP-Q82",
+      "question": "Match: A. Article 63 — 1. Office of Vice-President; B. Article 64 — 2. VP as ex-officio Chairman of Rajya Sabha; C. Article 65 — 3. VP acts as President; D. Article 67 — 4. Term and removal of VP.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3, D-4"
+        },
+        {
+          "id": "b",
+          "text": "A-2, B-1, C-3, D-4"
+        },
+        {
+          "id": "c",
+          "text": "A-1, B-3, C-2, D-4"
+        },
+        {
+          "id": "d",
+          "text": "A-3, B-2, C-1, D-4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Direct mapping of articles to functions."
+    },
+    {
+      "id": "VP-Q83",
+      "question": "Consider: 1. VP not answerable to courts for exercise of powers (Art 361). 2. VP can be a member of Parliament. 3. VP election by proportional representation. 4. VP removal needs Lok Sabha agreement. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 3 and 4"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statement 2 is false: VP cannot be a member of Parliament."
+    },
+    {
+      "id": "VP-Q84",
+      "question": "The Vice-President acts as President. During this period, Rajya Sabha is chaired by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Deputy Chairman"
+        },
+        {
+          "id": "c",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "Panel of Chairmen"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Deputy Chairman performs the duties of the Chairman."
+    },
+    {
+      "id": "VP-Q85",
+      "question": "Consider: 1. VP salary charged on Consolidated Fund. 2. VP salary cannot be reduced during term. 3. VP removal does not need President's assent. 4. VP election disputes decided by High Court. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 4 is false: Supreme Court decides disputes."
+    },
+    {
+      "id": "VP-Q86",
+      "question": "The Vice-President can be removed from office by a resolution passed by the Rajya Sabha with an effective majority and agreed to by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A simple majority of Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "A two-thirds majority of Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The House of the People (Lok Sabha)"
+        },
+        {
+          "id": "d",
+          "text": "The Rajya Sabha again"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Article 67(b): resolution agreed to by the House of the People."
+    },
+    {
+      "id": "VP-Q87",
+      "question": "Consider: 1. VP is elected by both Houses jointly. 2. VP votes in RS only in case of tie. 3. VP acts as President max 6 months. 4. VP is second in warrant of precedence. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "b",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "c",
+          "text": "1, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 3 is false: VP acts until a new President is elected."
+    },
+    {
+      "id": "VP-Q88",
+      "question": "Match: A. Acting President — 1. Article 65; B. Removal — 2. Article 67(b); C. Election — 3. Article 66; D. Oath — 4. Article 69.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3, D-4"
+        },
+        {
+          "id": "b",
+          "text": "A-2, B-1, C-3, D-4"
+        },
+        {
+          "id": "c",
+          "text": "A-3, B-2, C-1, D-4"
+        },
+        {
+          "id": "d",
+          "text": "A-1, B-3, C-2, D-4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Direct mapping of articles to functions."
+    },
+    {
+      "id": "VP-Q89",
+      "question": "The Vice-President cannot hold any other office of profit under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 63"
+        },
+        {
+          "id": "b",
+          "text": "Article 64"
+        },
+        {
+          "id": "c",
+          "text": "Article 66"
+        },
+        {
+          "id": "d",
+          "text": "Article 69"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Article 66 conditions of office: VP shall not hold any other office of profit."
+    },
+    {
+      "id": "VP-Q90",
+      "question": "Consider: 1. VP is elected by an electoral college of Parliament only (not State Legislatures). 2. President is elected by Parliament and State Legislatures. 3. Both President and VP elections use single transferable vote. 4. Both President and VP are removed by impeachment. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 4 is false: President is impeached (Art 61); VP is removed by resolution (Art 67(b))."
+    },
+    {
+      "id": "VP-Q91",
+      "question": "The Vice-President's election disputes are inquired into and decided by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Election Commission"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 71: disputes decided by the Supreme Court."
+    },
+    {
+      "id": "VP-Q92",
+      "question": "While acting as President, the Vice-President does not perform the functions of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head of the Union Executive"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Commander of the Defence Forces"
+        },
+        {
+          "id": "c",
+          "text": "Chairman of Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Chief of State"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "He does not perform Chairman duties (Deputy Chairman does)."
+    },
+    {
+      "id": "VP-Q93",
+      "question": "The Vice-President's resignation is addressed to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "The President"
+        },
+        {
+          "id": "c",
+          "text": "The Deputy Chairman of Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 67(a): resignation addressed to the President."
+    },
+    {
+      "id": "VP-Q94",
+      "question": "When acting as President, the Vice-President receives the salary and allowances of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vice-President"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Both President and Vice-President"
+        },
+        {
+          "id": "d",
+          "text": "Neither"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 65: entitled to the salary and privileges of the President."
+    },
+    {
+      "id": "VP-Q95",
+      "question": "The Vice-President is elected for a term of five years and continues in office until his successor:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is nominated"
+        },
+        {
+          "id": "b",
+          "text": "Enters upon office"
+        },
+        {
+          "id": "c",
+          "text": "Resigns"
+        },
+        {
+          "id": "d",
+          "text": "Is removed"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 67: continues until successor enters upon office."
+    },
+    {
+      "id": "VP-Q96",
+      "question": "Consider: 1. VP presides over Rajya Sabha. 2. VP is a member of Rajya Sabha. 3. VP has a casting vote in case of tie. 4. VP can be removed by Lok Sabha alone. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statement 2 is false (VP not a member of Parliament); statement 4 is false."
+    },
+    {
+      "id": "VP-Q97",
+      "question": "The Vice-President's removal resolution can be introduced only in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Either House of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 67(b): moved only in Rajya Sabha."
+    },
+    {
+      "id": "VP-Q98",
+      "question": "The Vice-President's removal requires a majority of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "All members of Rajya Sabha then present and voting"
+        },
+        {
+          "id": "b",
+          "text": "All members of Rajya Sabha (total membership)"
+        },
+        {
+          "id": "c",
+          "text": "Two-thirds of both Houses"
+        },
+        {
+          "id": "d",
+          "text": "Simple majority of Lok Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 67(b): majority of all the then members of Rajya Sabha."
+    },
+    {
+      "id": "VP-Q99",
+      "question": "The Vice-President's election is conducted by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "The Election Commission"
+        },
+        {
+          "id": "c",
+          "text": "The Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "The Rajya Sabha Chairman"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Election Commission conducts the election."
+    },
+    {
+      "id": "VP-Q100",
+      "question": "The Vice-President is second in the order of precedence after the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "In the Table of Precedence, the Vice-President ranks immediately after the President."
+    }
+  ]
+}

@@ -1,0 +1,2514 @@
+{
+  "mockId": "president-100",
+  "title": "President of India",
+  "category": "Indian Polity",
+  "description": "100 MCQs (40 easy, 40 moderate, 20 hard) on the President of India: Articles 52–78, election, powers, vetoes, ordinances, pardoning, impeachment and emergency powers. Exam-pattern practice questions, not verified PYQs.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "president",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "PRES-Q1",
+      "question": "The executive power of the Union is vested in the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 53 vests the executive power of the Union in the President."
+    },
+    {
+      "id": "PRES-Q2",
+      "question": "The President of India is elected under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "52"
+        },
+        {
+          "id": "b",
+          "text": "53"
+        },
+        {
+          "id": "c",
+          "text": "54"
+        },
+        {
+          "id": "d",
+          "text": "55"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 54 deals with the election of the President."
+    },
+    {
+      "id": "PRES-Q3",
+      "question": "The President holds office for a term of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 years"
+        },
+        {
+          "id": "b",
+          "text": "4 years"
+        },
+        {
+          "id": "c",
+          "text": "5 years"
+        },
+        {
+          "id": "d",
+          "text": "6 years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 56 provides a term of five years."
+    },
+    {
+      "id": "PRES-Q4",
+      "question": "The minimum age to become President is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 years"
+        },
+        {
+          "id": "b",
+          "text": "30 years"
+        },
+        {
+          "id": "c",
+          "text": "35 years"
+        },
+        {
+          "id": "d",
+          "text": "40 years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 58 requires completion of 35 years of age."
+    },
+    {
+      "id": "PRES-Q5",
+      "question": "The oath to the President is administered by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Vice-President"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 60: oath administered by the CJI or the senior-most available Supreme Court judge."
+    },
+    {
+      "id": "PRES-Q6",
+      "question": "The first President of India was:",
+      "options": [
+        {
+          "id": "a",
+          "text": "S. Radhakrishnan"
+        },
+        {
+          "id": "b",
+          "text": "Rajendra Prasad"
+        },
+        {
+          "id": "c",
+          "text": "Zakir Husain"
+        },
+        {
+          "id": "d",
+          "text": "V.V. Giri"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Dr. Rajendra Prasad was the first President (1950–1962)."
+    },
+    {
+      "id": "PRES-Q7",
+      "question": "A President can be removed from office by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "No-confidence motion"
+        },
+        {
+          "id": "b",
+          "text": "Impeachment"
+        },
+        {
+          "id": "c",
+          "text": "Resignation only"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court order"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 61 provides for impeachment for violation of the Constitution."
+    },
+    {
+      "id": "PRES-Q8",
+      "question": "Impeachment of the President is on the ground of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Misbehaviour"
+        },
+        {
+          "id": "b",
+          "text": "Violation of the Constitution"
+        },
+        {
+          "id": "c",
+          "text": "Incapacity"
+        },
+        {
+          "id": "d",
+          "text": "Breach of privilege"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 61 grounds: violation of the Constitution."
+    },
+    {
+      "id": "PRES-Q9",
+      "question": "The President is part of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union Executive only"
+        },
+        {
+          "id": "b",
+          "text": "Parliament only"
+        },
+        {
+          "id": "c",
+          "text": "Both Union Executive and Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Judiciary"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The President is an integral part of Parliament and head of the Union Executive."
+    },
+    {
+      "id": "PRES-Q10",
+      "question": "The President can resign by addressing his resignation to the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Vice-President"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 56: resignation addressed to the Vice-President."
+    },
+    {
+      "id": "PRES-Q11",
+      "question": "The President's salary is charged on the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consolidated Fund of India"
+        },
+        {
+          "id": "b",
+          "text": "Contingency Fund of India"
+        },
+        {
+          "id": "c",
+          "text": "Public Account of India"
+        },
+        {
+          "id": "d",
+          "text": "State Consolidated Funds"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Article 59(3): emoluments charged on the Consolidated Fund of India."
+    },
+    {
+      "id": "PRES-Q12",
+      "question": "The President is the Supreme Commander of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Indian Police"
+        },
+        {
+          "id": "b",
+          "text": "Indian Armed Forces"
+        },
+        {
+          "id": "c",
+          "text": "Parliamentary Forces"
+        },
+        {
+          "id": "d",
+          "text": "Central Reserve Police"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The President is the Supreme Commander of the Defence Forces."
+    },
+    {
+      "id": "PRES-Q13",
+      "question": "The President can nominate members to the Rajya Sabha:",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 80: President nominates 12 members to Rajya Sabha."
+    },
+    {
+      "id": "PRES-Q14",
+      "question": "Money Bills can be introduced in Parliament only with the prior recommendation of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Speaker"
+        },
+        {
+          "id": "c",
+          "text": "President"
+        },
+        {
+          "id": "d",
+          "text": "Finance Minister"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 117(1): Money Bills require the President's recommendation."
+    },
+    {
+      "id": "PRES-Q15",
+      "question": "The President promulgates Ordinances under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "122"
+        },
+        {
+          "id": "b",
+          "text": "123"
+        },
+        {
+          "id": "c",
+          "text": "124"
+        },
+        {
+          "id": "d",
+          "text": "125"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 123 empowers the President to promulgate Ordinances."
+    },
+    {
+      "id": "PRES-Q16",
+      "question": "The pardoning power of the President is in Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "70"
+        },
+        {
+          "id": "b",
+          "text": "71"
+        },
+        {
+          "id": "c",
+          "text": "72"
+        },
+        {
+          "id": "d",
+          "text": "73"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 72 grants the President power to grant pardons, etc."
+    },
+    {
+      "id": "PRES-Q17",
+      "question": "The President addresses both Houses of Parliament:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every session"
+        },
+        {
+          "id": "b",
+          "text": "First session after each general election and first session each year"
+        },
+        {
+          "id": "c",
+          "text": "Only Budget session"
+        },
+        {
+          "id": "d",
+          "text": "Only Monsoon session"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 87: President addresses at the commencement of the first session after each general election and at the start of each year."
+    },
+    {
+      "id": "PRES-Q18",
+      "question": "The Vice-President acts as President when there is a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vacancy in Vice-President's office"
+        },
+        {
+          "id": "b",
+          "text": "Vacancy in President's office"
+        },
+        {
+          "id": "c",
+          "text": "Dissolution of Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "National Emergency"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 65: VP acts as President during a casual vacancy in the President's office."
+    },
+    {
+      "id": "PRES-Q19",
+      "question": "If the offices of both President and Vice-President are vacant, the President's functions are discharged by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "Election Commission"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 65 read with Article 70: the CJI discharges functions (then senior-most SC judge)."
+    },
+    {
+      "id": "PRES-Q20",
+      "question": "The President is elected by an electoral college consisting of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only elected MPs"
+        },
+        {
+          "id": "b",
+          "text": "Only elected MLAs"
+        },
+        {
+          "id": "c",
+          "text": "Elected MPs and MLAs of States and UTs with legislatures"
+        },
+        {
+          "id": "d",
+          "text": "All MPs and MLAs"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 54: elected members of both Houses of Parliament and elected members of Legislative Assemblies of States (and UTs with legislatures)."
+    },
+    {
+      "id": "PRES-Q21",
+      "question": "The President's election uses the system of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "First-past-the-post"
+        },
+        {
+          "id": "b",
+          "text": "Single transferable vote"
+        },
+        {
+          "id": "c",
+          "text": "Proportional representation by single transferable vote"
+        },
+        {
+          "id": "d",
+          "text": "Cumulative vote"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 55: election by proportional representation by means of single transferable vote."
+    },
+    {
+      "id": "PRES-Q22",
+      "question": "A President is eligible for:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only one term"
+        },
+        {
+          "id": "b",
+          "text": "Two terms"
+        },
+        {
+          "id": "c",
+          "text": "Re-election any number of times"
+        },
+        {
+          "id": "d",
+          "text": "Three terms"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 57: a person who holds office is eligible for re-election."
+    },
+    {
+      "id": "PRES-Q23",
+      "question": "The President's emoluments and allowances cannot be:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increased"
+        },
+        {
+          "id": "b",
+          "text": "Diminished during his term"
+        },
+        {
+          "id": "c",
+          "text": "Changed by Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Reduced after impeachment"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 59(4): emoluments and allowances shall not be diminished during his term of office."
+    },
+    {
+      "id": "PRES-Q24",
+      "question": "The President appoints the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister and other Ministers"
+        },
+        {
+          "id": "b",
+          "text": "Chief Justice only"
+        },
+        {
+          "id": "c",
+          "text": "State Governors only"
+        },
+        {
+          "id": "d",
+          "text": "Both the Prime Minister and Governors"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Article 75: President appoints PM and ministers; Article 155: President appoints Governors."
+    },
+    {
+      "id": "PRES-Q25",
+      "question": "The President summons and prorogues the Houses of Parliament:",
+      "options": [
+        {
+          "id": "a",
+          "text": "On his own"
+        },
+        {
+          "id": "b",
+          "text": "On the advice of the Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "On the advice of the Council of Ministers"
+        },
+        {
+          "id": "d",
+          "text": "On the Speaker's advice"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 85: President summons/prorogues on the aid and advice of the Council of Ministers."
+    },
+    {
+      "id": "PRES-Q26",
+      "question": "The President can seek the advice of the Supreme Court under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "136"
+        },
+        {
+          "id": "b",
+          "text": "141"
+        },
+        {
+          "id": "c",
+          "text": "143"
+        },
+        {
+          "id": "d",
+          "text": "144"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 143: President may consult the Supreme Court on questions of law or fact."
+    },
+    {
+      "id": "PRES-Q27",
+      "question": "The President can declare a National Emergency under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "352"
+        },
+        {
+          "id": "b",
+          "text": "356"
+        },
+        {
+          "id": "c",
+          "text": "360"
+        },
+        {
+          "id": "d",
+          "text": "356"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Article 352: Proclamation of Emergency."
+    },
+    {
+      "id": "PRES-Q28",
+      "question": "The President can declare President's Rule in a State under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "352"
+        },
+        {
+          "id": "b",
+          "text": "356"
+        },
+        {
+          "id": "c",
+          "text": "360"
+        },
+        {
+          "id": "d",
+          "text": "365"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 356: failure of constitutional machinery in a State."
+    },
+    {
+      "id": "PRES-Q29",
+      "question": "The President can declare a Financial Emergency under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "352"
+        },
+        {
+          "id": "b",
+          "text": "356"
+        },
+        {
+          "id": "c",
+          "text": "360"
+        },
+        {
+          "id": "d",
+          "text": "365"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 360: Financial Emergency."
+    },
+    {
+      "id": "PRES-Q30",
+      "question": "The President's satisfaction in declaring an emergency is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Justiciable"
+        },
+        {
+          "id": "b",
+          "text": "Not justiciable"
+        },
+        {
+          "id": "c",
+          "text": "Partially justiciable"
+        },
+        {
+          "id": "d",
+          "text": "Decided by Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The President's satisfaction is based on the Union Cabinet's written advice."
+    },
+    {
+      "id": "PRES-Q31",
+      "question": "The President appoints the Attorney General for India under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "74"
+        },
+        {
+          "id": "b",
+          "text": "75"
+        },
+        {
+          "id": "c",
+          "text": "76"
+        },
+        {
+          "id": "d",
+          "text": "77"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 76: appointment of the Attorney General by the President."
+    },
+    {
+      "id": "PRES-Q32",
+      "question": "The President appoints the Governors of States under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "153"
+        },
+        {
+          "id": "b",
+          "text": "154"
+        },
+        {
+          "id": "c",
+          "text": "155"
+        },
+        {
+          "id": "d",
+          "text": "156"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 155: Governor appointed by the President."
+    },
+    {
+      "id": "PRES-Q33",
+      "question": "The President's assent is required for a Bill to become an Act under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "107"
+        },
+        {
+          "id": "b",
+          "text": "111"
+        },
+        {
+          "id": "c",
+          "text": "112"
+        },
+        {
+          "id": "d",
+          "text": "113"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 111: Assent to Bills passed by Parliament."
+    },
+    {
+      "id": "PRES-Q34",
+      "question": "The President can return a Bill (other than Money Bill) for reconsideration once; if passed again, the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can return again"
+        },
+        {
+          "id": "b",
+          "text": "Must give assent"
+        },
+        {
+          "id": "c",
+          "text": "Can dissolve Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Can refer to Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "This is the suspensive veto; reconsideration makes assent obligatory."
+    },
+    {
+      "id": "PRES-Q35",
+      "question": "A Pocket Veto means the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rejects the Bill permanently"
+        },
+        {
+          "id": "b",
+          "text": "Returns the Bill for reconsideration"
+        },
+        {
+          "id": "c",
+          "text": "Keeps the Bill pending indefinitely"
+        },
+        {
+          "id": "d",
+          "text": "Refers to Supreme Court"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The President withholds assent indefinitely without returning the Bill."
+    },
+    {
+      "id": "PRES-Q36",
+      "question": "The President can withhold assent to a State Bill reserved by the Governor under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "199"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "201"
+        },
+        {
+          "id": "d",
+          "text": "202"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 201: Bills reserved for consideration of the President."
+    },
+    {
+      "id": "PRES-Q37",
+      "question": "A vacancy in the office of the President must be filled within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 months"
+        },
+        {
+          "id": "b",
+          "text": "6 months"
+        },
+        {
+          "id": "c",
+          "text": "9 months"
+        },
+        {
+          "id": "d",
+          "text": "1 year"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 62: election to fill vacancy shall be completed within six months."
+    },
+    {
+      "id": "PRES-Q38",
+      "question": "The President's election disputes are decided by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parliament"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "c",
+          "text": "High Court"
+        },
+        {
+          "id": "d",
+          "text": "Election Commission"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 71(1): all doubts and disputes inquired into and decided by the Supreme Court."
+    },
+    {
+      "id": "PRES-Q39",
+      "question": "The President cannot be a member of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "State Legislature"
+        },
+        {
+          "id": "d",
+          "text": "Any House of Parliament or State Legislature"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Article 59(1): President shall not be a member of either House of Parliament or a State Legislature."
+    },
+    {
+      "id": "PRES-Q40",
+      "question": "The President performs his duties with the aid and advice of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Council of Ministers"
+        },
+        {
+          "id": "b",
+          "text": "Parliament"
+        },
+        {
+          "id": "c",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Article 74: Council of Ministers with the PM at the head aids and advises the President."
+    },
+    {
+      "id": "PRES-Q41",
+      "question": "The value of the vote of an elected MLA in the Presidential election is determined by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Population of the State divided by total elected MLAs, then divided by 1000"
+        },
+        {
+          "id": "b",
+          "text": "Total MPs divided by MLAs"
+        },
+        {
+          "id": "c",
+          "text": "Fixed value of 100"
+        },
+        {
+          "id": "d",
+          "text": "Population of India divided by MLAs"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Value = (State population / elected MLAs) / 1000 (1971 Census)."
+    },
+    {
+      "id": "PRES-Q42",
+      "question": "The 42nd Amendment made the President bound by the advice of the Council of Ministers; the 44th Amendment allowed the President to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ignore advice"
+        },
+        {
+          "id": "b",
+          "text": "Send advice back for reconsideration once"
+        },
+        {
+          "id": "c",
+          "text": "Act without advice"
+        },
+        {
+          "id": "d",
+          "text": "Overrule the Council"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The President may require the Council to reconsider its advice once."
+    },
+    {
+      "id": "PRES-Q43",
+      "question": "The President's pocket veto was notably exercised by President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dr. Rajendra Prasad"
+        },
+        {
+          "id": "b",
+          "text": "V.V. Giri"
+        },
+        {
+          "id": "c",
+          "text": "Zail Singh"
+        },
+        {
+          "id": "d",
+          "text": "A.P.J. Abdul Kalam"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "President Zail Singh withheld the Indian Post Office (Amendment) Bill, 1986."
+    },
+    {
+      "id": "PRES-Q44",
+      "question": "The President can dissolve the Lok Sabha:",
+      "options": [
+        {
+          "id": "a",
+          "text": "On his own discretion"
+        },
+        {
+          "id": "b",
+          "text": "On the advice of the Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Only during National Emergency"
+        },
+        {
+          "id": "d",
+          "text": "Only on the Speaker's recommendation"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Dissolution is on the aid and advice of the Council of Ministers."
+    },
+    {
+      "id": "PRES-Q45",
+      "question": "Ordinances promulgated by the President must be laid before Parliament and cease to operate after:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Six weeks"
+        },
+        {
+          "id": "b",
+          "text": "Six months"
+        },
+        {
+          "id": "c",
+          "text": "One year"
+        },
+        {
+          "id": "d",
+          "text": "Two years"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 123(2): ordinance ceases after six weeks from reassembly of Parliament."
+    },
+    {
+      "id": "PRES-Q46",
+      "question": "The President's pardoning power extends to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Punishments under State laws only"
+        },
+        {
+          "id": "b",
+          "text": "Punishments under Union laws, court-martial sentences, and death sentences"
+        },
+        {
+          "id": "c",
+          "text": "Only death sentences"
+        },
+        {
+          "id": "d",
+          "text": "Only fines"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 72: President pardons in Union law cases, court martial, and death sentences."
+    },
+    {
+      "id": "PRES-Q47",
+      "question": "The Governor's pardoning power differs from the President's because the Governor cannot pardon:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A reprieve"
+        },
+        {
+          "id": "b",
+          "text": "A death sentence"
+        },
+        {
+          "id": "c",
+          "text": "A fine"
+        },
+        {
+          "id": "d",
+          "text": "A respite"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 161: Governor cannot pardon a death sentence; the President can."
+    },
+    {
+      "id": "PRES-Q48",
+      "question": "The President nominates 12 members to Rajya Sabha from persons having special knowledge in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Literature, science, art and social service"
+        },
+        {
+          "id": "b",
+          "text": "Politics and law only"
+        },
+        {
+          "id": "c",
+          "text": "Trade and commerce"
+        },
+        {
+          "id": "d",
+          "text": "Sports and cinema"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 80(3): special knowledge in literature, science, art and social service."
+    },
+    {
+      "id": "PRES-Q49",
+      "question": "The President summons a joint sitting of both Houses under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "107"
+        },
+        {
+          "id": "b",
+          "text": "108"
+        },
+        {
+          "id": "c",
+          "text": "111"
+        },
+        {
+          "id": "d",
+          "text": "112"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 108: joint sitting in case of deadlock over a Bill."
+    },
+    {
+      "id": "PRES-Q50",
+      "question": "The Speaker of Lok Sabha presides over a joint sitting unless absent, in which case:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President presides"
+        },
+        {
+          "id": "b",
+          "text": "The Deputy Speaker or a member decided by the House presides"
+        },
+        {
+          "id": "c",
+          "text": "The Vice-President presides"
+        },
+        {
+          "id": "d",
+          "text": "The Prime Minister presides"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 108(4): rules of procedure; Deputy Speaker presides if Speaker absent."
+    },
+    {
+      "id": "PRES-Q51",
+      "question": "A Bill passed by State Legislature reserved by Governor for President's consideration: if the President directs the Governor to return it, the Legislature:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Must reconsider it within six months"
+        },
+        {
+          "id": "b",
+          "text": "Need not reconsider"
+        },
+        {
+          "id": "c",
+          "text": "Must pass it unchanged"
+        },
+        {
+          "id": "d",
+          "text": "Can dissolve itself"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 200: the Governor returns it; the Legislature must reconsider within six months."
+    },
+    {
+      "id": "PRES-Q52",
+      "question": "The President's rule under Article 356 initially lasts for:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One month"
+        },
+        {
+          "id": "b",
+          "text": "Two months"
+        },
+        {
+          "id": "c",
+          "text": "Six months"
+        },
+        {
+          "id": "d",
+          "text": "One year"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Initially two months (ratified), extendable up to three years under conditions."
+    },
+    {
+      "id": "PRES-Q53",
+      "question": "President's Rule can continue beyond one year only if:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President so desires"
+        },
+        {
+          "id": "b",
+          "text": "A National Emergency is in operation and the Election Commission certifies elections cannot be held"
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court permits"
+        },
+        {
+          "id": "d",
+          "text": "The Governor recommends"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 356(5): conditions for continuation beyond one year."
+    },
+    {
+      "id": "PRES-Q54",
+      "question": "The President appoints the Prime Minister. In a hung parliament, the President's choice is guided by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Personal preference"
+        },
+        {
+          "id": "b",
+          "text": "The leader most likely to command the confidence of Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The largest party only"
+        },
+        {
+          "id": "d",
+          "text": "The Vice-President's advice"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "President invites the leader most likely to command majority support."
+    },
+    {
+      "id": "PRES-Q55",
+      "question": "The advice of the Council of Ministers to the President is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Justiciable"
+        },
+        {
+          "id": "b",
+          "text": "Not inquirable into by any court"
+        },
+        {
+          "id": "c",
+          "text": "Inquirable into by High Courts"
+        },
+        {
+          "id": "d",
+          "text": "Published in the Gazette"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 74(2): courts shall not inquire into advice tendered by Ministers to the President."
+    },
+    {
+      "id": "PRES-Q56",
+      "question": "The President's resignation takes effect:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Immediately"
+        },
+        {
+          "id": "b",
+          "text": "From the date of acceptance by the Vice-President"
+        },
+        {
+          "id": "c",
+          "text": "From the date mentioned in the resignation"
+        },
+        {
+          "id": "d",
+          "text": "On the 15th day"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "From the date the Vice-President receives it (Article 56)."
+    },
+    {
+      "id": "PRES-Q57",
+      "question": "The President's salary and allowances are determined by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parliament by law"
+        },
+        {
+          "id": "b",
+          "text": "The President himself"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "The Finance Commission"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 59(1): Parliament may determine emoluments by law."
+    },
+    {
+      "id": "PRES-Q58",
+      "question": "The President cannot hold any other office of profit:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Except as Vice-President"
+        },
+        {
+          "id": "b",
+          "text": "Except as Chancellor of a university"
+        },
+        {
+          "id": "c",
+          "text": "Except the office of President"
+        },
+        {
+          "id": "d",
+          "text": "None of these"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Article 59(1): President shall not hold any other office of profit."
+    },
+    {
+      "id": "PRES-Q59",
+      "question": "Re-promulgation of Ordinances repeatedly was criticised by the Supreme Court in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kesavananda Bharati"
+        },
+        {
+          "id": "b",
+          "text": "D.C. Wadhwa v. State of Bihar"
+        },
+        {
+          "id": "c",
+          "text": "S.R. Bommai"
+        },
+        {
+          "id": "d",
+          "text": "Maneka Gandhi"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "D.C. Wadhwa: re-promulgation of Ordinances is a fraud on the Constitution."
+    },
+    {
+      "id": "PRES-Q60",
+      "question": "The President can grant pardon in a death sentence case; the Supreme Court examined this power in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maru Ram v. Union of India"
+        },
+        {
+          "id": "b",
+          "text": "Kesavananda Bharati"
+        },
+        {
+          "id": "c",
+          "text": "Golaknath"
+        },
+        {
+          "id": "d",
+          "text": "Romesh Thappar"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Maru Ram: pardoning power under Articles 72/161 is subject to judicial review for mala fide."
+    },
+    {
+      "id": "PRES-Q61",
+      "question": "The President's term commences from the date he:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Files nomination"
+        },
+        {
+          "id": "b",
+          "text": "Is declared elected"
+        },
+        {
+          "id": "c",
+          "text": "Enters upon his office"
+        },
+        {
+          "id": "d",
+          "text": "Takes the oath"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Term begins on the date he enters upon office (takes oath, Article 60)."
+    },
+    {
+      "id": "PRES-Q62",
+      "question": "The President's impeachment charge can be preferred by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Either House of Parliament"
+        },
+        {
+          "id": "b",
+          "text": "Only Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Only Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 61(1): charge preferred by either House after a 14-day notice signed by 1/4th members."
+    },
+    {
+      "id": "PRES-Q63",
+      "question": "To impeach the President, the resolution must be passed by a majority of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Total membership of the House"
+        },
+        {
+          "id": "b",
+          "text": "Two-thirds of total membership of the House"
+        },
+        {
+          "id": "c",
+          "text": "Simple majority of members present"
+        },
+        {
+          "id": "d",
+          "text": "Three-fourths of both Houses"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 61(3): passed by a majority of not less than two-thirds of total membership."
+    },
+    {
+      "id": "PRES-Q64",
+      "question": "The President's rule in a State must be approved by Parliament within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One month"
+        },
+        {
+          "id": "b",
+          "text": "Two months"
+        },
+        {
+          "id": "c",
+          "text": "Six months"
+        },
+        {
+          "id": "d",
+          "text": "One year"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 356(3): approved by both Houses within two months."
+    },
+    {
+      "id": "PRES-Q65",
+      "question": "If Lok Sabha is dissolved when a National Emergency proclamation needs approval:",
+      "options": [
+        {
+          "id": "a",
+          "text": "It lapses"
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha approval suffices; new Lok Sabha approves within 30 days of first sitting"
+        },
+        {
+          "id": "c",
+          "text": "The President re-issues it"
+        },
+        {
+          "id": "d",
+          "text": "It remains in force without approval"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 352(4): survival via Rajya Sabha approval and new Lok Sabha within 30 days."
+    },
+    {
+      "id": "PRES-Q66",
+      "question": "The President nominates two members of the Anglo-Indian community to Lok Sabha under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "331"
+        },
+        {
+          "id": "b",
+          "text": "333"
+        },
+        {
+          "id": "c",
+          "text": "334"
+        },
+        {
+          "id": "d",
+          "text": "335"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 331 (ceased operation after 2020 by 104th Amendment)."
+    },
+    {
+      "id": "PRES-Q67",
+      "question": "The President's address to Parliament under Article 87 outlines:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Government's policies and programme"
+        },
+        {
+          "id": "b",
+          "text": "The Budget figures"
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court's judgments"
+        },
+        {
+          "id": "d",
+          "text": "The Election Commission's report"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "The address outlines the legislative and policy agenda of the Government."
+    },
+    {
+      "id": "PRES-Q68",
+      "question": "The President's message to Parliament under Article 86 relates to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A pending Bill or any other matter"
+        },
+        {
+          "id": "b",
+          "text": "The Budget only"
+        },
+        {
+          "id": "c",
+          "text": "A Constitution Amendment only"
+        },
+        {
+          "id": "d",
+          "text": "War only"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 86: President may address either House or both on any matter."
+    },
+    {
+      "id": "PRES-Q69",
+      "question": "The President is not bound to act on the advice of the Council of Ministers in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "No situation at all"
+        },
+        {
+          "id": "b",
+          "text": "Appointment of Prime Minister in a hung Parliament"
+        },
+        {
+          "id": "c",
+          "text": "All situations"
+        },
+        {
+          "id": "d",
+          "text": "Financial Emergency"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Appointment of PM when no party has clear majority is a discretionary area."
+    },
+    {
+      "id": "PRES-Q70",
+      "question": "The President can be removed from office through impeachment initiated in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "b",
+          "text": "Either House of Parliament"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha only"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha only"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 61: charge preferred by either House of Parliament."
+    },
+    {
+      "id": "PRES-Q71",
+      "question": "The President's oath requires him to preserve, protect and defend:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Constitution and the law"
+        },
+        {
+          "id": "b",
+          "text": "The Constitution"
+        },
+        {
+          "id": "c",
+          "text": "The Government"
+        },
+        {
+          "id": "d",
+          "text": "The Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 60: swear to preserve, protect and defend the Constitution."
+    },
+    {
+      "id": "PRES-Q72",
+      "question": "The President's power under Article 143 is advisory and the Supreme Court's opinion is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Binding on the President"
+        },
+        {
+          "id": "b",
+          "text": "Persuasive, not binding"
+        },
+        {
+          "id": "c",
+          "text": "Binding only on Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Applicable only to States"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Court's advisory opinion is not binding."
+    },
+    {
+      "id": "PRES-Q73",
+      "question": "The Vice-President acts as President for a maximum period of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One month"
+        },
+        {
+          "id": "b",
+          "text": "Three months"
+        },
+        {
+          "id": "c",
+          "text": "Six months"
+        },
+        {
+          "id": "d",
+          "text": "Until a new President is elected"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Until a new President enters office (election within six months)."
+    },
+    {
+      "id": "PRES-Q74",
+      "question": "The electoral college for President does not include:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elected MPs of Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Elected MPs of Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Nominated members of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Elected MLAs of States"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Nominated members are not part of the electoral college."
+    },
+    {
+      "id": "PRES-Q75",
+      "question": "The President's assent to a Constitution Amendment Bill:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can be withheld"
+        },
+        {
+          "id": "b",
+          "text": "Must be given"
+        },
+        {
+          "id": "c",
+          "text": "Can be returned for reconsideration"
+        },
+        {
+          "id": "d",
+          "text": "Is given by the Prime Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 368(2): President shall give assent once passed by required majority and ratified."
+    },
+    {
+      "id": "PRES-Q76",
+      "question": "The President is not a member of Parliament but has the right to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vote in Parliament"
+        },
+        {
+          "id": "b",
+          "text": "Address and send messages to Parliament"
+        },
+        {
+          "id": "c",
+          "text": "Introduce Bills"
+        },
+        {
+          "id": "d",
+          "text": "Preside over Lok Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Articles 86 and 87: right to address and send messages."
+    },
+    {
+      "id": "PRES-Q77",
+      "question": "The President's salary is charged on the Consolidated Fund of India and is not subject to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Presidential discretion"
+        },
+        {
+          "id": "b",
+          "text": "Parliamentary vote"
+        },
+        {
+          "id": "c",
+          "text": "Supreme Court approval"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President's approval"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Charged expenditure is non-votable by Parliament."
+    },
+    {
+      "id": "PRES-Q78",
+      "question": "The President may promulgate an Ordinance only when:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both Houses are in session"
+        },
+        {
+          "id": "b",
+          "text": "At least one House is not in session"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha is dissolved"
+        },
+        {
+          "id": "d",
+          "text": "Rajya Sabha is dissolved"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 123(1): only when both or either House is not in session."
+    },
+    {
+      "id": "PRES-Q79",
+      "question": "The President's power to grant pardon includes:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commutation, remission, reprieve, respite and pardon"
+        },
+        {
+          "id": "b",
+          "text": "Only pardon"
+        },
+        {
+          "id": "c",
+          "text": "Only remission"
+        },
+        {
+          "id": "d",
+          "text": "Only commutation"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 72: pardon, reprieve, respite, remission, commutation."
+    },
+    {
+      "id": "PRES-Q80",
+      "question": "The President's rule under Article 356 was declared subject to judicial review in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kesavananda Bharati"
+        },
+        {
+          "id": "b",
+          "text": "S.R. Bommai v. Union of India"
+        },
+        {
+          "id": "c",
+          "text": "Minerva Mills"
+        },
+        {
+          "id": "d",
+          "text": "Golaknath"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "S.R. Bommai: proclamation under Article 356 is subject to judicial review."
+    },
+    {
+      "id": "PRES-Q81",
+      "question": "Consider: 1. The President is elected by an electoral college of elected MPs and MLAs. 2. The President's term is five years. 3. Impeachment requires a two-thirds majority of total membership of the House. 4. The President can pardon a death sentence. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All four statements are correct."
+    },
+    {
+      "id": "PRES-Q82",
+      "question": "Assertion: The President is bound by the aid and advice of the Council of Ministers. Reason: Article 74(1) states the President shall act in accordance with such advice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both true; R explains A"
+        },
+        {
+          "id": "b",
+          "text": "Both true; R does not explain A"
+        },
+        {
+          "id": "c",
+          "text": "A true; R false"
+        },
+        {
+          "id": "d",
+          "text": "A false; R true"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Article 74(1) binds the President to the advice."
+    },
+    {
+      "id": "PRES-Q83",
+      "question": "Match: A. Article 52 — 1. Executive power of Union; B. Article 53 — 2. Election of President; C. Article 54 — 3. President of India; D. Article 61 — 4. Impeachment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-3, B-1, C-2, D-4"
+        },
+        {
+          "id": "b",
+          "text": "A-1, B-2, C-3, D-4"
+        },
+        {
+          "id": "c",
+          "text": "A-2, B-3, C-1, D-4"
+        },
+        {
+          "id": "d",
+          "text": "A-3, B-4, C-1, D-2"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "A-3: President of India; B-1: Executive power; C-2: Election; D-4: Impeachment."
+    },
+    {
+      "id": "PRES-Q84",
+      "question": "Consider: 1. Re-promulgation of Ordinances is unconstitutional per se. 2. D.C. Wadhwa criticised repeated re-promulgation. 3. Ordinances lapse six weeks after Parliament reassembles. 4. The President can promulgate Ordinances when both Houses are in session. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "d",
+          "text": "2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 1 too absolute; 4 is false (must not be in session)."
+    },
+    {
+      "id": "PRES-Q85",
+      "question": "The discretionary power of the President to appoint the Prime Minister arises when:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A single party has absolute majority"
+        },
+        {
+          "id": "b",
+          "text": "No party/coalition has clear majority"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister resigns"
+        },
+        {
+          "id": "d",
+          "text": "The Lok Sabha is dissolved"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Discretion arises only in a hung Parliament situation."
+    },
+    {
+      "id": "PRES-Q86",
+      "question": "Consider: 1. The Vice-President acts as President during a casual vacancy. 2. The Vice-President is ex-officio Chairman of Rajya Sabha. 3. The Vice-President can be removed by a Lok Sabha resolution alone. 4. The Vice-President's election is by an electoral college including nominated MPs. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "3 is false: removal needs Rajya Sabha majority agreed by Lok Sabha."
+    },
+    {
+      "id": "PRES-Q87",
+      "question": "The Supreme Court held the President's pardoning power subject to judicial review for mala fide in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maru Ram v. Union of India"
+        },
+        {
+          "id": "b",
+          "text": "Kesavananda Bharati"
+        },
+        {
+          "id": "c",
+          "text": "S.R. Bommai"
+        },
+        {
+          "id": "d",
+          "text": "Maneka Gandhi"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Maru Ram (1980): pardoning power reviewable on grounds of mala fide."
+    },
+    {
+      "id": "PRES-Q88",
+      "question": "Consider: 1. Money Bills require President's prior recommendation for introduction. 2. Money Bills can be returned by the President for reconsideration. 3. The President must give assent to Money Bills once passed. 4. The President cannot summon a joint sitting on a Money Bill. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "2 is false (cannot return Money Bill); 4 is false (joint sitting possible but rare)."
+    },
+    {
+      "id": "PRES-Q89",
+      "question": "The President declares a Financial Emergency under Article 360. It must be approved by Parliament within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One month"
+        },
+        {
+          "id": "b",
+          "text": "Two months"
+        },
+        {
+          "id": "c",
+          "text": "Six months"
+        },
+        {
+          "id": "d",
+          "text": "One year"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 360(3): approval within two months."
+    },
+    {
+      "id": "PRES-Q90",
+      "question": "Match the President's veto type: A. Absolute veto — 1. Withholding assent to a private member's Bill; B. Suspensive veto — 2. Returning a Bill for reconsideration; C. Pocket veto — 3. Keeping a Bill pending indefinitely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3"
+        },
+        {
+          "id": "b",
+          "text": "A-2, B-1, C-3"
+        },
+        {
+          "id": "c",
+          "text": "A-3, B-2, C-1"
+        },
+        {
+          "id": "d",
+          "text": "A-1, B-3, C-2"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Absolute: withholding assent (esp. private member/State reserved); Suspensive: return; Pocket: indefinite pendency."
+    },
+    {
+      "id": "PRES-Q91",
+      "question": "The President's rule under Article 356 can be extended beyond three years only if:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President wishes"
+        },
+        {
+          "id": "b",
+          "text": "A National Emergency is in operation and the Election Commission certifies elections cannot be held"
+        },
+        {
+          "id": "c",
+          "text": "Parliament passes a simple resolution"
+        },
+        {
+          "id": "d",
+          "text": "The Governor requests"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 356(5) conditions."
+    },
+    {
+      "id": "PRES-Q92",
+      "question": "The President's election value of MP votes = total value of MLA votes divided by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Total elected MPs"
+        },
+        {
+          "id": "b",
+          "text": "Total MPs minus nominated"
+        },
+        {
+          "id": "c",
+          "text": "Total State population"
+        },
+        {
+          "id": "d",
+          "text": "Number of States"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Uniform parity: value of MP vote = total MLA vote value / elected MPs."
+    },
+    {
+      "id": "PRES-Q93",
+      "question": "Consider: 1. Article 74(2) bars courts from inquiring into Ministerial advice to the President. 2. The President can act without Ministerial advice in all matters. 3. The 44th Amendment made Ministerial advice binding. 4. The President can send advice back once for reconsideration. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 4"
+        },
+        {
+          "id": "b",
+          "text": "1, 3 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "2 is false; 1, 3, 4 are correct."
+    },
+    {
+      "id": "PRES-Q94",
+      "question": "The President's role in granting assent to a Constitution Amendment Bill under Article 368:",
+      "options": [
+        {
+          "id": "a",
+          "text": "May withhold assent"
+        },
+        {
+          "id": "b",
+          "text": "May return for reconsideration"
+        },
+        {
+          "id": "c",
+          "text": "Shall give assent"
+        },
+        {
+          "id": "d",
+          "text": "May refer to Supreme Court"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "President shall give assent; no discretion."
+    },
+    {
+      "id": "PRES-Q95",
+      "question": "If both President and Vice-President offices are vacant, the Chief Justice of India discharges functions under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 65"
+        },
+        {
+          "id": "b",
+          "text": "Article 70"
+        },
+        {
+          "id": "c",
+          "text": "Article 71"
+        },
+        {
+          "id": "d",
+          "text": "Article 72"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 70: discharge of functions in other contingencies (including CJI)."
+    },
+    {
+      "id": "PRES-Q96",
+      "question": "The President appoints the Chief Justice and other Supreme Court judges:",
+      "options": [
+        {
+          "id": "a",
+          "text": "On his own"
+        },
+        {
+          "id": "b",
+          "text": "On the advice of the Prime Minister and collegium recommendations"
+        },
+        {
+          "id": "c",
+          "text": "On the Lok Sabha Speaker's advice"
+        },
+        {
+          "id": "d",
+          "text": "On the Vice-President's advice"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Appointments made on recommendation of collegium through the Government/Prime Minister."
+    },
+    {
+      "id": "PRES-Q97",
+      "question": "The President is an integral part of Parliament because he:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is a member of Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Summons, prorogues, addresses and gives assent to Bills"
+        },
+        {
+          "id": "c",
+          "text": "Presides over Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Votes in case of tie"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Articles 79, 85, 86, 87, 111 make President part of Parliament."
+    },
+    {
+      "id": "PRES-Q98",
+      "question": "The President's rule in a State implies:",
+      "options": [
+        {
+          "id": "a",
+          "text": "State Legislature is dissolved permanently"
+        },
+        {
+          "id": "b",
+          "text": "President assumes State executive functions; Legislature may be suspended/dissolved"
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court takes over"
+        },
+        {
+          "id": "d",
+          "text": "The State Governor becomes President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Executive functions assumed by President; Legislature suspended/dissolved by Parliament."
+    },
+    {
+      "id": "PRES-Q99",
+      "question": "The President can declare National Emergency on grounds of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "War only"
+        },
+        {
+          "id": "b",
+          "text": "War, external aggression or armed rebellion"
+        },
+        {
+          "id": "c",
+          "text": "Internal disturbance only"
+        },
+        {
+          "id": "d",
+          "text": "Natural disaster"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 352 post-44th Amendment: war, external aggression or armed rebellion."
+    },
+    {
+      "id": "PRES-Q100",
+      "question": "The oath of office to the President is administered by the CJI; if the CJI office is vacant, by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Senior-most judge of the Supreme Court available"
+        },
+        {
+          "id": "c",
+          "text": "Vice-President"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 60: senior-most available judge of the Supreme Court."
+    }
+  ]
+}

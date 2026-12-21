@@ -1,0 +1,2514 @@
+{
+  "mockId": "council-of-ministers-100",
+  "title": "Council of Ministers",
+  "category": "Indian Polity",
+  "description": "100 MCQs (40 easy, 40 moderate, 20 hard) on the Union Council of Ministers: Articles 74–75, collective and individual responsibility, cabinet vs council, ministerial categories and the 91st Amendment. Exam-pattern practice questions, not verified PYQs.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "council-of-ministers",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "CM-Q1",
+      "question": "The Council of Ministers is collectively responsible to the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(3): collective responsibility to Lok Sabha."
+    },
+    {
+      "id": "CM-Q2",
+      "question": "Ministers hold office during the pleasure of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "President"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Chief Justice"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(2): during the pleasure of the President."
+    },
+    {
+      "id": "CM-Q3",
+      "question": "The Council of Ministers is headed by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Vice-President"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Secretary"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Prime Minister heads the Council of Ministers."
+    },
+    {
+      "id": "CM-Q4",
+      "question": "The Council of Ministers aids and advises the President under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "73"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "75"
+        },
+        {
+          "id": "d",
+          "text": "78"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 74(1): Council of Ministers with PM at head aids and advises."
+    },
+    {
+      "id": "CM-Q5",
+      "question": "The maximum strength of the Council of Ministers is 15% of the total strength of Lok Sabha under the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "90th Amendment"
+        },
+        {
+          "id": "b",
+          "text": "91st Amendment"
+        },
+        {
+          "id": "c",
+          "text": "92nd Amendment"
+        },
+        {
+          "id": "d",
+          "text": "42nd Amendment"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "91st Constitutional Amendment Act, 2003."
+    },
+    {
+      "id": "CM-Q6",
+      "question": "The oath of office and secrecy to ministers is administered by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "The President administers oaths under the Third Schedule."
+    },
+    {
+      "id": "CM-Q7",
+      "question": "A minister who is not a member of Parliament must become one within:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Three months"
+        },
+        {
+          "id": "b",
+          "text": "Six months"
+        },
+        {
+          "id": "c",
+          "text": "One year"
+        },
+        {
+          "id": "d",
+          "text": "Two years"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(4): six months."
+    },
+    {
+      "id": "CM-Q8",
+      "question": "Individual ministerial responsibility means a minister holds office during the pleasure of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Article 75(2): pleasure of the President."
+    },
+    {
+      "id": "CM-Q9",
+      "question": "Collective responsibility means if a vote of no-confidence is passed against one minister, the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only that minister resigns"
+        },
+        {
+          "id": "b",
+          "text": "Whole Council resigns"
+        },
+        {
+          "id": "c",
+          "text": "President decides"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court decides"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The entire Council of Ministers is collectively responsible."
+    },
+    {
+      "id": "CM-Q10",
+      "question": "The three categories of ministers are:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Minister, Minister of State, Deputy Minister"
+        },
+        {
+          "id": "b",
+          "text": "Minister, Deputy Minister, Advisor"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Minister, Minister of State, Secretary"
+        },
+        {
+          "id": "d",
+          "text": "Prime Minister, Cabinet Minister, Minister of State"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Cabinet Ministers, Ministers of State (Independent Charge/attached), Deputy Ministers."
+    },
+    {
+      "id": "CM-Q11",
+      "question": "The Cabinet is a smaller body within the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Council of Ministers"
+        },
+        {
+          "id": "b",
+          "text": "Parliament"
+        },
+        {
+          "id": "c",
+          "text": "President's Secretariat"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "The Cabinet is the inner circle of the Council of Ministers."
+    },
+    {
+      "id": "CM-Q12",
+      "question": "The Prime Minister allocates portfolios to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "The ministers"
+        },
+        {
+          "id": "c",
+          "text": "The Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Governors"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The PM allocates portfolios among ministers."
+    },
+    {
+      "id": "CM-Q13",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "74"
+        },
+        {
+          "id": "b",
+          "text": "75"
+        },
+        {
+          "id": "c",
+          "text": "76"
+        },
+        {
+          "id": "d",
+          "text": "78"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(3)."
+    },
+    {
+      "id": "CM-Q14",
+      "question": "The Council of Ministers's advice to the President is binding after the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "42nd Amendment only"
+        },
+        {
+          "id": "b",
+          "text": "44th Amendment only"
+        },
+        {
+          "id": "c",
+          "text": "42nd and 44th Amendments"
+        },
+        {
+          "id": "d",
+          "text": "No amendment"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "42nd made advice binding; 44th allows reconsideration once."
+    },
+    {
+      "id": "CM-Q15",
+      "question": "If the Prime Minister resigns,",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only he goes out"
+        },
+        {
+          "id": "b",
+          "text": "The whole Council of Ministers goes out"
+        },
+        {
+          "id": "c",
+          "text": "Only Cabinet Ministers go out"
+        },
+        {
+          "id": "d",
+          "text": "The President dissolves Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The PM's resignation dissolves the Council."
+    },
+    {
+      "id": "CM-Q16",
+      "question": "A no-confidence motion can be moved only in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Either House"
+        },
+        {
+          "id": "d",
+          "text": "State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "No-confidence against the government is moved in Lok Sabha."
+    },
+    {
+      "id": "CM-Q17",
+      "question": "The President acts on the aid and advice of the Council of Ministers headed by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chief Justice"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Vice-President"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha Speaker"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The President acts on the advice of the PM-led Council."
+    },
+    {
+      "id": "CM-Q18",
+      "question": "The Council of Ministers is appointed by the President on the advice of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chief Justice"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(1): on the advice of the Prime Minister."
+    },
+    {
+      "id": "CM-Q19",
+      "question": "Ministers are members of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "One House only"
+        },
+        {
+          "id": "b",
+          "text": "Either House of Parliament"
+        },
+        {
+          "id": "c",
+          "text": "State Legislatures only"
+        },
+        {
+          "id": "d",
+          "text": "Neither House"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Ministers can be members of either House."
+    },
+    {
+      "id": "CM-Q20",
+      "question": "The Council of Ministers's term depends on:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President's pleasure"
+        },
+        {
+          "id": "b",
+          "text": "Majority support in Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "The Governors"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "It survives as long as it enjoys Lok Sabha confidence."
+    },
+    {
+      "id": "CM-Q21",
+      "question": "The Cabinet Committee on Political Affairs is chaired by the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Home Minister"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Finance Minister"
+        },
+        {
+          "id": "d",
+          "text": "Defence Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The PM chairs the Cabinet Committee on Political Affairs."
+    },
+    {
+      "id": "CM-Q22",
+      "question": "The Council of Ministers is collectively responsible for:",
+      "options": [
+        {
+          "id": "a",
+          "text": "All decisions of the government"
+        },
+        {
+          "id": "b",
+          "text": "Only financial decisions"
+        },
+        {
+          "id": "c",
+          "text": "Only foreign policy"
+        },
+        {
+          "id": "d",
+          "text": "Only defence"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Collective responsibility covers all governmental decisions."
+    },
+    {
+      "id": "CM-Q23",
+      "question": "A minister who loses the confidence of the Lok Sabha must:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resign individually"
+        },
+        {
+          "id": "b",
+          "text": "The whole Council must resign"
+        },
+        {
+          "id": "c",
+          "text": "Seek President's pardon"
+        },
+        {
+          "id": "d",
+          "text": "Appeal to Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Collective responsibility: whole Council goes out."
+    },
+    {
+      "id": "CM-Q24",
+      "question": "The President may require the Council of Ministers to reconsider its advice:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Any number of times"
+        },
+        {
+          "id": "b",
+          "text": "Once"
+        },
+        {
+          "id": "c",
+          "text": "Twice"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "44th Amendment: reconsideration once."
+    },
+    {
+      "id": "CM-Q25",
+      "question": "After reconsideration, the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Must act according to the advice"
+        },
+        {
+          "id": "b",
+          "text": "May still reject"
+        },
+        {
+          "id": "c",
+          "text": "May refer to Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "May dissolve Parliament"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "President must act on the reconsidered advice."
+    },
+    {
+      "id": "CM-Q26",
+      "question": "The ministers' salaries and allowances are determined by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "Parliament by law"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "The Finance Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Determined by Parliament (Second Schedule)."
+    },
+    {
+      "id": "CM-Q27",
+      "question": "The Council of Ministers includes:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only Cabinet Ministers"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Ministers, Ministers of State and Deputy Ministers"
+        },
+        {
+          "id": "c",
+          "text": "Only Ministers of State"
+        },
+        {
+          "id": "d",
+          "text": "Only Deputy Ministers"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "All three categories."
+    },
+    {
+      "id": "CM-Q28",
+      "question": "The Cabinet meets under the chairmanship of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Vice-President"
+        },
+        {
+          "id": "d",
+          "text": "Home Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "PM chairs Cabinet meetings."
+    },
+    {
+      "id": "CM-Q29",
+      "question": "Collective responsibility is a feature of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Presidential form"
+        },
+        {
+          "id": "b",
+          "text": "Parliamentary form"
+        },
+        {
+          "id": "c",
+          "text": "Unitary form"
+        },
+        {
+          "id": "d",
+          "text": "Federal form"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "It is a feature of the Parliamentary system."
+    },
+    {
+      "id": "CM-Q30",
+      "question": "The Prime Minister can drop a minister by asking for his resignation or advising the President to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Appoint him elsewhere"
+        },
+        {
+          "id": "b",
+          "text": "Dismiss him"
+        },
+        {
+          "id": "c",
+          "text": "Promote him"
+        },
+        {
+          "id": "d",
+          "text": "Transfer him"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "PM advises President to dismiss the minister."
+    },
+    {
+      "id": "CM-Q31",
+      "question": "The Council of Ministers is collectively responsible to the House of the People, i.e.,:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses"
+        },
+        {
+          "id": "d",
+          "text": "State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "House of the People = Lok Sabha."
+    },
+    {
+      "id": "CM-Q32",
+      "question": "A minister who is a member of Rajya Sabha can speak in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Only Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses (but vote only in his own House)"
+        },
+        {
+          "id": "d",
+          "text": "Neither House"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Can speak in both, vote only in the House of which he is a member."
+    },
+    {
+      "id": "CM-Q33",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha. This means:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Each minister individually"
+        },
+        {
+          "id": "b",
+          "text": "The entire Council as a body"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister alone"
+        },
+        {
+          "id": "d",
+          "text": "The President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Responsibility is collective, of the whole body."
+    },
+    {
+      "id": "CM-Q34",
+      "question": "The Prime Minister is appointed by the President, and other ministers are appointed by the President on the advice of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chief Justice"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(1): on the advice of the PM."
+    },
+    {
+      "id": "CM-Q35",
+      "question": "The Council of Ministers must enjoy the confidence of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "The Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Lok Sabha confidence is essential."
+    },
+    {
+      "id": "CM-Q36",
+      "question": "The President acts on the aid and advice of the Council of Ministers; this advice is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Justiciable"
+        },
+        {
+          "id": "b",
+          "text": "Not inquirable into by courts"
+        },
+        {
+          "id": "c",
+          "text": "Decided by Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Published for public debate"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 74(2): courts shall not inquire into such advice."
+    },
+    {
+      "id": "CM-Q37",
+      "question": "If a minister is not a member of either House for six consecutive months, he:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ceases to be a minister"
+        },
+        {
+          "id": "b",
+          "text": "Is automatically suspended"
+        },
+        {
+          "id": "c",
+          "text": "Is transferred to Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Is promoted"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Article 75(4): ceases to be a minister after six months as non-member."
+    },
+    {
+      "id": "CM-Q38",
+      "question": "The Council of Ministers includes the Prime Minister and:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only Cabinet Ministers"
+        },
+        {
+          "id": "b",
+          "text": "All ministers (Cabinet, MOS, Deputy Ministers)"
+        },
+        {
+          "id": "c",
+          "text": "Only Ministers of State"
+        },
+        {
+          "id": "d",
+          "text": "Only Deputy Ministers"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "PM + all categories of ministers."
+    },
+    {
+      "id": "CM-Q39",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha under Article:",
+      "options": [
+        {
+          "id": "a",
+          "text": "74(1)"
+        },
+        {
+          "id": "b",
+          "text": "75(3)"
+        },
+        {
+          "id": "c",
+          "text": "75(2)"
+        },
+        {
+          "id": "d",
+          "text": "78"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 75(3)."
+    },
+    {
+      "id": "CM-Q40",
+      "question": "The resignation or death of the Prime Minister leads to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only a new PM being appointed"
+        },
+        {
+          "id": "b",
+          "text": "The dissolution of the entire Council of Ministers"
+        },
+        {
+          "id": "c",
+          "text": "President's Rule"
+        },
+        {
+          "id": "d",
+          "text": "Dissolution of Lok Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Council stands dissolved."
+    },
+    {
+      "id": "CM-Q41",
+      "question": "The distinction between the Council of Ministers and the Cabinet is that the Cabinet is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The entire body"
+        },
+        {
+          "id": "b",
+          "text": "The inner core of senior ministers"
+        },
+        {
+          "id": "c",
+          "text": "Only Ministers of State"
+        },
+        {
+          "id": "d",
+          "text": "Only Deputy Ministers"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet is the inner core (senior ministers) of the Council."
+    },
+    {
+      "id": "CM-Q42",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha, which means:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President can dissolve it"
+        },
+        {
+          "id": "b",
+          "text": "The whole Council resigns if the House passes no-confidence"
+        },
+        {
+          "id": "c",
+          "text": "Only the responsible minister resigns"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court decides"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Collective responsibility entails collective resignation."
+    },
+    {
+      "id": "CM-Q43",
+      "question": "The 91st Amendment added Article 75(1A) limiting ministers to 15% of Lok Sabha strength and added Article 75(1B) disqualifying defectors from being ministers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        },
+        {
+          "id": "c",
+          "text": "Partly"
+        },
+        {
+          "id": "d",
+          "text": "Not applicable"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "91st Amendment: 15% ceiling + defectors barred from ministership."
+    },
+    {
+      "id": "CM-Q44",
+      "question": "A minister can speak in both Houses but can vote only in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The House of which he is a member"
+        },
+        {
+          "id": "b",
+          "text": "Both Houses"
+        },
+        {
+          "id": "c",
+          "text": "Neither House"
+        },
+        {
+          "id": "d",
+          "text": "The Lok Sabha only"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Speaking rights in both; voting only in own House."
+    },
+    {
+      "id": "CM-Q45",
+      "question": "Individual responsibility under Article 75(2) allows the President to dismiss a minister on the advice of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "PM advises dismissal; President acts on that advice."
+    },
+    {
+      "id": "CM-Q46",
+      "question": "The Council of Ministers can be removed from office by the Lok Sabha through a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "No-confidence motion"
+        },
+        {
+          "id": "b",
+          "text": "Censure motion"
+        },
+        {
+          "id": "c",
+          "text": "Cut motion"
+        },
+        {
+          "id": "d",
+          "text": "Adjournment motion"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "A passed no-confidence motion removes the Council."
+    },
+    {
+      "id": "CM-Q47",
+      "question": "The President may send back the advice of the Council of Ministers for reconsideration once under the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "42nd Amendment"
+        },
+        {
+          "id": "b",
+          "text": "44th Amendment"
+        },
+        {
+          "id": "c",
+          "text": "52nd Amendment"
+        },
+        {
+          "id": "d",
+          "text": "61st Amendment"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "44th Amendment: reconsideration once (Article 74)."
+    },
+    {
+      "id": "CM-Q48",
+      "question": "After reconsideration by the Council of Ministers, the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Must accept the advice"
+        },
+        {
+          "id": "b",
+          "text": "May reject it"
+        },
+        {
+          "id": "c",
+          "text": "May refer it to Parliament"
+        },
+        {
+          "id": "d",
+          "text": "May refer it to Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Bound to accept reconsidered advice."
+    },
+    {
+      "id": "CM-Q49",
+      "question": "The Council of Ministers's size (15% cap) applies to the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses"
+        },
+        {
+          "id": "d",
+          "text": "State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "15% of total strength of Lok Sabha (Article 75(1A))."
+    },
+    {
+      "id": "CM-Q50",
+      "question": "A minister who is disqualified under the Tenth Schedule (anti-defection) is also disqualified from being a minister under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 75(1B)"
+        },
+        {
+          "id": "b",
+          "text": "Article 75(1A)"
+        },
+        {
+          "id": "c",
+          "text": "Article 75(4)"
+        },
+        {
+          "id": "d",
+          "text": "Article 102"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 75(1B) added by the 91st Amendment."
+    },
+    {
+      "id": "CM-Q51",
+      "question": "The Cabinet is responsible for:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Major policy decisions only"
+        },
+        {
+          "id": "b",
+          "text": "Day-to-day administration only"
+        },
+        {
+          "id": "c",
+          "text": "Major policies and overall administration"
+        },
+        {
+          "id": "d",
+          "text": "Only financial administration"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Cabinet decides major policies and oversees administration."
+    },
+    {
+      "id": "CM-Q52",
+      "question": "Ministers of State may be given:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Independent charge of a ministry"
+        },
+        {
+          "id": "b",
+          "text": "Attached to a Cabinet Minister"
+        },
+        {
+          "id": "c",
+          "text": "Both"
+        },
+        {
+          "id": "d",
+          "text": "Neither"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "MOS can hold independent charge or be attached to a Cabinet Minister."
+    },
+    {
+      "id": "CM-Q53",
+      "question": "Deputy Ministers assist:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Ministers or Ministers of State"
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "The Governors"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "They assist Cabinet Ministers or Ministers of State."
+    },
+    {
+      "id": "CM-Q54",
+      "question": "The Prime Minister can reshuffle the Council of Ministers:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only once during his term"
+        },
+        {
+          "id": "b",
+          "text": "Only with the President's personal approval"
+        },
+        {
+          "id": "c",
+          "text": "At any time, advising the President"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "PM may reshuffle at any time, advising the President."
+    },
+    {
+      "id": "CM-Q55",
+      "question": "The Council of Ministers must be reconstituted after:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every Budget session"
+        },
+        {
+          "id": "b",
+          "text": "A general election resulting in a new government"
+        },
+        {
+          "id": "c",
+          "text": "Every session"
+        },
+        {
+          "id": "d",
+          "text": "The President's discretion"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Reconstituted when a new government is formed after elections."
+    },
+    {
+      "id": "CM-Q56",
+      "question": "Collective responsibility applies to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "All ministers including the Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Only Cabinet Ministers"
+        },
+        {
+          "id": "c",
+          "text": "Only Ministers of State"
+        },
+        {
+          "id": "d",
+          "text": "Only Deputy Ministers"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "All members of the Council, including the PM."
+    },
+    {
+      "id": "CM-Q57",
+      "question": "A censure motion is moved to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remove the government"
+        },
+        {
+          "id": "b",
+          "text": "Criticise specific policies/actions"
+        },
+        {
+          "id": "c",
+          "text": "Dissolve Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Impeach the President"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Censure is to criticise; it does not remove the government."
+    },
+    {
+      "id": "CM-Q58",
+      "question": "The Council of Ministers remains in office so long as it enjoys the confidence of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "The Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Chief Justice"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Confidence of Lok Sabha is the condition of survival."
+    },
+    {
+      "id": "CM-Q59",
+      "question": "If the Council of Ministers loses confidence but the Prime Minister advises dissolution, the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Must accept"
+        },
+        {
+          "id": "b",
+          "text": "May refuse if another party can form government"
+        },
+        {
+          "id": "c",
+          "text": "Must refer to Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "Must impose President's Rule"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "President may refuse dissolution if an alternative government is possible."
+    },
+    {
+      "id": "CM-Q60",
+      "question": "The President's satisfaction in acting on the Council's advice is based on the advice of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister alone"
+        },
+        {
+          "id": "b",
+          "text": "Council of Ministers collectively"
+        },
+        {
+          "id": "c",
+          "text": "Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "Election Commission"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Acts on aid and advice of the Council collectively."
+    },
+    {
+      "id": "CM-Q61",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha; individual ministers are responsible to the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "President"
+        },
+        {
+          "id": "b",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "d",
+          "text": "President on PM's advice"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Individual responsibility: pleasure of the President (on PM advice)."
+    },
+    {
+      "id": "CM-Q62",
+      "question": "The 15% ceiling on ministers applies to the total strength of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha including nominated members"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha elected members"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "Lok Sabha (elected + nominated)"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Total strength of the Lok Sabha."
+    },
+    {
+      "id": "CM-Q63",
+      "question": "The Council of Ministers aids and advises the President, and the President shall act in accordance with such advice under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 74(1)"
+        },
+        {
+          "id": "b",
+          "text": "Article 74(2)"
+        },
+        {
+          "id": "c",
+          "text": "Article 75(3)"
+        },
+        {
+          "id": "d",
+          "text": "Article 78"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 74(1): shall act in accordance with advice."
+    },
+    {
+      "id": "CM-Q64",
+      "question": "The President's power to require reconsideration under Article 74 can be exercised:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unlimited times"
+        },
+        {
+          "id": "b",
+          "text": "Once"
+        },
+        {
+          "id": "c",
+          "text": "Twice"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Once (44th Amendment)."
+    },
+    {
+      "id": "CM-Q65",
+      "question": "The Council of Ministers is a constitutional body created by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "An Act of Parliament"
+        },
+        {
+          "id": "b",
+          "text": "The Constitution (Articles 74–75)"
+        },
+        {
+          "id": "c",
+          "text": "A Presidential order"
+        },
+        {
+          "id": "d",
+          "text": "A Supreme Court judgment"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Created by the Constitution itself."
+    },
+    {
+      "id": "CM-Q66",
+      "question": "The Prime Minister can advise the President to dissolve Lok Sabha even before its term expires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        },
+        {
+          "id": "c",
+          "text": "Only during emergency"
+        },
+        {
+          "id": "d",
+          "text": "Only with Rajya Sabha consent"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "PM can advise premature dissolution."
+    },
+    {
+      "id": "CM-Q67",
+      "question": "The Council of Ministers's advice to the President cannot be inquired into by any court under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 74(1)"
+        },
+        {
+          "id": "b",
+          "text": "Article 74(2)"
+        },
+        {
+          "id": "c",
+          "text": "Article 75(3)"
+        },
+        {
+          "id": "d",
+          "text": "Article 361"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 74(2): courts shall not inquire into advice."
+    },
+    {
+      "id": "CM-Q68",
+      "question": "The collective responsibility of the Council means that ministers must:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Defend all government decisions publicly"
+        },
+        {
+          "id": "b",
+          "text": "Resign individually if they disagree"
+        },
+        {
+          "id": "c",
+          "text": "Both"
+        },
+        {
+          "id": "d",
+          "text": "Neither"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Defend decisions publicly and resign collectively if defeated."
+    },
+    {
+      "id": "CM-Q69",
+      "question": "A minister who disagrees with Cabinet policy must either:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resign or accept the policy"
+        },
+        {
+          "id": "b",
+          "text": "Persuade the President"
+        },
+        {
+          "id": "c",
+          "text": "Appeal to Supreme Court"
+        },
+        {
+          "id": "d",
+          "text": "Remain silent"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Collective responsibility: resign or toe the line."
+    },
+    {
+      "id": "CM-Q70",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha, which is the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lower House"
+        },
+        {
+          "id": "b",
+          "text": "Upper House"
+        },
+        {
+          "id": "c",
+          "text": "Joint sitting"
+        },
+        {
+          "id": "d",
+          "text": "State Legislature"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Lok Sabha is the Lower House/House of the People."
+    },
+    {
+      "id": "CM-Q71",
+      "question": "The distinction between the Council of Ministers and the Cabinet is that the Cabinet is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The entire body"
+        },
+        {
+          "id": "b",
+          "text": "The inner core of senior ministers"
+        },
+        {
+          "id": "c",
+          "text": "Only Ministers of State"
+        },
+        {
+          "id": "d",
+          "text": "Only Deputy Ministers"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet is the inner core (senior ministers) of the Council."
+    },
+    {
+      "id": "CM-Q72",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha, which means:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President can dissolve it"
+        },
+        {
+          "id": "b",
+          "text": "The whole Council resigns if the House passes no-confidence"
+        },
+        {
+          "id": "c",
+          "text": "Only the responsible minister resigns"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court decides"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Collective responsibility entails collective resignation."
+    },
+    {
+      "id": "CM-Q73",
+      "question": "The 91st Amendment added Article 75(1A) limiting ministers to 15% of Lok Sabha strength and added Article 75(1B) disqualifying defectors from being ministers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        },
+        {
+          "id": "c",
+          "text": "Partly"
+        },
+        {
+          "id": "d",
+          "text": "Not applicable"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "91st Amendment: 15% ceiling + defectors barred from ministership."
+    },
+    {
+      "id": "CM-Q74",
+      "question": "A minister can speak in both Houses but can vote only in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The House of which he is a member"
+        },
+        {
+          "id": "b",
+          "text": "Both Houses"
+        },
+        {
+          "id": "c",
+          "text": "Neither House"
+        },
+        {
+          "id": "d",
+          "text": "The Lok Sabha only"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Speaking rights in both; voting only in own House."
+    },
+    {
+      "id": "CM-Q75",
+      "question": "Individual responsibility under Article 75(2) allows the President to dismiss a minister on the advice of the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha Speaker"
+        },
+        {
+          "id": "c",
+          "text": "Chief Justice"
+        },
+        {
+          "id": "d",
+          "text": "Vice-President"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "PM advises dismissal; President acts on that advice."
+    },
+    {
+      "id": "CM-Q76",
+      "question": "The Council of Ministers can be removed from office by the Lok Sabha through a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "No-confidence motion"
+        },
+        {
+          "id": "b",
+          "text": "Censure motion"
+        },
+        {
+          "id": "c",
+          "text": "Cut motion"
+        },
+        {
+          "id": "d",
+          "text": "Adjournment motion"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "A passed no-confidence motion removes the Council."
+    },
+    {
+      "id": "CM-Q77",
+      "question": "The President may send back the advice of the Council of Ministers for reconsideration once under the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "42nd Amendment"
+        },
+        {
+          "id": "b",
+          "text": "44th Amendment"
+        },
+        {
+          "id": "c",
+          "text": "52nd Amendment"
+        },
+        {
+          "id": "d",
+          "text": "61st Amendment"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "44th Amendment: reconsideration once (Article 74)."
+    },
+    {
+      "id": "CM-Q78",
+      "question": "After reconsideration by the Council of Ministers, the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Must accept the advice"
+        },
+        {
+          "id": "b",
+          "text": "May reject it"
+        },
+        {
+          "id": "c",
+          "text": "May refer it to Parliament"
+        },
+        {
+          "id": "d",
+          "text": "May refer it to Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Bound to accept reconsidered advice."
+    },
+    {
+      "id": "CM-Q79",
+      "question": "The Council of Ministers's size (15% cap) applies to the:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses"
+        },
+        {
+          "id": "d",
+          "text": "State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "15% of total strength of Lok Sabha (Article 75(1A))."
+    },
+    {
+      "id": "CM-Q80",
+      "question": "A minister who is disqualified under the Tenth Schedule (anti-defection) is also disqualified from being a minister under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 75(1B)"
+        },
+        {
+          "id": "b",
+          "text": "Article 75(1A)"
+        },
+        {
+          "id": "c",
+          "text": "Article 75(4)"
+        },
+        {
+          "id": "d",
+          "text": "Article 102"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 75(1B) added by the 91st Amendment."
+    },
+    {
+      "id": "CM-Q81",
+      "question": "Consider: 1. Collective responsibility is to Lok Sabha (Art 75(3)). 2. Individual responsibility is to the President (Art 75(2)). 3. The 91st Amendment bars defectors from ministership (Art 75(1B)). 4. Ministers can exceed 15% if the President permits. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "4 is false: no exception by the President."
+    },
+    {
+      "id": "CM-Q82",
+      "question": "Match: A. Article 74 — 1. Aid and advice; B. Article 75 — 2. Ministers' appointment/tenure; C. Article 74(2) — 3. Non-inquiry into advice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3"
+        },
+        {
+          "id": "b",
+          "text": "A-2, B-1, C-3"
+        },
+        {
+          "id": "c",
+          "text": "A-3, B-2, C-1"
+        },
+        {
+          "id": "d",
+          "text": "A-1, B-3, C-2"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Direct mapping."
+    },
+    {
+      "id": "CM-Q83",
+      "question": "Consider: 1. The entire Council resigns if the PM resigns. 2. A single minister can be dismissed by the President on the PM's advice. 3. The President can dismiss the Council without the PM's advice if it loses confidence. 4. Defectors cannot be ministers. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "3 is too broad; dismissal follows loss of confidence through conventional channels."
+    },
+    {
+      "id": "CM-Q84",
+      "question": "The 15% ceiling on the Council of Ministers is calculated on the total strength of the Lok Sabha, including:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elected members only"
+        },
+        {
+          "id": "b",
+          "text": "Elected and nominated members"
+        },
+        {
+          "id": "c",
+          "text": "Members of both Houses"
+        },
+        {
+          "id": "d",
+          "text": "Members of State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Total strength includes nominated members."
+    },
+    {
+      "id": "CM-Q85",
+      "question": "Collective responsibility implies that a minister who publicly criticises a Cabinet decision must:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Be promoted"
+        },
+        {
+          "id": "b",
+          "text": "Resign"
+        },
+        {
+          "id": "c",
+          "text": "Be transferred"
+        },
+        {
+          "id": "d",
+          "text": "Be commended"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Resign or withdraw criticism (collective responsibility)."
+    },
+    {
+      "id": "CM-Q86",
+      "question": "Consider: 1. The Cabinet is the highest decision-making body. 2. The Council of Ministers is wider than the Cabinet. 3. All Cabinet ministers are Council members, but not all Council members are Cabinet ministers. 4. The President is a member of the Cabinet. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "4 is false: President is not a member of the Cabinet."
+    },
+    {
+      "id": "CM-Q87",
+      "question": "The President may require the Council to reconsider advice once; if the Council repeats the same advice, the President:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Must comply"
+        },
+        {
+          "id": "b",
+          "text": "May still withhold assent"
+        },
+        {
+          "id": "c",
+          "text": "May dissolve the Council"
+        },
+        {
+          "id": "d",
+          "text": "May refer to the Supreme Court"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Must act on the reconsidered advice."
+    },
+    {
+      "id": "CM-Q88",
+      "question": "Match: A. No-confidence — 1. Removes Council; B. Censure — 2. Criticises policy; C. Individual responsibility — 3. Minister holds office during pleasure; D. 15% cap — 4. Article 75(1A).",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3, D-4"
+        },
+        {
+          "id": "b",
+          "text": "A-2, B-1, C-3, D-4"
+        },
+        {
+          "id": "c",
+          "text": "A-1, B-3, C-2, D-4"
+        },
+        {
+          "id": "d",
+          "text": "A-3, B-2, C-1, D-4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Direct mapping."
+    },
+    {
+      "id": "CM-Q89",
+      "question": "The Council of Ministers remains in office during the pleasure of the President but in practice depends on:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Supreme Court"
+        },
+        {
+          "id": "b",
+          "text": "Confidence of Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Governors"
+        },
+        {
+          "id": "d",
+          "text": "The Election Commission"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Practical survival: Lok Sabha confidence."
+    },
+    {
+      "id": "CM-Q90",
+      "question": "Consider: 1. A minister must be an MP within six months. 2. A non-member can be appointed as a minister. 3. A minister who is not an MP for six consecutive months ceases to be a minister. 4. The 15% cap applies to Rajya Sabha too. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "4 is false: cap applies to Lok Sabha strength."
+    },
+    {
+      "id": "CM-Q91",
+      "question": "The Cabinet is the inner core of the Council of Ministers and consists of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "All ministers"
+        },
+        {
+          "id": "b",
+          "text": "Only senior ministers holding key portfolios"
+        },
+        {
+          "id": "c",
+          "text": "Only Ministers of State"
+        },
+        {
+          "id": "d",
+          "text": "Only Deputy Ministers"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Cabinet = senior ministers; wider Council includes MOS and Deputy Ministers."
+    },
+    {
+      "id": "CM-Q92",
+      "question": "Consider: 1. The President acts on the aid and advice of the Council (Art 74(1)). 2. The advice is binding after the 42nd Amendment. 3. The President may require reconsideration once (44th Amendment). 4. Courts can inquire into the advice tendered. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "4 is false: Article 74(2) bars courts from inquiring into advice."
+    },
+    {
+      "id": "CM-Q93",
+      "question": "Match: A. 91st Amendment — 1. 15% cap on ministers; B. Article 75(1B) — 2. Defectors barred from ministership; C. Article 75(3) — 3. Collective responsibility to Lok Sabha.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A-1, B-2, C-3"
+        },
+        {
+          "id": "b",
+          "text": "A-2, B-1, C-3"
+        },
+        {
+          "id": "c",
+          "text": "A-3, B-2, C-1"
+        },
+        {
+          "id": "d",
+          "text": "A-1, B-3, C-2"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Direct mapping."
+    },
+    {
+      "id": "CM-Q94",
+      "question": "The Council of Ministers is collectively responsible to Lok Sabha. If a Minister of State disagrees with a Cabinet decision, he must:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resign or accept the policy"
+        },
+        {
+          "id": "b",
+          "text": "Appeal to the President"
+        },
+        {
+          "id": "c",
+          "text": "Seek Supreme Court intervention"
+        },
+        {
+          "id": "d",
+          "text": "Remain silent indefinitely"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Collective responsibility: resign or toe the line."
+    },
+    {
+      "id": "CM-Q95",
+      "question": "A minister who is a member of Rajya Sabha can participate in the proceedings of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rajya Sabha only"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha only"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses (speak in both, vote in RS)"
+        },
+        {
+          "id": "d",
+          "text": "Neither House"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Can speak in both Houses but vote only in the House of which he is a member."
+    },
+    {
+      "id": "CM-Q96",
+      "question": "The 15% ceiling on the Council of Ministers is based on the total strength of the Lok Sabha as per:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 75(1A)"
+        },
+        {
+          "id": "b",
+          "text": "Article 75(1B)"
+        },
+        {
+          "id": "c",
+          "text": "Article 75(2)"
+        },
+        {
+          "id": "d",
+          "text": "Article 75(3)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Article 75(1A) inserted by the 91st Amendment."
+    },
+    {
+      "id": "CM-Q97",
+      "question": "The President's power to require the Council of Ministers to reconsider advice can be exercised:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once"
+        },
+        {
+          "id": "b",
+          "text": "Twice"
+        },
+        {
+          "id": "c",
+          "text": "Thrice"
+        },
+        {
+          "id": "d",
+          "text": "Unlimited times"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "44th Amendment allows reconsideration once."
+    },
+    {
+      "id": "CM-Q98",
+      "question": "Collective responsibility under Article 75(3) makes the Council of Ministers responsible to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President"
+        },
+        {
+          "id": "b",
+          "text": "The Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Responsibility is to the Lok Sabha."
+    },
+    {
+      "id": "CM-Q99",
+      "question": "Consider: 1. Individual responsibility is to the President (Art 75(2)). 2. The President can remove a minister on the PM's advice. 3. Collective responsibility means the whole Council falls together. 4. The 91st Amendment sets a 15% ceiling. Which are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4"
+        },
+        {
+          "id": "d",
+          "text": "All four"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All four statements are correct."
+    },
+    {
+      "id": "CM-Q100",
+      "question": "The Council of Ministers must be reconstituted after a general election because:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President so decides"
+        },
+        {
+          "id": "b",
+          "text": "A new government must command Lok Sabha confidence"
+        },
+        {
+          "id": "c",
+          "text": "The 91st Amendment requires it"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court orders it"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The new government must demonstrate majority support in Lok Sabha."
+    }
+  ]
+}
