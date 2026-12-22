@@ -50,10 +50,10 @@
 
 .dark {
   color-scheme: dark;
-  --color-surface-bg: #0c1210;
-  --toast-bg: #16201c;
+  --color-surface-bg: #1f2d26;
+  --toast-bg: #2a3d33;
   --toast-color: #e7e5e4;
-  --toast-border: #24352e;
+  --toast-border: #3d5649;
 }
 
 html {
@@ -184,28 +184,34 @@ button {
 /* common surfaces/tokens rather than rewriting every component.       */
 /* ------------------------------------------------------------------ */
 .dark body {
-  background-color: #0c1210;
-  color: #e5e7eb;
+  background-color: #1f2d26;
+  color: #e6efe9;
+  /* Layered sage glows give the dark theme depth instead of flat black. */
+  background-image:
+    radial-gradient(42rem 24rem at 85% -10%, rgba(45, 212, 191, 0.12), transparent 60%),
+    radial-gradient(36rem 22rem at -10% 110%, rgba(110, 231, 183, 0.09), transparent 60%),
+    radial-gradient(28rem 18rem at 50% 120%, rgba(20, 184, 166, 0.07), transparent 65%);
+  background-attachment: fixed;
 }
 
 .dark .stroke-zinc-100 {
-  stroke: #22302a !important;
+  stroke: #3d5649 !important;
 }
 
 .dark .bg-white,
 .dark .bg-white\/95,
 .dark .bg-white\/90 {
-  background-color: #131b18 !important;
+  background-color: #2a3d33 !important;
 }
 .dark .bg-zinc-50,
 .dark .bg-zinc-50\/80,
 .dark .bg-zinc-50\/70,
 .dark .bg-zinc-50\/60,
 .dark .bg-zinc-50\/50 {
-  background-color: #0f1714 !important;
+  background-color: #25372e !important;
 }
 .dark .bg-zinc-100 {
-  background-color: #1a2621 !important;
+  background-color: #33483d !important;
 }
 .dark .bg-zinc-900 {
   background-color: #0d9488 !important;
@@ -219,26 +225,26 @@ button {
 .dark .text-zinc-700 { color: #d4d4d8 !important; }
 .dark .text-zinc-600 { color: #a1a1aa !important; }
 .dark .text-zinc-500 { color: #8b8b96 !important; }
-.dark .text-zinc-400 { color: #6b7280 !important; }
-.dark .text-zinc-300 { color: #52525b !important; }
+.dark .text-zinc-400 { color: #9fb4a8 !important; }
+.dark .text-zinc-300 { color: #8aa295 !important; }
 
 .dark .border-zinc-200,
 .dark .border-zinc-200\/80,
 .dark .border-zinc-100 {
-  border-color: #22302a !important;
+  border-color: #3d5649 !important;
 }
 .dark .border-t-zinc-100 {
-  border-top-color: #22302a !important;
+  border-top-color: #3d5649 !important;
 }
 .dark .divide-zinc-50 > :not([hidden]) ~ :not([hidden]),
 .dark .divide-zinc-100 > :not([hidden]) ~ :not([hidden]) {
-  border-color: #1a2621 !important;
+  border-color: #33483d !important;
 }
 
 .dark .hover\:bg-zinc-50:hover,
 .dark .hover\:bg-zinc-50\/80:hover,
 .dark .hover\:bg-zinc-100:hover {
-  background-color: #1a2621 !important;
+  background-color: #33483d !important;
 }
 .dark .hover\:text-zinc-900:hover { color: #f4f4f5 !important; }
 .dark .hover\:text-zinc-700:hover { color: #d4d4d8 !important; }
@@ -301,9 +307,9 @@ button {
 .dark .bg-red-50 { background-color: rgba(239, 68, 68, 0.14) !important; }
 .dark .bg-red-100 { background-color: rgba(239, 68, 68, 0.22) !important; }
 
-.dark .bg-zinc-200 { background-color: #22302a !important; }
-.dark .bg-zinc-300 { background-color: #2b3d35 !important; }
-.dark .border-zinc-300 { border-color: #2b3d35 !important; }
+.dark .bg-zinc-200 { background-color: #3d5649 !important; }
+.dark .bg-zinc-300 { background-color: #435c4e !important; }
+.dark .border-zinc-300 { border-color: #435c4e !important; }
 
 /*
  * Translucent utility variants (e.g. bg-white/80, bg-pink-50/60) are matched
@@ -311,10 +317,10 @@ button {
  * without enumerating each opacity step.
  */
 .dark [class*="bg-white/"] {
-  background-color: #131b18 !important;
+  background-color: #2a3d33 !important;
 }
 .dark [class*="bg-zinc-50/"] {
-  background-color: #0f1714 !important;
+  background-color: #25372e !important;
 }
 .dark [class*="bg-pink-50/"],
 .dark [class*="bg-pink-100/"] {
@@ -341,5 +347,23 @@ button {
 }
 .dark [class*="bg-violet-"] {
   background-color: rgba(52, 211, 153, 0.16) !important;
+}
+
+/* Stone text (quotes, suggestion and music panels) must stay readable. */
+.dark .text-stone-800 { color: #e6efe9 !important; }
+.dark .text-stone-700 { color: #cfe0d6 !important; }
+.dark .text-stone-600 { color: #b9cbc1 !important; }
+.dark .text-stone-500 { color: #9fb4a8 !important; }
+.dark .text-stone-400 { color: #8aa295 !important; }
+.dark [class*="bg-teal-50"] {
+  background-color: rgba(20, 184, 166, 0.13) !important;
+}
+.dark .border-teal-100,
+.dark .border-teal-200 {
+  border-color: rgba(45, 212, 191, 0.3) !important;
+}
+.dark .text-teal-700,
+.dark .text-teal-800 {
+  color: #5eead4 !important;
 }
 

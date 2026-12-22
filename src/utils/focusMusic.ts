@@ -25,12 +25,14 @@ export const FOCUS_TRACKS: FocusTrack[] = [
 interface EngineState {
   ctx: AudioContext | null;
   master: GainNode | null;
+  /** Persistent feedback-delay input, created once with the context. */
+  delayIn: GainNode | null;
   nodes: AudioNode[];
   timers: ReturnType<typeof setInterval>[];
   track: FocusTrackId | null;
 }
 
-const state: EngineState = { ctx: null, master: null, nodes: [], timers: [], track: null };
+const state: EngineState = { ctx: null, master: null, delayIn: null, nodes: [], timers: [], track: null };
 
 function ensureContext(): AudioContext {
   if (!state.ctx) {
@@ -41,6 +43,23 @@ function ensureContext(): AudioContext {
     state.master = state.ctx.createGain();
     state.master.gain.value = 0;
     state.master.connect(state.ctx.destination);
+
+    // Gentle feedback delay — the "space" that makes pads feel soothing
+    // rather than droney. Created once; per-track nodes send into it.
+    const delayIn = state.ctx.createGain();
+    delayIn.gain.value = 1;
+    const delay = state.ctx.createDelay(2);
+    delay.delayTime.value = 0.42;
+    const feedback = state.ctx.createGain();
+    feedback.gain.value = 0.34;
+    const wet = state.ctx.createGain();
+    wet.gain.value = 0.16;
+    delayIn.connect(delay);
+    delay.connect(feedback);
+    feedback.connect(delay);
+    delay.connect(wet);
+    wet.connect(state.master);
+    state.delayIn = delayIn;
   }
   return state.ctx;
 }
@@ -80,12 +99,15 @@ export function stopFocusMusic(): void {
   state.track = null;
 }
 
-/** C major pentatonic-ish pad progression: C – Am – F – G (Hz). */
+/**
+ * Slow 9th-chord pad progression: Cmaj9 – Am9 – Fmaj9 – G(add9) (Hz).
+ * Added 9ths and wide voicings sound warm and open instead of organ-like.
+ */
 const PAD_CHORDS: number[][] = [
-  [130.81, 196.0, 261.63, 329.63],
-  [110.0, 164.81, 220.0, 261.63],
-  [87.31, 130.81, 174.61, 220.0],
-  [98.0, 146.83, 196.0, 246.94],
+  [130.81, 196.0, 246.94, 293.66, 329.63],
+  [110.0, 164.81, 220.0, 246.94, 261.63],
+  [87.31, 130.81, 174.61, 196.0, 220.0],
+  [98.0, 146.83, 196.0, 220.0, 246.94],
 ];
 
 function schedulePadChord(ctx: AudioContext, startAt: number, chord: number[]): void {
@@ -96,13 +118,23 @@ function schedulePadChord(ctx: AudioContext, startAt: number, chord: number[]): 
   filter.connect(state.master!);
   trackNode(filter);
 
+  // Very slow attack/release and a quiet level — felt more than heard.
   const chordGain = ctx.createGain();
   chordGain.gain.setValueAtTime(0, startAt);
-  chordGain.gain.linearRampToValueAtTime(0.055, startAt + 2.2);
-  chordGain.gain.setValueAtTime(0.055, startAt + 5.2);
-  chordGain.gain.linearRampToValueAtTime(0, startAt + 8.5);
+  chordGain.gain.linearRampToValueAtTime(0.032, startAt + 3);
+  chordGain.gain.setValueAtTime(0.032, startAt + 7.5);
+  chordGain.gain.linearRampToValueAtTime(0, startAt + 12);
   chordGain.connect(filter);
   trackNode(chordGain);
+
+  // Soft echo send for spaciousness.
+  if (state.delayIn) {
+    const send = ctx.createGain();
+    send.gain.value = 0.5;
+    chordGain.connect(send);
+    send.connect(state.delayIn);
+    trackNode(send);
+  }
 
   for (const freq of chord) {
     for (const detune of [-4, 4]) {
@@ -113,7 +145,7 @@ function schedulePadChord(ctx: AudioContext, startAt: number, chord: number[]): 
       osc.connect(chordGain);
       trackNode(osc);
       osc.start(startAt);
-      osc.stop(startAt + 9);
+      osc.stop(startAt + 12.5);
     }
   }
 }
@@ -125,8 +157,9 @@ function startDeepPad(ctx: AudioContext): void {
     step += 1;
   };
   playNext();
-  // Chords overlap by design (8.5s envelope, new chord every 6s).
-  state.timers.push(setInterval(playNext, 6000));
+  // Chords overlap by design (12s envelope, new chord every 8s) — slow
+  // enough that changes are barely noticed, which keeps it soothing.
+  state.timers.push(setInterval(playNext, 8000));
 }
 
 function startRain(ctx: AudioContext): void {
