@@ -9,6 +9,7 @@ import { StatCard } from '../components/ui/StatCard';
 import { formatRelativeTime } from '../utils/dates';
 import { addDays, startOfWeek, toDateKey } from '../utils/plan';
 import { openQuickJump } from '../utils/quickJump';
+import { dailyQuote, STUDY_TIPS } from '../utils/motivation';
 import {
   ArrowRight,
   CalendarDays,
@@ -148,6 +149,30 @@ export default function Dashboard() {
 
   const weekActions = momentum.days.reduce((sum, day) => sum + day.count, 0);
 
+  // Calm daily quote + one gentle, concrete suggestion for today.
+  const quote = dailyQuote();
+  const tip = STUDY_TIPS[new Date().getDate() % STUDY_TIPS.length];
+  const suggestion =
+    todayEntries.length === 0
+      ? {
+          text: 'Nothing is planned for today yet. Picking just one or two topics makes the day feel lighter.',
+          actionLabel: 'Plan today',
+          to: '/plan',
+        }
+      : todayDone < todayEntries.length
+        ? {
+            text: `${todayEntries.length - todayDone} topic${todayEntries.length - todayDone === 1 ? '' : 's'} left in today’s plan. Finish them slowly — one at a time is enough.`,
+            actionLabel: 'Continue today’s plan',
+            to: '/plan',
+          }
+        : continueStudying[0]
+          ? {
+              text: `Pick up “${continueStudying[0].displayTitle}” where you left it. A short session still counts.`,
+              actionLabel: 'Continue topic',
+              to: '/topic/' + continueStudying[0].id,
+            }
+          : { text: tip, actionLabel: 'Start a mock', to: '/mocks' };
+
   if (syllabusLoading) {
     return (
       <div className="flex items-center justify-center py-20">
@@ -175,6 +200,33 @@ export default function Dashboard() {
           <div className="flex items-center gap-2 text-xs text-zinc-400">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             <span>Online Progress Sync</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Daily quote + gentle suggestion */}
+      <div className="aurora relative overflow-hidden rounded-3xl border border-zinc-200/80 bg-white p-6 shadow-xs sm:p-7">
+        <div className="animate-breathe pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-teal-200/40 blur-3xl" />
+        <div className="relative grid gap-5 md:grid-cols-[1.4fr_1fr] md:items-center">
+          <figure>
+            <blockquote className="font-quote text-xl leading-relaxed text-stone-800 sm:text-2xl">
+              “{quote.text}”
+            </blockquote>
+            <figcaption className="mt-2 text-[11px] font-medium uppercase tracking-wider text-stone-400">
+              {quote.author} · today
+            </figcaption>
+          </figure>
+          <div className="rounded-2xl border border-teal-100 bg-teal-50/70 p-4">
+            <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-teal-700">
+              <Sparkles className="h-3.5 w-3.5" /> A suggestion for today
+            </p>
+            <p className="mt-1.5 text-xs leading-relaxed text-stone-600">{suggestion.text}</p>
+            <button
+              onClick={() => navigate(suggestion.to)}
+              className="mt-3 inline-flex items-center gap-1 rounded-lg bg-teal-700 px-3 py-1.5 text-[11px] font-semibold text-white transition-all hover:bg-teal-800 active:scale-[0.98]"
+            >
+              {suggestion.actionLabel} <ArrowRight className="h-3 w-3" />
+            </button>
           </div>
         </div>
       </div>
@@ -503,7 +555,7 @@ export default function Dashboard() {
               <div key={day.key} className="flex flex-1 flex-col items-center gap-1.5">
                 <div className="flex w-full flex-1 items-end">
                   <div
-                    className="w-full rounded-t-md bg-gradient-to-t from-pink-500/90 to-violet-400 transition-all duration-500"
+                    className="w-full rounded-t-md bg-gradient-to-t from-pink-500/90 to-emerald-400 transition-all duration-500"
                     style={{ height: `${Math.max(7, Math.round((day.count / momentum.max) * 100))}%` }}
                     title={`${day.count} actions`}
                   />

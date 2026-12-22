@@ -51,6 +51,7 @@ function toAttempt(id: string, data: Record<string, unknown>): MockAttempt {
     timeRemainingSeconds: Number(data.timeRemainingSeconds) || 0,
     flaggedQuestionIds: (data.flaggedQuestionIds as string[]) || [],
     flagReasons: (data.flagReasons as Record<string, string>) || {},
+    mode: data.mode === 'practice' ? 'practice' : data.mode === 'serious' ? 'serious' : undefined,
     selectedAnswers: (data.selectedAnswers as Record<string, string>) || {},
   };
 }

@@ -79,6 +79,8 @@ export interface MockAttempt {
   timeRemainingSeconds: number;
   flaggedQuestionIds: string[];
   flagReasons?: Record<string, FlagReason | string>;
+  /** How the attempt was run: 'serious' (exam conditions, discarded if left) or 'practice' (pausable/resumable). */
+  mode?: 'serious' | 'practice';
   /** questionId -> selected optionId */
   selectedAnswers: Record<string, string>;
 }

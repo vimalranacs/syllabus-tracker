@@ -4,38 +4,38 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  /* Indigo + violet brand ramp. */
-  --color-primary-50: #eef2ff;
-  --color-primary-100: #e0e7ff;
-  --color-primary-200: #c7d2fe;
-  --color-primary-300: #a5b4fc;
-  --color-primary-400: #818cf8;
-  --color-primary-500: #6366f1;
-  --color-primary-600: #4f46e5;
-  --color-primary-700: #4338ca;
-  --color-primary-800: #3730a3;
-  --color-primary-900: #312e81;
+  /* Calm teal-sage brand ramp (morning-desk palette). */
+  --color-primary-50: #f0fdfa;
+  --color-primary-100: #ccfbf1;
+  --color-primary-200: #99f6e4;
+  --color-primary-300: #5eead4;
+  --color-primary-400: #2dd4bf;
+  --color-primary-500: #14b8a6;
+  --color-primary-600: #0d9488;
+  --color-primary-700: #0f766e;
+  --color-primary-800: #115e59;
+  --color-primary-900: #134e4a;
 
   /*
    * The app was written against the pink ramp. Remapping it here re-tints the
    * whole UI to indigo without touching 100+ component files.
    */
-  --color-pink-50: #eef2ff;
-  --color-pink-100: #e0e7ff;
-  --color-pink-200: #c7d2fe;
-  --color-pink-300: #a5b4fc;
-  --color-pink-400: #818cf8;
-  --color-pink-500: #6366f1;
-  --color-pink-600: #4f46e5;
-  --color-pink-700: #4338ca;
-  --color-pink-800: #3730a3;
-  --color-pink-900: #312e81;
+  --color-pink-50: #f0fdfa;
+  --color-pink-100: #ccfbf1;
+  --color-pink-200: #99f6e4;
+  --color-pink-300: #5eead4;
+  --color-pink-400: #2dd4bf;
+  --color-pink-500: #14b8a6;
+  --color-pink-600: #0d9488;
+  --color-pink-700: #0f766e;
+  --color-pink-800: #115e59;
+  --color-pink-900: #134e4a;
 
-  --color-surface-bg: #f6f7fb;
+  --color-surface-bg: #f8f6f1;
   --color-surface-card: #ffffff;
-  --color-surface-border: #e4e4e7;
-  --color-surface-muted: #71717a;
-  --color-surface-text: #18181b;
+  --color-surface-border: #e7e2d9;
+  --color-surface-muted: #78716c;
+  --color-surface-text: #1c1917;
 
   --animate-fade-up: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-fade-in: fade-in 0.3s ease-out both;
@@ -44,16 +44,16 @@
 
 :root {
   --toast-bg: #ffffff;
-  --toast-color: #18181b;
+  --toast-color: #1c1917;
   --toast-border: #f4f4f5;
 }
 
 .dark {
   color-scheme: dark;
-  --color-surface-bg: #0b0d14;
-  --toast-bg: #171a24;
-  --toast-color: #e4e4e7;
-  --toast-border: #262a3a;
+  --color-surface-bg: #0c1210;
+  --toast-bg: #16201c;
+  --toast-color: #e7e5e4;
+  --toast-border: #24352e;
 }
 
 html {
@@ -63,14 +63,14 @@ html {
 body {
   margin: 0;
   background-color: var(--color-surface-bg);
-  color: #18181b;
+  color: #1c1917;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 ::selection {
-  background-color: rgba(99, 102, 241, 0.22);
+  background-color: rgba(20, 184, 166, 0.22);
 }
 
 /* Consistent, visible keyboard focus without changing mouse behaviour. */
@@ -130,22 +130,46 @@ button {
 }
 .hover-lift:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 34px -18px rgba(79, 70, 229, 0.45);
+  box-shadow: 0 16px 34px -18px rgba(13, 148, 136, 0.35);
 }
 
-/* Soft indigo aurora used behind hero cards. */
+/* Soft sage aurora used behind hero cards. */
 .aurora {
   background:
-    radial-gradient(38rem 18rem at 12% 0%, rgba(99, 102, 241, 0.16), transparent 60%),
-    radial-gradient(30rem 16rem at 92% 30%, rgba(139, 92, 246, 0.14), transparent 65%);
+    radial-gradient(38rem 18rem at 12% 0%, rgba(20, 184, 166, 0.16), transparent 60%),
+    radial-gradient(30rem 16rem at 92% 30%, rgba(52, 211, 153, 0.13), transparent 65%);
 }
 .dark .aurora {
   background:
-    radial-gradient(38rem 18rem at 12% 0%, rgba(99, 102, 241, 0.22), transparent 60%),
-    radial-gradient(30rem 16rem at 92% 30%, rgba(139, 92, 246, 0.18), transparent 65%);
+    radial-gradient(38rem 18rem at 12% 0%, rgba(20, 184, 166, 0.22), transparent 60%),
+    radial-gradient(30rem 16rem at 92% 30%, rgba(52, 211, 153, 0.16), transparent 65%);
 }
 
+/* Serif reserved for quotes and gentle headings. */
+.font-quote {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); opacity: 0.75; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+.animate-breathe { animation: breathe 4.5s ease-in-out infinite; }
+
+@keyframes eq {
+  from { transform: scaleY(0.35); }
+  to { transform: scaleY(1); }
+}
+.eq-bar {
+  transform-origin: bottom;
+  animation: eq 0.9s ease-in-out infinite alternate;
+}
+.eq-bar:nth-child(2) { animation-delay: 0.18s; animation-duration: 0.75s; }
+.eq-bar:nth-child(3) { animation-delay: 0.36s; animation-duration: 1.05s; }
+.eq-bar:nth-child(4) { animation-delay: 0.1s; animation-duration: 0.85s; }
+
 @media (prefers-reduced-motion: reduce) {
+
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
@@ -160,34 +184,34 @@ button {
 /* common surfaces/tokens rather than rewriting every component.       */
 /* ------------------------------------------------------------------ */
 .dark body {
-  background-color: #0b0d14;
+  background-color: #0c1210;
   color: #e5e7eb;
 }
 
 .dark .stroke-zinc-100 {
-  stroke: #262a3a !important;
+  stroke: #22302a !important;
 }
 
 .dark .bg-white,
 .dark .bg-white\/95,
 .dark .bg-white\/90 {
-  background-color: #14161f !important;
+  background-color: #131b18 !important;
 }
 .dark .bg-zinc-50,
 .dark .bg-zinc-50\/80,
 .dark .bg-zinc-50\/70,
 .dark .bg-zinc-50\/60,
 .dark .bg-zinc-50\/50 {
-  background-color: #10121a !important;
+  background-color: #0f1714 !important;
 }
 .dark .bg-zinc-100 {
-  background-color: #1b1e2b !important;
+  background-color: #1a2621 !important;
 }
 .dark .bg-zinc-900 {
-  background-color: #4f46e5 !important;
+  background-color: #0d9488 !important;
 }
 .dark .bg-zinc-800 {
-  background-color: #4338ca !important;
+  background-color: #0f766e !important;
 }
 
 .dark .text-zinc-900 { color: #f4f4f5 !important; }
@@ -201,20 +225,20 @@ button {
 .dark .border-zinc-200,
 .dark .border-zinc-200\/80,
 .dark .border-zinc-100 {
-  border-color: #262a3a !important;
+  border-color: #22302a !important;
 }
 .dark .border-t-zinc-100 {
-  border-top-color: #262a3a !important;
+  border-top-color: #22302a !important;
 }
 .dark .divide-zinc-50 > :not([hidden]) ~ :not([hidden]),
 .dark .divide-zinc-100 > :not([hidden]) ~ :not([hidden]) {
-  border-color: #1f2330 !important;
+  border-color: #1a2621 !important;
 }
 
 .dark .hover\:bg-zinc-50:hover,
 .dark .hover\:bg-zinc-50\/80:hover,
 .dark .hover\:bg-zinc-100:hover {
-  background-color: #1b1e2b !important;
+  background-color: #1a2621 !important;
 }
 .dark .hover\:text-zinc-900:hover { color: #f4f4f5 !important; }
 .dark .hover\:text-zinc-700:hover { color: #d4d4d8 !important; }
@@ -226,43 +250,43 @@ button {
 .dark .bg-pink-50\/60,
 .dark .bg-pink-50\/50,
 .dark .bg-pink-50\/40 {
-  background-color: rgba(99, 102, 241, 0.16) !important;
+  background-color: rgba(20, 184, 166, 0.16) !important;
 }
 .dark .bg-pink-100 {
-  background-color: rgba(99, 102, 241, 0.22) !important;
+  background-color: rgba(20, 184, 166, 0.22) !important;
 }
 .dark .bg-pink-500 {
-  background-color: #6366f1 !important;
+  background-color: #14b8a6 !important;
 }
 .dark .bg-pink-600 {
-  background-color: #4f46e5 !important;
+  background-color: #0d9488 !important;
 }
 .dark .text-pink-600,
 .dark .text-pink-700 {
-  color: #a5b4fc !important;
+  color: #5eead4 !important;
 }
 .dark .text-pink-500 {
-  color: #818cf8 !important;
+  color: #2dd4bf !important;
 }
 .dark .border-pink-100,
 .dark .border-pink-200,
 .dark .border-pink-100\/80 {
-  border-color: rgba(129, 140, 248, 0.35) !important;
+  border-color: rgba(45, 212, 191, 0.35) !important;
 }
 .dark .border-pink-300 {
-  border-color: rgba(129, 140, 248, 0.5) !important;
+  border-color: rgba(45, 212, 191, 0.5) !important;
 }
 .dark .hover\:bg-pink-50:hover,
 .dark .hover\:bg-pink-100:hover {
-  background-color: rgba(99, 102, 241, 0.22) !important;
+  background-color: rgba(20, 184, 166, 0.22) !important;
 }
 .dark .hover\:text-pink-600:hover,
 .dark .hover\:text-pink-700:hover {
-  color: #c7d2fe !important;
+  color: #99f6e4 !important;
 }
 .dark .hover\:border-pink-200:hover,
 .dark .hover\:border-pink-300:hover {
-  border-color: rgba(129, 140, 248, 0.5) !important;
+  border-color: rgba(45, 212, 191, 0.5) !important;
 }
 
 /* Soft status tints (kept readable, not glowing). */
@@ -277,9 +301,9 @@ button {
 .dark .bg-red-50 { background-color: rgba(239, 68, 68, 0.14) !important; }
 .dark .bg-red-100 { background-color: rgba(239, 68, 68, 0.22) !important; }
 
-.dark .bg-zinc-200 { background-color: #262a3a !important; }
-.dark .bg-zinc-300 { background-color: #32364a !important; }
-.dark .border-zinc-300 { border-color: #32364a !important; }
+.dark .bg-zinc-200 { background-color: #22302a !important; }
+.dark .bg-zinc-300 { background-color: #2b3d35 !important; }
+.dark .border-zinc-300 { border-color: #2b3d35 !important; }
 
 /*
  * Translucent utility variants (e.g. bg-white/80, bg-pink-50/60) are matched
@@ -287,14 +311,14 @@ button {
  * without enumerating each opacity step.
  */
 .dark [class*="bg-white/"] {
-  background-color: #14161f !important;
+  background-color: #131b18 !important;
 }
 .dark [class*="bg-zinc-50/"] {
-  background-color: #10121a !important;
+  background-color: #0f1714 !important;
 }
 .dark [class*="bg-pink-50/"],
 .dark [class*="bg-pink-100/"] {
-  background-color: rgba(99, 102, 241, 0.16) !important;
+  background-color: rgba(20, 184, 166, 0.16) !important;
 }
 .dark [class*="bg-emerald-50/"],
 .dark [class*="bg-emerald-100/"] {
@@ -316,6 +340,6 @@ button {
   background-color: rgba(239, 68, 68, 0.14) !important;
 }
 .dark [class*="bg-violet-"] {
-  background-color: rgba(139, 92, 246, 0.18) !important;
+  background-color: rgba(52, 211, 153, 0.16) !important;
 }
 

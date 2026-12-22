@@ -4,6 +4,9 @@ import { login, isAccessGranted } from "../services/authService";
 import { useStudyStore } from "../store/studyStore";
 import { ThemeToggle } from "../components/ui/ThemeToggle";
 import { BookOpen, Lock, ArrowRight, User, Timer, RefreshCw, BarChart3 } from "lucide-react";
+import { dailyQuote } from "../utils/motivation";
+
+const QUOTE = dailyQuote();
 
 const HIGHLIGHTS = [
   { icon: BookOpen, label: "Structured syllabus" },
@@ -65,7 +68,7 @@ export default function Login() {
       <div className="stagger relative z-10 w-full max-w-sm space-y-6">
         {/* Minimal header */}
         <div className="space-y-2 text-center">
-          <div className="mb-1 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-pink-500 to-violet-500 text-white shadow-lg shadow-indigo-500/25">
+          <div className="mb-1 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-pink-500 to-emerald-500 text-white shadow-lg shadow-indigo-500/25">
             <Lock className="h-5 w-5" />
           </div>
           <h1 className="text-xl font-bold tracking-tight text-zinc-900">
@@ -73,6 +76,9 @@ export default function Login() {
           </h1>
           <p className="text-xs text-zinc-400">
             Study &amp; Progress Tracker
+          </p>
+          <p className="font-quote px-2 pt-1 text-sm italic leading-relaxed text-stone-500">
+            “{QUOTE.text}”
           </p>
         </div>
 
@@ -135,7 +141,7 @@ export default function Login() {
             <button
               type="submit"
               disabled={loading}
-              className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-pink-500 to-violet-500 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-pink-600 hover:to-violet-600 hover:shadow-md active:scale-[0.99] disabled:opacity-50"
+              className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-pink-500 to-emerald-500 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-pink-600 hover:to-violet-600 hover:shadow-md active:scale-[0.99] disabled:opacity-50"
             >
               <span>{loading ? "Signing in..." : "Sign in"}</span>
               <ArrowRight className="h-4 w-4" />

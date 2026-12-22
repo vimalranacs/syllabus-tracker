@@ -5,6 +5,7 @@ import { isAccessGranted } from '../../services/authService';
 import { Sidebar } from '../navigation/Sidebar';
 import { MobileNav } from '../navigation/MobileNav';
 import { QuickJump } from '../navigation/QuickJump';
+import { FocusMusicDock, FocusMusicProvider } from '../music/FocusMusic';
 import { Toaster } from 'react-hot-toast';
 
 export function AppLayout() {
@@ -33,6 +34,7 @@ export function AppLayout() {
   }
 
   return (
+    <FocusMusicProvider>
     <div className="min-h-screen bg-surface-bg text-zinc-900">
       {/* Desktop Sidebar */}
       <div className="hidden lg:block">
@@ -61,6 +63,8 @@ export function AppLayout() {
 
       <QuickJump />
 
+      <FocusMusicDock />
+
       <Toaster
         position="bottom-right"
         toastOptions={{
@@ -77,5 +81,6 @@ export function AppLayout() {
         }}
       />
     </div>
+    </FocusMusicProvider>
   );
 }

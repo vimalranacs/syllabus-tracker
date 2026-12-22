@@ -8,6 +8,8 @@ import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
 import { AnimatedNumber } from '../components/ui/AnimatedNumber';
 import { EmptyState } from '../components/ui/EmptyState';
+import { draftAnsweredCount, listDrafts, type MockDraft } from '../utils/mockDrafts';
+import { formatDuration } from '../mocks/registry';
 import type { MockAttempt, MockMeta } from '../mocks/types';
 
 export default function MocksPage() {
@@ -15,6 +17,7 @@ export default function MocksPage() {
   const { user } = useStudyStore();
   const uid = user?.uid || getActiveStudentId();
   const [attempts, setAttempts] = useState<MockAttempt[]>([]);
+  const [drafts, setDrafts] = useState<Map<string, MockDraft>>(new Map());
   const [mocks, setMocks] = useState<MockMeta[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
@@ -27,6 +30,7 @@ export default function MocksPage() {
         if (!cancelled) {
           setAttempts(list);
           setMocks(available);
+          setDrafts(listDrafts(uid));
         }
       } catch (error) {
         console.error('Failed to load mock tests', error);
@@ -82,7 +86,7 @@ export default function MocksPage() {
         <div>
           <h1 className="text-xl font-bold text-zinc-900 tracking-tight">Mock Tests</h1>
           <p className="text-xs text-zinc-400 mt-0.5">
-            Exam-like practice with timer, palette, flagging and review
+            Choose Serious (exam-like) or Practice (pausable) before you begin
           </p>
         </div>
         <button
@@ -173,6 +177,12 @@ export default function MocksPage() {
                         {formatMinutes(m.totalSeconds)}
                       </span>
                     </div>
+                    {drafts.get(m.mockId) && (
+                      <div className="text-[11px] font-medium text-teal-800 bg-teal-50 border border-teal-100 rounded-lg px-2.5 py-1.5">
+                        Practice in progress · {draftAnsweredCount(drafts.get(m.mockId)!)} answered ·{' '}
+                        {formatDuration(drafts.get(m.mockId)!.remainingSeconds)} left
+                      </div>
+                    )}
                     {mockAttempts.length > 0 && (
                       <div className="text-[11px] text-zinc-500 bg-zinc-50 border border-zinc-100 rounded-lg px-2.5 py-1.5">
                         {mockAttempts.length} attempt{mockAttempts.length !== 1 ? 's' : ''}
@@ -183,10 +193,16 @@ export default function MocksPage() {
                     )}
                     <button
                       onClick={() => navigate('/mocks/' + m.mockId)}
-                      className="mt-auto flex items-center justify-center gap-2 px-4 py-2 bg-gradient-to-r from-pink-500 to-violet-500 hover:from-pink-600 hover:to-violet-600 text-white rounded-xl text-xs font-semibold transition-all hover:shadow-md active:scale-[0.99]"
+                      className="mt-auto flex items-center justify-center gap-2 px-4 py-2 bg-teal-700 hover:bg-teal-800 text-white rounded-xl text-xs font-semibold transition-all hover:shadow-md active:scale-[0.99]"
                     >
                       <Play className="w-3.5 h-3.5" />
-                      <span>{mockAttempts.length > 0 ? 'Attempt Again' : 'Start Mock'}</span>
+                      <span>
+                        {drafts.get(m.mockId)
+                          ? 'Resume Practice'
+                          : mockAttempts.length > 0
+                            ? 'Attempt Again'
+                            : 'Start Mock'}
+                      </span>
                     </button>
                     {mockAttempts.length > 0 && (
                       <button
