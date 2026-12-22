@@ -50,10 +50,10 @@
 
 .dark {
   color-scheme: dark;
-  --color-surface-bg: #1f2d26;
-  --toast-bg: #2a3d33;
+  --color-surface-bg: #171717;
+  --toast-bg: #262626;
   --toast-color: #e7e5e4;
-  --toast-border: #3d5649;
+  --toast-border: #404040;
 }
 
 html {
@@ -70,7 +70,7 @@ body {
 }
 
 ::selection {
-  background-color: rgba(20, 184, 166, 0.22);
+  background-color: rgba(255, 255, 255, 0.1);
 }
 
 /* Consistent, visible keyboard focus without changing mouse behaviour. */
@@ -136,13 +136,13 @@ button {
 /* Soft sage aurora used behind hero cards. */
 .aurora {
   background:
-    radial-gradient(38rem 18rem at 12% 0%, rgba(20, 184, 166, 0.16), transparent 60%),
+    radial-gradient(38rem 18rem at 12% 0%, rgba(255, 255, 255, 0.07), transparent 60%),
     radial-gradient(30rem 16rem at 92% 30%, rgba(52, 211, 153, 0.13), transparent 65%);
 }
 .dark .aurora {
   background:
-    radial-gradient(38rem 18rem at 12% 0%, rgba(20, 184, 166, 0.22), transparent 60%),
-    radial-gradient(30rem 16rem at 92% 30%, rgba(52, 211, 153, 0.16), transparent 65%);
+    radial-gradient(38rem 18rem at 12% 0%, rgba(255, 255, 255, 0.055), transparent 60%),
+    radial-gradient(30rem 16rem at 92% 30%, rgba(255, 255, 255, 0.04), transparent 65%);
 }
 
 /* Serif reserved for quotes and gentle headings. */
@@ -184,40 +184,34 @@ button {
 /* common surfaces/tokens rather than rewriting every component.       */
 /* ------------------------------------------------------------------ */
 .dark body {
-  background-color: #1f2d26;
-  color: #e6efe9;
-  /* Layered sage glows give the dark theme depth instead of flat black. */
-  background-image:
-    radial-gradient(42rem 24rem at 85% -10%, rgba(45, 212, 191, 0.12), transparent 60%),
-    radial-gradient(36rem 22rem at -10% 110%, rgba(110, 231, 183, 0.09), transparent 60%),
-    radial-gradient(28rem 18rem at 50% 120%, rgba(20, 184, 166, 0.07), transparent 65%);
-  background-attachment: fixed;
-}
+  background-color: #171717;
+  color: #f5f5f5;
+  }
 
 .dark .stroke-zinc-100 {
-  stroke: #3d5649 !important;
+  stroke: #404040 !important;
 }
 
 .dark .bg-white,
 .dark .bg-white\/95,
 .dark .bg-white\/90 {
-  background-color: #2a3d33 !important;
+  background-color: #262626 !important;
 }
 .dark .bg-zinc-50,
 .dark .bg-zinc-50\/80,
 .dark .bg-zinc-50\/70,
 .dark .bg-zinc-50\/60,
 .dark .bg-zinc-50\/50 {
-  background-color: #25372e !important;
+  background-color: #1f1f1f !important;
 }
 .dark .bg-zinc-100 {
-  background-color: #33483d !important;
+  background-color: #2e2e2e !important;
 }
 .dark .bg-zinc-900 {
-  background-color: #0d9488 !important;
+  background-color: #404040 !important;
 }
 .dark .bg-zinc-800 {
-  background-color: #0f766e !important;
+  background-color: #333333 !important;
 }
 
 .dark .text-zinc-900 { color: #f4f4f5 !important; }
@@ -225,26 +219,26 @@ button {
 .dark .text-zinc-700 { color: #d4d4d8 !important; }
 .dark .text-zinc-600 { color: #a1a1aa !important; }
 .dark .text-zinc-500 { color: #8b8b96 !important; }
-.dark .text-zinc-400 { color: #9fb4a8 !important; }
-.dark .text-zinc-300 { color: #8aa295 !important; }
+.dark .text-zinc-400 { color: #a3a3a3 !important; }
+.dark .text-zinc-300 { color: #8a8a8a !important; }
 
 .dark .border-zinc-200,
 .dark .border-zinc-200\/80,
 .dark .border-zinc-100 {
-  border-color: #3d5649 !important;
+  border-color: #404040 !important;
 }
 .dark .border-t-zinc-100 {
-  border-top-color: #3d5649 !important;
+  border-top-color: #404040 !important;
 }
 .dark .divide-zinc-50 > :not([hidden]) ~ :not([hidden]),
 .dark .divide-zinc-100 > :not([hidden]) ~ :not([hidden]) {
-  border-color: #33483d !important;
+  border-color: #2e2e2e !important;
 }
 
 .dark .hover\:bg-zinc-50:hover,
 .dark .hover\:bg-zinc-50\/80:hover,
 .dark .hover\:bg-zinc-100:hover {
-  background-color: #33483d !important;
+  background-color: #2e2e2e !important;
 }
 .dark .hover\:text-zinc-900:hover { color: #f4f4f5 !important; }
 .dark .hover\:text-zinc-700:hover { color: #d4d4d8 !important; }
@@ -256,35 +250,35 @@ button {
 .dark .bg-pink-50\/60,
 .dark .bg-pink-50\/50,
 .dark .bg-pink-50\/40 {
-  background-color: rgba(20, 184, 166, 0.16) !important;
+  background-color: rgba(255, 255, 255, 0.07) !important;
 }
 .dark .bg-pink-100 {
-  background-color: rgba(20, 184, 166, 0.22) !important;
+  background-color: rgba(255, 255, 255, 0.1) !important;
 }
 .dark .bg-pink-500 {
-  background-color: #14b8a6 !important;
+  background-color: #404040 !important;
 }
 .dark .bg-pink-600 {
-  background-color: #0d9488 !important;
+  background-color: #525252 !important;
 }
 .dark .text-pink-600,
 .dark .text-pink-700 {
-  color: #5eead4 !important;
+  color: #e5e5e5 !important;
 }
 .dark .text-pink-500 {
-  color: #2dd4bf !important;
+  color: #d4d4d4 !important;
 }
 .dark .border-pink-100,
 .dark .border-pink-200,
 .dark .border-pink-100\/80 {
-  border-color: rgba(45, 212, 191, 0.35) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
 }
 .dark .border-pink-300 {
-  border-color: rgba(45, 212, 191, 0.5) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
 }
 .dark .hover\:bg-pink-50:hover,
 .dark .hover\:bg-pink-100:hover {
-  background-color: rgba(20, 184, 166, 0.22) !important;
+  background-color: rgba(255, 255, 255, 0.1) !important;
 }
 .dark .hover\:text-pink-600:hover,
 .dark .hover\:text-pink-700:hover {
@@ -292,7 +286,7 @@ button {
 }
 .dark .hover\:border-pink-200:hover,
 .dark .hover\:border-pink-300:hover {
-  border-color: rgba(45, 212, 191, 0.5) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
 }
 
 /* Soft status tints (kept readable, not glowing). */
@@ -307,9 +301,9 @@ button {
 .dark .bg-red-50 { background-color: rgba(239, 68, 68, 0.14) !important; }
 .dark .bg-red-100 { background-color: rgba(239, 68, 68, 0.22) !important; }
 
-.dark .bg-zinc-200 { background-color: #3d5649 !important; }
-.dark .bg-zinc-300 { background-color: #435c4e !important; }
-.dark .border-zinc-300 { border-color: #435c4e !important; }
+.dark .bg-zinc-200 { background-color: #404040 !important; }
+.dark .bg-zinc-300 { background-color: #404040 !important; }
+.dark .border-zinc-300 { border-color: #404040 !important; }
 
 /*
  * Translucent utility variants (e.g. bg-white/80, bg-pink-50/60) are matched
@@ -317,14 +311,14 @@ button {
  * without enumerating each opacity step.
  */
 .dark [class*="bg-white/"] {
-  background-color: #2a3d33 !important;
+  background-color: #262626 !important;
 }
 .dark [class*="bg-zinc-50/"] {
-  background-color: #25372e !important;
+  background-color: #1f1f1f !important;
 }
 .dark [class*="bg-pink-50/"],
 .dark [class*="bg-pink-100/"] {
-  background-color: rgba(20, 184, 166, 0.16) !important;
+  background-color: rgba(255, 255, 255, 0.07) !important;
 }
 .dark [class*="bg-emerald-50/"],
 .dark [class*="bg-emerald-100/"] {
@@ -346,24 +340,32 @@ button {
   background-color: rgba(239, 68, 68, 0.14) !important;
 }
 .dark [class*="bg-violet-"] {
-  background-color: rgba(52, 211, 153, 0.16) !important;
+  background-color: rgba(255, 255, 255, 0.06) !important;
 }
 
 /* Stone text (quotes, suggestion and music panels) must stay readable. */
-.dark .text-stone-800 { color: #e6efe9 !important; }
-.dark .text-stone-700 { color: #cfe0d6 !important; }
-.dark .text-stone-600 { color: #b9cbc1 !important; }
-.dark .text-stone-500 { color: #9fb4a8 !important; }
-.dark .text-stone-400 { color: #8aa295 !important; }
+.dark .text-stone-800 { color: #f5f5f5 !important; }
+.dark .text-stone-700 { color: #e5e5e5 !important; }
+.dark .text-stone-600 { color: #d4d4d4 !important; }
+.dark .text-stone-500 { color: #a3a3a3 !important; }
+.dark .text-stone-400 { color: #8a8a8a !important; }
 .dark [class*="bg-teal-50"] {
-  background-color: rgba(20, 184, 166, 0.13) !important;
+  background-color: rgba(255, 255, 255, 0.07) !important;
 }
 .dark .border-teal-100,
 .dark .border-teal-200 {
-  border-color: rgba(45, 212, 191, 0.3) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
 }
 .dark .text-teal-700,
 .dark .text-teal-800 {
-  color: #5eead4 !important;
+  color: #e5e5e5 !important;
+}
+/* Primary buttons and decorative blobs go monochrome in dark mode too. */
+.dark .bg-teal-700 {
+  background-color: #e5e5e5 !important;
+  color: #171717 !important;
+}
+.dark [class*="bg-teal-200/"] {
+  background-color: rgba(255, 255, 255, 0.06) !important;
 }
 
