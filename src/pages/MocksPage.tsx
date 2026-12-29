@@ -39,11 +39,11 @@ const SUBJECT_ICONS: Record<string, typeof BookOpen> = {
   'Current Affairs': Calendar,
 };
 
-type SortKey = 'recent_upload' | 'recent_attempt' | 'name_az' | 'most_attempted';
+type SortKey = 'unattempted_first' | 'recent_activity' | 'name_az' | 'most_attempted';
 
 const SORT_OPTIONS: { id: SortKey; label: string }[] = [
-  { id: 'recent_upload', label: 'Recently Uploaded' },
-  { id: 'recent_attempt', label: 'Recently Attempted' },
+  { id: 'unattempted_first', label: 'Not Attempted First' },
+  { id: 'recent_activity', label: 'Recently Attempted' },
   { id: 'name_az', label: 'Name (A-Z)' },
   { id: 'most_attempted', label: 'Most Attempted' },
 ];
@@ -59,8 +59,9 @@ export default function MocksPage() {
   const [view, setView] = useState<'subjects' | 'subjectDetail'>('subjects');
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [search, setSearch] = useState('');
-  const [sortKey, setSortKey] = useState<SortKey>('recent_upload');
+
   const [confirmMockId, setConfirmMockId] = useState<string | null>(null);
+  const [sortKey, setSortKey] = useState<SortKey>('unattempted_first');
 
   useEffect(() => {
     let cancelled = false;
@@ -98,9 +99,6 @@ export default function MocksPage() {
     return map;
   }, [attempts]);
 
-  const latestAttempt = (mockId: string): MockAttempt | undefined =>
-    latestAttemptByMock.get(mockId);
-
   const attemptCountByMock = useMemo(() => {
     const map = new Map<string, number>();
     for (const a of attempts) {
@@ -131,27 +129,38 @@ export default function MocksPage() {
 
     // Sort
     list = [...list].sort((a, b) => {
+      const aLast = latestAttemptByMock.get(a.mockId);
+      const bLast = latestAttemptByMock.get(b.mockId);
+      const aAttempted = !!aLast;
+      const bAttempted = !!bLast;
+
+      if (sortKey === 'unattempted_first') {
+        // Unattempted mocks first (A-Z), then attempted (recent first)
+        if (aAttempted && !bAttempted) return 1;
+        if (!aAttempted && bAttempted) return -1;
+        if (!aAttempted && !bAttempted) return a.title.localeCompare(b.title);
+        return new Date(bLast!.timestamp).getTime() - new Date(aLast!.timestamp).getTime();
+      }
+      if (sortKey === 'recent_activity') {
+        // Most recently attempted first; unattempted at the end (A-Z)
+        if (aAttempted && bAttempted) {
+          return new Date(bLast!.timestamp).getTime() - new Date(aLast!.timestamp).getTime();
+        }
+        if (aAttempted && !bAttempted) return -1;
+        if (!aAttempted && bAttempted) return 1;
+        return a.title.localeCompare(b.title);
+      }
       if (sortKey === 'name_az') {
         return a.title.localeCompare(b.title);
       }
       if (sortKey === 'most_attempted') {
         return (attemptCountByMock.get(b.mockId) || 0) - (attemptCountByMock.get(a.mockId) || 0);
       }
-      if (sortKey === 'recent_attempt') {
-        const aLast = latestAttempt(a.mockId);
-        const bLast = latestAttempt(b.mockId);
-        if (!aLast && !bLast) return 0;
-        if (!aLast) return 1;
-        if (!bLast) return -1;
-        return new Date(bLast.timestamp).getTime() - new Date(aLast.timestamp).getTime();
-      }
-      // recent_upload - mocks are already sorted by upload in index (they come in file order)
-      // We'll keep insertion order as "recent upload" proxy
       return 0;
     });
 
     return list;
-  }, [visibleMocksRaw, sortKey, searchLower, latestAttempt, attemptCountByMock]);
+  }, [visibleMocksRaw, sortKey, searchLower, latestAttemptByMock, attemptCountByMock]);
 
   const goToSubject = (subject: Subject) => {
     setSelectedSubject(subject);
@@ -166,7 +175,7 @@ export default function MocksPage() {
   };
 
   const handleStartMock = (mockId: string) => {
-    const last = latestAttempt(mockId);
+    const last = latestAttemptByMock.get(mockId);
     if (last) {
       setConfirmMockId(mockId);
       return;
@@ -295,9 +304,9 @@ export default function MocksPage() {
               m => (m.subject ?? m.category) === subject.key
             );
             const Icon = SUBJECT_ICONS[subject.key] || BookOpen;
-            const lastAttempts = subjectMocks.flatMap(m =>
-              latestAttempt(m.mockId) ? [latestAttempt(m.mockId)!] : []
-            );
+            const lastAttempts = subjectMocks
+              .map(m => latestAttemptByMock.get(m.mockId))
+              .filter((a): a is MockAttempt => !!a);
             const bestInSubject = lastAttempts.reduce(
               (best, a) => (a.percentage > best ? a.percentage : best),
               0
@@ -452,7 +461,7 @@ export default function MocksPage() {
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {visibleMocks.map(m => {
-            const last = latestAttempt(m.mockId);
+            const last = latestAttemptByMock.get(m.mockId);
             return (
               <div
                 key={m.mockId}

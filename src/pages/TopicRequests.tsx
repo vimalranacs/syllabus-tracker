@@ -1,5 +1,5 @@
-import { useEffect, useState, useCallback } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Plus, Trash2, CheckCircle2, XCircle, ArrowRight } from 'lucide-react';
 import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
