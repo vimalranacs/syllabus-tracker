@@ -21,6 +21,7 @@ import MocksPage from './pages/MocksPage';
 import MockRunnerPage from './pages/MockRunnerPage';
 import MockResultPage from './pages/MockResultPage';
 import MockHistoryPage from './pages/MockHistoryPage';
+import TopicRequests from './pages/TopicRequests';
 
 function App() {
   const {
@@ -70,6 +71,7 @@ function App() {
           <Route path="/mocks/:mockId" element={<MockRunnerPage />} />
           <Route path="/mocks/:mockId/result/:attemptId" element={<MockResultPage />} />
           <Route path="/mock-history" element={<MockHistoryPage />} />
+          <Route path="/topic-requests" element={<TopicRequests />} />
           <Route path="/manage" element={<ManageSyllabus />} />
           <Route path="/import-export" element={<ImportExport />} />
           <Route path="/settings" element={<Settings />} />

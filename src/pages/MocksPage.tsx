@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { toast } from 'react-hot-toast';
 import {
   ArrowLeft,
   BookOpen,
@@ -13,6 +12,7 @@ import {
   Play,
   Search,
   TrendingUp,
+  Filter,
   Flag,
 } from 'lucide-react';
 import { listMocks, formatMinutes } from '../mocks/registry';
@@ -39,6 +39,15 @@ const SUBJECT_ICONS: Record<string, typeof BookOpen> = {
   'Current Affairs': Calendar,
 };
 
+type SortKey = 'recent_upload' | 'recent_attempt' | 'name_az' | 'most_attempted';
+
+const SORT_OPTIONS: { id: SortKey; label: string }[] = [
+  { id: 'recent_upload', label: 'Recently Uploaded' },
+  { id: 'recent_attempt', label: 'Recently Attempted' },
+  { id: 'name_az', label: 'Name (A-Z)' },
+  { id: 'most_attempted', label: 'Most Attempted' },
+];
+
 export default function MocksPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
@@ -50,6 +59,7 @@ export default function MocksPage() {
   const [view, setView] = useState<'subjects' | 'subjectDetail'>('subjects');
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [search, setSearch] = useState('');
+  const [sortKey, setSortKey] = useState<SortKey>('recent_upload');
   const [confirmMockId, setConfirmMockId] = useState<string | null>(null);
 
   useEffect(() => {
@@ -76,7 +86,7 @@ export default function MocksPage() {
     };
   }, [uid]);
 
-  // Latest attempt per mock (for the "attempt again" badge).
+  // Latest attempt per mock
   const latestAttemptByMock = useMemo(() => {
     const map = new Map<string, MockAttempt>();
     for (const a of attempts) {
@@ -91,7 +101,14 @@ export default function MocksPage() {
   const latestAttempt = (mockId: string): MockAttempt | undefined =>
     latestAttemptByMock.get(mockId);
 
-  // ---- Filtering ----
+  const attemptCountByMock = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const a of attempts) {
+      map.set(a.mockId, (map.get(a.mockId) || 0) + 1);
+    }
+    return map;
+  }, [attempts]);
+
   const searchLower = search.toLowerCase().trim();
 
   const visibleSubjects = useMemo(() => {
@@ -101,16 +118,40 @@ export default function MocksPage() {
     });
   }, [searchLower]);
 
-  const visibleMocks = useMemo(() => {
+  const visibleMocksRaw = useMemo(() => {
     if (!selectedSubject) return [];
-    return mocks
-      .filter(m => (m.subject ?? m.category) === selectedSubject.key)
-      .filter(m => {
-        if (!searchLower) return true;
-        return m.title.toLowerCase().includes(searchLower);
-      })
-      .sort((a, b) => a.title.localeCompare(b.title));
-  }, [selectedSubject, mocks, searchLower]);
+    return mocks.filter(m => (m.subject ?? m.category) === selectedSubject.key);
+  }, [selectedSubject, mocks]);
+
+  const visibleMocks = useMemo(() => {
+    let list = visibleMocksRaw.filter(m => {
+      if (!searchLower) return true;
+      return m.title.toLowerCase().includes(searchLower);
+    });
+
+    // Sort
+    list = [...list].sort((a, b) => {
+      if (sortKey === 'name_az') {
+        return a.title.localeCompare(b.title);
+      }
+      if (sortKey === 'most_attempted') {
+        return (attemptCountByMock.get(b.mockId) || 0) - (attemptCountByMock.get(a.mockId) || 0);
+      }
+      if (sortKey === 'recent_attempt') {
+        const aLast = latestAttempt(a.mockId);
+        const bLast = latestAttempt(b.mockId);
+        if (!aLast && !bLast) return 0;
+        if (!aLast) return 1;
+        if (!bLast) return -1;
+        return new Date(bLast.timestamp).getTime() - new Date(aLast.timestamp).getTime();
+      }
+      // recent_upload - mocks are already sorted by upload in index (they come in file order)
+      // We'll keep insertion order as "recent upload" proxy
+      return 0;
+    });
+
+    return list;
+  }, [visibleMocksRaw, sortKey, searchLower, latestAttempt, attemptCountByMock]);
 
   const goToSubject = (subject: Subject) => {
     setSelectedSubject(subject);
@@ -127,7 +168,6 @@ export default function MocksPage() {
   const handleStartMock = (mockId: string) => {
     const last = latestAttempt(mockId);
     if (last) {
-      // Ask before starting a new attempt — results are kept per user.
       setConfirmMockId(mockId);
       return;
     }
@@ -139,10 +179,6 @@ export default function MocksPage() {
       navigate(`/mocks/${confirmMockId}`);
       setConfirmMockId(null);
     }
-  };
-
-  const requestMock = (subjectName: string) => {
-    toast.success(`Request noted — we'll add ${subjectName} mocks soon.`);
   };
 
   if (loading) {
@@ -222,16 +258,32 @@ export default function MocksPage() {
           </div>
         </div>
 
-        {/* Search */}
-        <div className="relative">
-          <Search className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
-          <input
-            type="text"
-            placeholder="Search subjects…"
-            value={search}
-            onChange={e => setSearch(e.target.value)}
-            className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-4 py-2.5 text-sm text-zinc-800 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100"
-          />
+        {/* Sort + Search row */}
+        <div className="flex flex-col sm:flex-row gap-3 items-start sm:items-end">
+          <div className="relative flex-1">
+            <Search className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+            <input
+              type="text"
+              placeholder="Search subjects…"
+              value={search}
+              onChange={e => setSearch(e.target.value)}
+              className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-4 py-2.5 text-sm text-zinc-800 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100"
+            />
+          </div>
+          <div className="relative min-w-[200px]">
+            <Filter className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+            <select
+              value={sortKey}
+              onChange={e => setSortKey(e.target.value as SortKey)}
+              className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-8 py-2.5 text-xs text-zinc-600 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100 appearance-none"
+            >
+              {SORT_OPTIONS.map(o => (
+                <option key={o.id} value={o.id}>
+                  {o.label}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
 
         <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-500 mt-5 mb-2">
@@ -349,16 +401,32 @@ export default function MocksPage() {
         </div>
       </div>
 
-      {/* Search within subject */}
-      <div className="relative">
-        <Search className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
-        <input
-          type="text"
-          placeholder={`Search mocks in ${subject.name}…`}
-          value={search}
-          onChange={e => setSearch(e.target.value)}
-          className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-4 py-2.5 text-sm text-zinc-800 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100"
-        />
+      {/* Sort + Search row */}
+      <div className="flex flex-col sm:flex-row gap-3 items-start sm:items-end">
+        <div className="relative flex-1">
+          <Search className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+          <input
+            type="text"
+            placeholder={`Search mocks in ${subject.name}…`}
+            value={search}
+            onChange={e => setSearch(e.target.value)}
+            className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-4 py-2.5 text-sm text-zinc-800 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100"
+          />
+        </div>
+        <div className="relative min-w-[200px]">
+          <Filter className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+          <select
+            value={sortKey}
+            onChange={e => setSortKey(e.target.value as SortKey)}
+            className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-8 py-2.5 text-xs text-zinc-600 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100 appearance-none"
+          >
+            {SORT_OPTIONS.map(o => (
+              <option key={o.id} value={o.id}>
+                {o.label}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       {visibleMocks.length === 0 ? (
@@ -373,7 +441,7 @@ export default function MocksPage() {
           action={
             <div className="flex justify-center">
               <button
-                onClick={() => requestMock(subject.name)}
+                onClick={() => navigate('/topic-requests')}
                 className="rounded-xl border border-zinc-200 bg-white px-4 py-2 text-xs font-semibold text-zinc-600 transition-colors hover:bg-zinc-50"
               >
                 Request a topic's mock
@@ -447,7 +515,7 @@ export default function MocksPage() {
         </div>
       )}
 
-      {/* Confirm restart modal (serious-mode warning) */}
+      {/* Confirm restart modal */}
       {confirmMockId && (
         <div className="fixed inset-0 z-50 flex items-center justify-center">
           <div

@@ -12,13 +12,20 @@ import {
   ArrowRight,
   RefreshCw,
   Save,
-  BookMarked
+  BookMarked,
+  Play,
+  Clock,
 } from 'lucide-react';
+import { listMocks, formatMinutes } from '../mocks/registry';
+import { listMockAttempts } from '../mocks/mockService';
+import { getActiveStudentId } from '../services/authService';
+import type { MockMeta } from '../mocks/types';
 import type { ItemStatus, SyllabusNode } from '../types';
 
 export default function TopicDetail() {
   const { topicId } = useParams();
   const navigate = useNavigate();
+  const uid = getActiveStudentId();
   const {
     syllabusTree,
     syllabusFlat,
@@ -72,9 +79,42 @@ export default function TopicDetail() {
   const [noteContent, setNoteContent] = useState('');
   const [isSaving, setIsSaving] = useState(false);
 
+  // Related mocks for this topic's subject
+  const [relatedMocks, setRelatedMocks] = useState<MockMeta[]>([]);
+  const [attempts, setAttempts] = useState<{ mockId: string; percentage: number; timestamp: string }[]>([]);
+
   useEffect(() => {
     setNoteContent(currentNote?.content || '');
   }, [currentNote]);
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      if (!node || !node.subject) return;
+      try {
+        const [all, attemptList] = await Promise.all([
+          listMocks(),
+          listMockAttempts(uid),
+        ]);
+        const related = all.filter(m => (m.subject ?? m.category) === node.subject);
+        if (!cancelled) {
+          setRelatedMocks(related);
+          setAttempts(
+            attemptList.map(a => ({
+              mockId: a.mockId,
+              percentage: a.percentage,
+              timestamp: a.timestamp,
+            }))
+          );
+        }
+      } catch {
+        /* noop */
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [node?.subject, uid]);
 
   const status = currentProg?.status || 'not_started';
 
@@ -90,6 +130,17 @@ export default function TopicDetail() {
     if (!topicId || !node || isAdmin) return;
     await markRevised(topicId, node.displayTitle);
     toast.success('Revision count recorded');
+  };
+
+  const latestAttemptFor = (mockId: string) => {
+    return attempts.reduce(
+      (best, a) =>
+        a.mockId === mockId &&
+        (!best || new Date(a.timestamp) > new Date(best.timestamp))
+          ? a
+          : best,
+      null as { mockId: string; percentage: number; timestamp: string } | null
+    );
   };
 
   const handleSaveNotes = async () => {
@@ -341,6 +392,55 @@ export default function TopicDetail() {
           </div>
         )}
       </div>
+
+      {/* Related Practice Mocks */}
+      {node && relatedMocks.length > 0 && (
+        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-zinc-200/80 shadow-xs space-y-4">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <Clock className="w-4 h-4 text-teal-600" />
+              <h2 className="text-sm font-bold text-zinc-800 uppercase tracking-wider">
+                Related Practice Mocks
+              </h2>
+            </div>
+            <span className="text-[11px] text-zinc-400">
+              {relatedMocks.length} mock{relatedMocks.length === 1 ? '' : 's'}
+            </span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {relatedMocks.map(m => {
+              const last = latestAttemptFor(m.mockId);
+              return (
+                <div
+                  key={m.mockId}
+                  className="rounded-2xl border border-zinc-200/80 bg-white p-4 shadow-xs flex items-center justify-between"
+                >
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-sm font-bold text-zinc-900 leading-snug">
+                      {m.title}
+                    </h3>
+                    <p className="text-[11px] text-zinc-500 mt-0.5">
+                      {m.questionCount} Questions • {formatMinutes(m.totalSeconds)}
+                    </p>
+                    {last && (
+                      <p className="text-[10px] text-teal-600 font-medium mt-1">
+                        Last: {last.percentage}%
+                      </p>
+                    )}
+                  </div>
+                  <button
+                    onClick={() => navigate(`/mocks/${m.mockId}`)}
+                    className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-teal-700 text-white text-xs font-semibold transition-colors hover:bg-teal-800"
+                  >
+                    <Play className="w-3.5 h-3.5" />
+                    <span>Attempt Mock</span>
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

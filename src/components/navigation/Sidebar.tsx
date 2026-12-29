@@ -14,7 +14,8 @@ import {
   Sparkles,
   ClipboardList,
   History,
-  CalendarDays
+  CalendarDays,
+  Plus,
 } from "lucide-react";
 import { useStudyStore } from "../../store/studyStore";
 import { openQuickJump } from "../../utils/quickJump";
@@ -52,6 +53,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
       title: "MOCKS",
       items: [
         { to: "/mocks", label: "Mocks", icon: ClipboardList },
+        { to: "/topic-requests", label: "Topic Requests", icon: Plus },
         { to: "/mock-history", label: "Mock History", icon: History },
       ]
     },

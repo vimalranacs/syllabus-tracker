@@ -14,7 +14,8 @@ import {
   ClipboardList,
   History,
   LogOut,
-  CalendarDays
+  CalendarDays,
+  Plus,
 } from "lucide-react";
 import { useState } from "react";
 import { useStudyStore } from "../../store/studyStore";
@@ -42,6 +43,7 @@ export function MobileNav() {
     { to: "/plan", label: "Weekly Plan", icon: CalendarDays },
     { to: "/mains", label: "Mains Syllabus", icon: GraduationCap },
     { to: "/mock-history", label: "Mock History", icon: History },
+    { to: "/topic-requests", label: "Topic Requests", icon: Plus },
     { to: "/progress", label: "Progress Analytics", icon: BarChart3 },
     { to: "/manage", label: "Manage Syllabus", icon: Sparkles },
     { to: "/import-export", label: "Import / Export", icon: FileDown },
