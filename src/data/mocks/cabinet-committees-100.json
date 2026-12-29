@@ -1,0 +1,2614 @@
+{
+  "mockId": "cabinet-committees-100",
+  "title": "Cabinet Committees",
+  "category": "Indian Polity",
+  "description": "100 MCQs (30 easy, 30 moderate, 40 hard) on Cabinet Committees: verified UPPSC RO/ARO PYQs and PYQ-aligned practice questions for the UPPSC Review Officer / Assistant Review Officer exam.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "cabinet-committees",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "CABINET-COMMITTEES-Q001",
+      "question": "Which of the following statements accurately describes the constitutional status of Cabinet Committees in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are explicitly established under Article 74 of the Indian Constitution."
+        },
+        {
+          "id": "b",
+          "text": "They are extra-constitutional bodies set up under the Rules of Business."
+        },
+        {
+          "id": "c",
+          "text": "They are statutory bodies created by an Act of Parliament in 1950."
+        },
+        {
+          "id": "d",
+          "text": "They are constitutional bodies constituted by the President on the advice of the Chief Justice of India."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Cabinet Committees are extra-constitutional in emergence—they are not mentioned in the Constitution of India. Instead, the Government of India (Transaction of Business) Rules, 1961, framed under Article 77(3), provide for their establishment.",
+      "source": "Article 77(3); Government of India (Transaction of Business) Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q002",
+      "question": "Which Cabinet Committee is widely described as the 'Super-Cabinet' because of its pivotal role in domestic and foreign policy decisions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "d",
+          "text": "Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Political Affairs (CCPA), chaired by the Prime Minister, deals with all policy matters pertaining to domestic and foreign affairs and is the most powerful committee, hence often called the 'Super-Cabinet'.",
+      "source": "Government of India (Transaction of Business) Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q003",
+      "question": "Cabinet Committees in India are broadly classified into which two categories?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constitutional and Statutory"
+        },
+        {
+          "id": "b",
+          "text": "Standing and Ad hoc"
+        },
+        {
+          "id": "c",
+          "text": "Permanent and Judicial"
+        },
+        {
+          "id": "d",
+          "text": "Executive and Legislative"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Cabinet Committees are of two types: Standing Committees (permanent in nature, reconstituted as needed) and Ad hoc Committees (temporary in nature, constituted from time to time to deal with specific problems and disbanded once the task is completed).",
+      "source": "Transaction of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q004",
+      "question": "Who among the following normally chairs the Cabinet Committee on Security (CCS)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union Defence Minister"
+        },
+        {
+          "id": "b",
+          "text": "Union Home Minister"
+        },
+        {
+          "id": "c",
+          "text": "Prime Minister of India"
+        },
+        {
+          "id": "d",
+          "text": "National Security Advisor"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The Prime Minister of India chairs the Cabinet Committee on Security (CCS). Its other members are the Ministers of Defence, Home Affairs, Finance, and External Affairs.",
+      "source": "Transaction of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q005",
+      "question": "Who sets up Cabinet Committees in India according to the exigencies of the time and requirements of the situation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President of India"
+        },
+        {
+          "id": "b",
+          "text": "The Prime Minister of India"
+        },
+        {
+          "id": "c",
+          "text": "The Speaker of the Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Chief Justice of India"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Prime Minister constitutes, reconstitutes, and determines the composition and functions of Cabinet Committees under the Rules of Business.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q006",
+      "question": "In which Part of the original Constitution of India are Cabinet Committees mentioned?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Part IV"
+        },
+        {
+          "id": "b",
+          "text": "Part V"
+        },
+        {
+          "id": "c",
+          "text": "Part VI"
+        },
+        {
+          "id": "d",
+          "text": "They are not mentioned anywhere in the Constitution"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Cabinet Committees are extra-constitutional bodies; they are not mentioned anywhere in the Constitution of India.",
+      "source": "Extra-constitutional; Art 77(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q007",
+      "question": "Which Cabinet Committee decides all higher-level appointments in the Central Secretariat, public enterprises, public sector banks, and financial institutions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Appointments Committee of the Cabinet"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Accommodation"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Appointments Committee of the Cabinet (ACC) approves senior bureaucratic, PSU, defence, and financial institution appointments.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q008",
+      "question": "Which Cabinet Committee approves the Minimum Support Prices (MSP) for major agricultural crops in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Accommodation"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Economic Affairs (CCEA), chaired by the Prime Minister, approves MSPs based on recommendations of the CACP.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q009",
+      "question": "Which Cabinet Committee determines the guidelines and rules for allotment of government residential accommodation to MPs, ministers, and senior officials?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Accommodation"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Investment and Growth"
+        },
+        {
+          "id": "d",
+          "text": "Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Accommodation frames policies and approves allotment of government accommodation.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q010",
+      "question": "Which Cabinet Committee looks after the progress of government business in Parliament and recommends dates for summoning and proroguing sessions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Business Advisory Committee"
+        },
+        {
+          "id": "d",
+          "text": "Rules Committee"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Parliamentary Affairs monitors government legislative business and recommends session dates to the President.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q011",
+      "question": "What is the typical membership range of a Standing Cabinet Committee in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 to 2 members"
+        },
+        {
+          "id": "b",
+          "text": "3 to 8 members"
+        },
+        {
+          "id": "c",
+          "text": "15 to 22 members"
+        },
+        {
+          "id": "d",
+          "text": "30 to 45 members"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The membership of Cabinet Committees usually varies from 3 to 8 members, keeping them compact and agile for decision-making.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q012",
+      "question": "Whenever the Prime Minister is a member of a Cabinet Committee, who invariably presides over its meetings?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Union Home Minister"
+        },
+        {
+          "id": "b",
+          "text": "The senior-most Cabinet Minister"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "d",
+          "text": "The Cabinet Secretary"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "By convention and Rules of Business, if the Prime Minister is a member of a Cabinet Committee, he invariably presides over it.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q013",
+      "question": "Following the June 2019 reconstitution, how many functional Standing Cabinet Committees operate at the Union level?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "In June 2019, the government increased the number of functional Standing Cabinet Committees from 6 to 8.",
+      "source": "Cabinet Secretariat Notification (2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q014",
+      "question": "Apart from the Prime Minister, which Union Minister is the other regular member of the two-member Appointments Committee of the Cabinet (ACC)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union Finance Minister"
+        },
+        {
+          "id": "b",
+          "text": "Union Home Minister"
+        },
+        {
+          "id": "c",
+          "text": "Union Defence Minister"
+        },
+        {
+          "id": "d",
+          "text": "Union Law Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Appointments Committee of the Cabinet (ACC) comprises only two members: the Prime Minister (Chair) and the Union Home Minister.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q015",
+      "question": "Cabinet Committees are institutional mechanisms belonging to which organ of the Indian State?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Union Executive"
+        },
+        {
+          "id": "b",
+          "text": "The Union Legislature"
+        },
+        {
+          "id": "c",
+          "text": "The Union Judiciary"
+        },
+        {
+          "id": "d",
+          "text": "Constitutional Commissions"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Cabinet Committees are internal executive bodies of the Union Council of Ministers.",
+      "source": "Part V (Executive); Art 77(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q016",
+      "question": "What is the defining feature of an Ad hoc Cabinet Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is created permanently by a Constitutional Amendment."
+        },
+        {
+          "id": "b",
+          "text": "It is constituted temporarily to deal with a specific problem and disbanded once its task is completed."
+        },
+        {
+          "id": "c",
+          "text": "It consists exclusively of Rajya Sabha members."
+        },
+        {
+          "id": "d",
+          "text": "It is chaired by the President of India."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Ad hoc Cabinet Committees are temporary committees formed from time to time to address specific issues and are dissolved once their mandate ends.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q017",
+      "question": "Cabinet Committees are based on which key administrative principle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Separation of Judiciary from Executive"
+        },
+        {
+          "id": "b",
+          "text": "Division of labour and effective delegation"
+        },
+        {
+          "id": "c",
+          "text": "Bicameral legislative supremacy"
+        },
+        {
+          "id": "d",
+          "text": "Direct democracy"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Cabinet Committees operate on the principles of division of labour and effective delegation to reduce the enormous workload of the Union Cabinet.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q018",
+      "question": "Which Cabinet Committee approves major strategic disinvestment proposals of Central Public Sector Enterprises (CPSEs)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Accommodation"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Economic Affairs (CCEA) considers and approves strategic disinvestment and major economic restructuring proposals.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q019",
+      "question": "Who chairs the Cabinet Committee on Employment and Skill Development constituted in 2019?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minister of Skill Development and Entrepreneurship"
+        },
+        {
+          "id": "b",
+          "text": "Union Labour Minister"
+        },
+        {
+          "id": "c",
+          "text": "Prime Minister of India"
+        },
+        {
+          "id": "d",
+          "text": "Union Finance Minister"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Employment and Skill Development is chaired by the Prime Minister of India.",
+      "source": "Cabinet Secretariat Notification (2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q020",
+      "question": "Who chairs the Cabinet Committee on Investment and Growth?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Union Commerce Minister"
+        },
+        {
+          "id": "b",
+          "text": "Union Finance Minister"
+        },
+        {
+          "id": "c",
+          "text": "Prime Minister of India"
+        },
+        {
+          "id": "d",
+          "text": "Vice-Chairperson of NITI Aayog"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Investment and Growth, set up in 2019 to fast-track key infrastructure and investment projects, is chaired by the Prime Minister.",
+      "source": "Cabinet Secretariat Notification (2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q021",
+      "question": "What is the role of the Cabinet Secretary in relation to Cabinet Committees?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voting chairperson of all Standing Committees"
+        },
+        {
+          "id": "b",
+          "text": "Provides secretarial assistance, prepares agendas, and records minutes/decisions"
+        },
+        {
+          "id": "c",
+          "text": "Vetoes committee decisions that violate the Budget"
+        },
+        {
+          "id": "d",
+          "text": "No role whatsoever"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Secretariat, headed by the Cabinet Secretary, provides secretarial support, circulates agendas, and records decisions of Cabinet Committees.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q022",
+      "question": "Which Cabinet Committee handles major defence procurement contracts and matters related to national security and atomic energy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "d",
+          "text": "Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Security (CCS) deals with all major defence, internal security, intelligence, and strategic atomic energy matters.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q023",
+      "question": "Are Ministers of State constitutionally barred from being appointed to a Cabinet Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, under Article 75(1A)"
+        },
+        {
+          "id": "b",
+          "text": "Yes, under Article 77(3)"
+        },
+        {
+          "id": "c",
+          "text": "No, non-cabinet ministers are not debarred from membership"
+        },
+        {
+          "id": "d",
+          "text": "Only Ministers of State from the Rajya Sabha are barred"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Although Cabinet Committees usually include only Cabinet Ministers, non-cabinet ministers (Ministers of State) are not debarred from membership.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q024",
+      "question": "Which Cabinet Committee recommends the prorogation of Parliament sessions to the President?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Accommodation"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Parliamentary Affairs recommends the dates for summoning and proroguing Parliament sessions.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q025",
+      "question": "Can a Standing Cabinet Committee be abolished or merged without passing an Act of Parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, a Constitutional Amendment is required"
+        },
+        {
+          "id": "b",
+          "text": "No, an Ordinary Act of Parliament is required"
+        },
+        {
+          "id": "c",
+          "text": "Yes, because they are executive bodies created under the Rules of Business"
+        },
+        {
+          "id": "d",
+          "text": "Only after approval by the Supreme Court"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Because Cabinet Committees are extra-constitutional executive bodies under the Rules of Business, the Prime Minister/Cabinet can create, merge, or abolish them without Parliamentary legislation.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q026",
+      "question": "Are the deliberations and minutes of Union Cabinet Committees open to the general public?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, they are telecast live on Sansad TV"
+        },
+        {
+          "id": "b",
+          "text": "No, they are confidential executive deliberations"
+        },
+        {
+          "id": "c",
+          "text": "Yes, they are published in the Gazette of India the next day"
+        },
+        {
+          "id": "d",
+          "text": "Only the Opposition leader can attend and record them"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Cabinet and Cabinet Committee deliberations are confidential executive proceedings protected under collective responsibility and secrecy of Cabinet advice.",
+      "source": "Article 74(2); Transaction of Business Rules"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q027",
+      "question": "Which of the following is a Cabinet Committee and NOT a Parliamentary Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Public Accounts Committee"
+        },
+        {
+          "id": "b",
+          "text": "Estimates Committee"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "d",
+          "text": "Committee on Public Undertakings"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Economic Affairs (CCEA) is an executive Cabinet Committee; the other three are Parliamentary Financial Committees.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q028",
+      "question": "Which Cabinet Committee handles major Centre–State political issues and overarching domestic and foreign policy questions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Accommodation"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Investment and Growth"
+        },
+        {
+          "id": "d",
+          "text": "Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "The Cabinet Committee on Political Affairs (CCPA) addresses major domestic, foreign, and Centre–State political matters.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q029",
+      "question": "Out of the 8 functional Standing Cabinet Committees (post-2019), how many are headed by the Prime Minister?",
+      "options": [
+        {
+          "id": "a",
+          "text": "All 8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Six of the 8 Standing Cabinet Committees are headed by the Prime Minister; only Accommodation and Parliamentary Affairs are headed by other senior Cabinet Ministers.",
+      "source": "Cabinet Secretariat Notification (2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q030",
+      "question": "Do Cabinet Committees merely advise the Cabinet, or can they also take decisions on behalf of the Cabinet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They can only advise and can never take decisions"
+        },
+        {
+          "id": "b",
+          "text": "They both formulate proposals and take decisions, subject to review by the full Cabinet"
+        },
+        {
+          "id": "c",
+          "text": "Their decisions override the Parliament"
+        },
+        {
+          "id": "d",
+          "text": "They can only pass financial bills"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Cabinet Committees formulate proposals for Cabinet consideration and also take binding executive decisions, though the full Union Cabinet can review them.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q031",
+      "question": "Which of the following Standing Cabinet Committees is NOT headed by the Prime Minister of India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Accommodation"
+        },
+        {
+          "id": "c",
+          "text": "Appointments Committee of the Cabinet"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Investment and Growth"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Out of the 8 functional Standing Cabinet Committees, six are headed by the Prime Minister, while two—the Cabinet Committee on Accommodation and the Cabinet Committee on Parliamentary Affairs—are headed by senior Cabinet Ministers (traditionally the Home Minister and Defence Minister, respectively).",
+      "source": "Cabinet Secretariat Reconstitution Notification (2019 onwards)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q032",
+      "question": "Which of the following statements regarding the membership of Cabinet Committees is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only Cabinet Ministers can be appointed as members; Ministers of State are constitutionally barred."
+        },
+        {
+          "id": "b",
+          "text": "Non-cabinet ministers are not debarred from their membership, though they usually include only Cabinet Ministers."
+        },
+        {
+          "id": "c",
+          "text": "The maximum strength of any Cabinet Committee is fixed at 15 members by the Constitution."
+        },
+        {
+          "id": "d",
+          "text": "Members of Parliament from the Opposition must be included in the Political Affairs Committee."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "While Cabinet Committees usually include only Cabinet Ministers, non-cabinet ministers (Ministers of State with Independent Charge or Ministers of State) are not debarred from membership and are often included as members or special invitees.",
+      "source": "Transaction of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q033",
+      "question": "In June 2019, the Union Government constituted two new Cabinet Committees, raising the total number of functional Standing Cabinet Committees to eight. Which two new committees were added?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Digital India and Cabinet Committee on Infrastructure"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Investment and Growth, and Cabinet Committee on Employment and Skill Development"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Foreign Direct Investment and Cabinet Committee on Agriculture"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Prices and Cabinet Committee on Unique Identification"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In June 2019, the government reconstituted the Cabinet Committees and added two new ones—the Cabinet Committee on Investment and Growth and the Cabinet Committee on Employment and Skill Development—both chaired by the Prime Minister, bringing the total to 8.",
+      "source": "Cabinet Secretariat Notification, June 2019"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q034",
+      "question": "Are the decisions taken by a Cabinet Committee final and beyond the review of the full Union Cabinet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, because Cabinet Committees are superior to the Union Cabinet."
+        },
+        {
+          "id": "b",
+          "text": "No, the full Union Cabinet can review any decision taken by a Cabinet Committee."
+        },
+        {
+          "id": "c",
+          "text": "Yes, only the President of India can review a Cabinet Committee decision."
+        },
+        {
+          "id": "d",
+          "text": "No, only the Lok Sabha Speaker can modify a Cabinet Committee decision."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Cabinet Committees not only sort out issues and formulate proposals for the Cabinet's consideration, they also take decisions. However, the Union Cabinet can review their decisions at any time.",
+      "source": "Transaction of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q035",
+      "question": "Besides the Prime Minister, which four Union Ministers constitute the Cabinet Committee on Security (CCS)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Home, Defence, Finance, and External Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Home, Defence, Law, and Railways"
+        },
+        {
+          "id": "c",
+          "text": "Finance, Commerce, External Affairs, and Law"
+        },
+        {
+          "id": "d",
+          "text": "Defence, External Affairs, Agriculture, and Home"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "The CCS comprises the Prime Minister along with the Ministers of Home Affairs, Defence, Finance, and External Affairs.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q036",
+      "question": "By established practice, which senior Union Minister heads the Cabinet Committee on Accommodation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "Union Home Minister"
+        },
+        {
+          "id": "c",
+          "text": "Union Finance Minister"
+        },
+        {
+          "id": "d",
+          "text": "Union Urban Development Minister"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Union Home Minister conventionally chairs the Cabinet Committee on Accommodation (the Housing & Urban Affairs Minister is a member).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q037",
+      "question": "Which of the following is true regarding the chairmanship of the Cabinet Committee on Parliamentary Affairs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is always chaired by the Speaker of the Lok Sabha."
+        },
+        {
+          "id": "b",
+          "text": "It is chaired by a senior Cabinet Minister (such as the Defence or Home Minister), not the Prime Minister."
+        },
+        {
+          "id": "c",
+          "text": "It is chaired by the Vice-President of India."
+        },
+        {
+          "id": "d",
+          "text": "It is chaired by the Leader of the Opposition."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet Committee on Parliamentary Affairs is one of the two committees not chaired by the PM; it is chaired by a senior Cabinet Minister (currently the Defence Minister).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q038",
+      "question": "In 2014, the Union Government streamlined the Cabinet Committee system by abolishing four committees (Prices, Natural Calamities, UIDAI, and WTO Matters), bringing the total down to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 Standing Committees"
+        },
+        {
+          "id": "b",
+          "text": "6 Standing Committees"
+        },
+        {
+          "id": "c",
+          "text": "8 Standing Committees"
+        },
+        {
+          "id": "d",
+          "text": "10 Standing Committees"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In 2014, the number of Standing Cabinet Committees was reduced to 6 (Political Affairs, Economic Affairs, Appointments, Security, Parliamentary Affairs, and Accommodation) before rising to 8 in 2019.",
+      "source": "Cabinet Secretariat Reconstitution (2014)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q039",
+      "question": "Which of the following Cabinet Committees was abolished in 2014, with its functions transferred to the Cabinet Committee on Economic Affairs (CCEA) or relevant ministries?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Unique Identification Authority of India (UIDAI)"
+        },
+        {
+          "id": "c",
+          "text": "Appointments Committee of the Cabinet"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Political Affairs"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet Committee on UIDAI (along with Prices, WTO Matters, and Management of Natural Calamities) was abolished in 2014.",
+      "source": "Cabinet Secretariat Notification (2014)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q040",
+      "question": "In May 2014, the Union Government abolished all existing Groups of Ministers (GoMs) and Empowered Groups of Ministers (EGoMs). What was the key difference between a GoM and an EGoM?",
+      "options": [
+        {
+          "id": "a",
+          "text": "GoMs were constitutional bodies while EGoMs were statutory."
+        },
+        {
+          "id": "b",
+          "text": "EGoMs were authorized to take final decisions on behalf of the Cabinet, whereas GoMs only made recommendations to the Cabinet."
+        },
+        {
+          "id": "c",
+          "text": "GoMs were chaired by the President while EGoMs were chaired by the PM."
+        },
+        {
+          "id": "d",
+          "text": "EGoMs included Opposition MPs while GoMs did not."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "An Empowered Group of Ministers (EGoM) could take final decisions on behalf of the Cabinet without returning to the full Cabinet, whereas a regular GoM only submitted recommendations.",
+      "source": "Cabinet Secretariat Order (May 2014)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q041",
+      "question": "Is membership of a Cabinet Committee restricted strictly to ministers in charge of the specific subjects handled by that committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, only portfolio ministers of the exact subject can be included."
+        },
+        {
+          "id": "b",
+          "text": "No, Cabinet Committees include not only ministers in charge of subjects covered by them but also other senior ministers."
+        },
+        {
+          "id": "c",
+          "text": "Yes, under Article 77(2) of the Constitution."
+        },
+        {
+          "id": "d",
+          "text": "Only the Finance Minister can be included across multiple committees."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Cabinet Committees typically include both the ministers holding directly relevant portfolios and other senior Cabinet Ministers for broad political and administrative coordination.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q042",
+      "question": "While 'Cabinet Committees' are not mentioned in the Constitution, the word 'Cabinet' itself appears once in the Constitution under which Article and via which Amendment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 74 — 42nd Amendment Act, 1976"
+        },
+        {
+          "id": "b",
+          "text": "Article 352 — 44th Amendment Act, 1978"
+        },
+        {
+          "id": "c",
+          "text": "Article 75 — Original Constitution of 1950"
+        },
+        {
+          "id": "d",
+          "text": "Article 77 — 91st Amendment Act, 2003"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The 44th Constitutional Amendment Act, 1978 inserted the word 'Cabinet' into Article 352(3), defining it as the Council consisting of the Prime Minister and other Ministers of Cabinet rank.",
+      "source": "Article 352(3); 44th Amendment Act, 1978"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q043",
+      "question": "What is the status of a 'Special Invitee' in a Standing Cabinet Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are non-minister civil servants who vote on resolutions."
+        },
+        {
+          "id": "b",
+          "text": "They are Union Ministers (often MoS or related Cabinet Ministers) invited to attend meetings for specific domain inputs without being regular members."
+        },
+        {
+          "id": "c",
+          "text": "They are Supreme Court Judges advising on legality."
+        },
+        {
+          "id": "d",
+          "text": "They are State Chief Ministers participating in Union Cabinet decisions."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Special invitees are Union Ministers (frequently Ministers of State with Independent Charge or related Cabinet Ministers) invited to contribute expertise on matters touching their ministries.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q044",
+      "question": "In which year were the Government of India (Transaction of Business) Rules—the formal legal basis for Cabinet Committees—promulgated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1950"
+        },
+        {
+          "id": "b",
+          "text": "1956"
+        },
+        {
+          "id": "c",
+          "text": "1961"
+        },
+        {
+          "id": "d",
+          "text": "1976"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "The Government of India (Transaction of Business) Rules were framed in 1961 under Article 77(3) of the Constitution.",
+      "source": "Government of India (Transaction of Business) Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q045",
+      "question": "Which Cabinet Committee approves the appointment of the Governor and Deputy Governors of the Reserve Bank of India (RBI)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Appointments Committee of the Cabinet"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Investment and Growth"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Political Affairs"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Appointments Committee of the Cabinet (ACC), headed by the Prime Minister, approves the appointment of the RBI Governor and Deputy Governors.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q046",
+      "question": "Which Cabinet Committee approves the appointment of the Chief of Defence Staff (CDS) and the Chiefs of the Army, Navy, and Air Staff?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "b",
+          "text": "Appointments Committee of the Cabinet"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "d",
+          "text": "National Security Council"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Higher-level defence and civil appointments—including the CDS and the three Service Chiefs—are formally approved by the Appointments Committee of the Cabinet (ACC).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q047",
+      "question": "Which Cabinet Committee reviews economic trends, problems, and prospects on a continuous basis to evolve a consistent and integrated economic policy framework?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Employment and Skill Development"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Reviewing economic trends and coordinating all governmental activities in the economic sphere is the primary mandate of the Cabinet Committee on Economic Affairs (CCEA).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q048",
+      "question": "Matters relating to fixation of prices of agricultural produce, Public Distribution System (PDS) policy, and essential commodities fall primarily under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Accommodation"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "d",
+          "text": "Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "CCEA handles price fixation of agricultural commodities, PDS policy, and essential commodities management (especially after the Cabinet Committee on Prices was abolished in 2014).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q049",
+      "question": "Which Cabinet Committee considers and approves high-value Foreign Direct Investment (FDI) proposals requiring government approval beyond ministry thresholds?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Accommodation"
+        },
+        {
+          "id": "d",
+          "text": "Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "High-value FDI proposals beyond departmental financial ceilings are placed before the Cabinet Committee on Economic Affairs (CCEA) for approval.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q050",
+      "question": "Which Cabinet Committee scrutinizes non-official (Private Members') bills and resolutions to determine the government's stand on them in Parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Parliamentary Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Committee on Private Members' Bills and Resolutions"
+        },
+        {
+          "id": "d",
+          "text": "Rules Committee"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet Committee on Parliamentary Affairs decides the government's official stance on Private Members' Bills and Resolutions and monitors legislative business.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q051",
+      "question": "Which body is responsible for administering the Government of India (Transaction of Business) Rules, 1961 and facilitating inter-ministerial coordination for Cabinet Committees?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ministry of Parliamentary Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Secretariat"
+        },
+        {
+          "id": "c",
+          "text": "Ministry of Law and Justice"
+        },
+        {
+          "id": "d",
+          "text": "NITI Aayog"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet Secretariat, functioning directly under the Prime Minister, administers the Transaction of Business Rules, 1961 and services all Cabinet Committees.",
+      "source": "Allocation of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q052",
+      "question": "How do Cabinet Committees relate to the constitutional principle of Collective Responsibility under Article 75(3)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They replace Collective Responsibility with Individual Ministerial Responsibility."
+        },
+        {
+          "id": "b",
+          "text": "They operationalize Collective Responsibility by resolving inter-ministerial differences before or on behalf of the full Cabinet."
+        },
+        {
+          "id": "c",
+          "text": "They exempt Cabinet Ministers from accountability to the Lok Sabha."
+        },
+        {
+          "id": "d",
+          "text": "They make ministers accountable to the Rajya Sabha instead of the Lok Sabha."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Cabinet Committees foster consensus and resolve inter-ministerial disputes so the Council of Ministers speaks with one voice under Article 75(3).",
+      "source": "Article 75(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q053",
+      "question": "What happened to the Cabinet Committee on World Trade Organization (WTO) Matters in 2014?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It was upgraded to a Constitutional Body."
+        },
+        {
+          "id": "b",
+          "text": "It was abolished, with its functions transferred to the Cabinet Committee on Economic Affairs (CCEA) and the Commerce Ministry."
+        },
+        {
+          "id": "c",
+          "text": "It was merged with the Cabinet Committee on Security."
+        },
+        {
+          "id": "d",
+          "text": "It was placed under the Speaker of the Lok Sabha."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In 2014, the Cabinet Committee on WTO Matters was abolished as part of streamlining, and WTO trade policy matters were routed through CCEA / the Commerce Ministry.",
+      "source": "Cabinet Secretariat Order (2014)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q054",
+      "question": "After the abolition of the Cabinet Committee on Management of Natural Calamities in 2014, which mechanism primarily handles high-level coordination of natural disaster relief at the Union level?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the Supreme Court of India"
+        },
+        {
+          "id": "b",
+          "text": "The Cabinet Committee on Security / High-Level Committee (HLC) headed by the Home Minister & NDMA"
+        },
+        {
+          "id": "c",
+          "text": "The Election Commission of India"
+        },
+        {
+          "id": "d",
+          "text": "The Estimates Committee of Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Disaster management coordination is handled through the statutory NDMA (Disaster Management Act, 2005), the National Crisis Management Committee (NCMC), and the High-Level Committee chaired by the Union Home Minister (with major crises escalated to CCS/Cabinet).",
+      "source": "Disaster Management Act, 2005; Cabinet Secretariat (2014)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q055",
+      "question": "What is the primary objective of the Cabinet Committee on Investment and Growth (constituted in 2019)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To approve defence missile purchases"
+        },
+        {
+          "id": "b",
+          "text": "To identify key projects requiring time-bound implementation and remove bottlenecks in core infrastructure and manufacturing"
+        },
+        {
+          "id": "c",
+          "text": "To allocate residential bungalows to Cabinet Ministers"
+        },
+        {
+          "id": "d",
+          "text": "To appoint High Court Judges"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet Committee on Investment and Growth identifies priority projects across infrastructure, manufacturing, and key sectors to expedite clearances and boost investment.",
+      "source": "Cabinet Secretariat Notification (June 2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q056",
+      "question": "Which of the following best describes the mandate of the Cabinet Committee on Employment and Skill Development?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recruiting UPSC Civil Services officers directly"
+        },
+        {
+          "id": "b",
+          "text": "Providing policy direction to enhance employability, skill development, and workforce participation across sectors"
+        },
+        {
+          "id": "c",
+          "text": "Approving the annual Union Budget in place of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Determining salaries of Supreme Court Judges"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Constituted in June 2019 under the PM, it provides overarching policy direction for skill development, workforce employability, and employment generation initiatives.",
+      "source": "Cabinet Secretariat Notification (June 2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q057",
+      "question": "Which of the following pairs correctly distinguishes the Cabinet Committee on Political Affairs (CCPA) from the Cabinet Committee on Security (CCS)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CCPA is chaired by Home Minister; CCS is chaired by Defence Minister."
+        },
+        {
+          "id": "b",
+          "text": "Both are chaired by the Prime Minister; CCPA handles broad domestic/foreign policy while CCS focuses on defence, law & order, and national security."
+        },
+        {
+          "id": "c",
+          "text": "CCPA is a Parliamentary Committee; CCS is a Cabinet Committee."
+        },
+        {
+          "id": "d",
+          "text": "CCPA is ad hoc; CCS is constitutional."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Both CCPA and CCS are Standing Cabinet Committees chaired by the Prime Minister, with CCPA focusing on overarching domestic/foreign political policy and CCS on defence and national security.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q058",
+      "question": "The former Cabinet Committee on Infrastructure (CCI) was merged into which Standing Cabinet Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Political Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Economic Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Security"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Accommodation"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The Cabinet Committee on Infrastructure was merged into the Cabinet Committee on Economic Affairs (CCEA) to streamline economic and infrastructure approvals.",
+      "source": "Cabinet Secretariat Reconstitution"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q059",
+      "question": "Can a Cabinet Committee be chaired by a senior Cabinet Minister other than the Prime Minister?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, the Constitution prohibits anyone other than the PM from chairing a Cabinet Committee."
+        },
+        {
+          "id": "b",
+          "text": "Yes, when the Prime Minister is not a member of that committee, a senior Cabinet Minister (such as the Home or Defence Minister) chairs it."
+        },
+        {
+          "id": "c",
+          "text": "Yes, the President of India chairs it in the PM's absence."
+        },
+        {
+          "id": "d",
+          "text": "Yes, the Lok Sabha Speaker chairs it."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "When the Prime Minister is not a member of a Cabinet Committee (as in Accommodation and Parliamentary Affairs), a senior Cabinet Minister heads it.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q060",
+      "question": "Historically, how did the number of Standing Cabinet Committees evolve from 1994 to 2013 before the 2014 restructuring?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It remained constitutionally fixed at 10 throughout."
+        },
+        {
+          "id": "b",
+          "text": "There were 13 Cabinet Committees in 1994, which stood at 10 in 2013, before being pruned to 6 in 2014 and expanded to 8 in 2019."
+        },
+        {
+          "id": "c",
+          "text": "There were only 2 committees until 2014."
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committees were first introduced in India only in 2014."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The number of Standing Cabinet Committees has varied across governments: 13 in 1994, 10 in 2013, 6 in 2014, and 8 since June 2019.",
+      "source": "M. Laxmikanth, Indian Polity (Cabinet Committees)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q061",
+      "question": "Consider the following statements regarding the Appointments Committee of the Cabinet (ACC):\n1. It decides all higher-level appointments in the Central Secretariat, public enterprises, banks, and financial institutions.\n2. It consists solely of the Prime Minister and the Union Home Minister.\n3. Its recommendations are constitutionally binding on the Union Public Service Commission (UPSC).\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statements 1 and 2 are correct: the ACC decides senior-level appointments in the Central Secretariat, PSUs, and public financial institutions, and its current composition is just two members—the Prime Minister (Chairman) and the Union Home Minister. Statement 3 is incorrect because UPSC is an independent constitutional body under Article 315; ACC is not constitutionally superior to UPSC.",
+      "source": "Transaction of Business Rules, 1961; Article 320–323 (UPSC)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q062",
+      "question": "Match the following Cabinet Committees with their primary functions:\nList I (Committee)\n1. Political Affairs\n2. Economic Affairs\n3. Parliamentary Affairs\n4. Security\nList II (Primary Function)\na. Schedules sessions and monitors government legislative business\nb. Approves Minimum Support Prices (MSP) and major economic policies\nc. Deals with defence expenditure, law & order, and national security\nd. Handles overarching domestic and foreign policy coordination\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1-d, 2-b, 3-a, 4-c"
+        },
+        {
+          "id": "b",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        },
+        {
+          "id": "c",
+          "text": "1-d, 2-b, 3-c, 4-a"
+        },
+        {
+          "id": "d",
+          "text": "1-a, 2-b, 3-d, 4-c"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Political Affairs (1-d) coordinates domestic and foreign policy; Economic Affairs (2-b) handles MSP, disinvestment, and economic policy; Parliamentary Affairs (3-a) manages government legislative business and session schedules; Security (4-c) handles national security, defence acquisitions, and internal security.",
+      "source": "Transaction of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q063",
+      "question": "Which Article of the Constitution of India empowers the President to make rules for the more convenient transaction of the business of the Government of India, under which Cabinet Committees are formally constituted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 75(3)"
+        },
+        {
+          "id": "b",
+          "text": "Article 77(3)"
+        },
+        {
+          "id": "c",
+          "text": "Article 78(b)"
+        },
+        {
+          "id": "d",
+          "text": "Article 118(1)"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 77(3) empowers the President to make rules for the more convenient transaction of the business of the Government of India and for the allocation among Ministers of the said business. The Transaction of Business Rules, 1961—framed under Article 77(3)—provide the legal basis for Cabinet Committees.",
+      "source": "Article 77(3) of the Constitution of India"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q064",
+      "question": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): The number, nomenclature, and composition of Cabinet Committees vary from time to time.\nReason (R): Cabinet Committees are set up by the Prime Minister according to the exigencies of the time and requirements of the situation.\nSelect the correct answer from the codes given below:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "b",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "c",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "d",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Both (A) and (R) are true, and (R) correctly explains (A). Because Cabinet Committees are extra-constitutional executive mechanisms created by the Prime Minister under the Rules of Business to suit current governance needs, their number, names, and composition change across administrations (e.g., 13 in 1994, 10 in 2013, 6 in 2014, 8 since 2019).",
+      "source": "Transaction of Business Rules, 1961"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q065",
+      "question": "Consider the following differences between Cabinet Committees and Parliamentary Committees:\n1. Cabinet Committees are extra-constitutional bodies under Article 77(3) Rules of Business, whereas Parliamentary Committees find mention in the Constitution (e.g., Articles 105 and 118).\n2. Ministers cannot be members of Financial Parliamentary Committees (PAC, EC, CoPU), whereas Cabinet Committees consist exclusively of Ministers.\n3. Both Cabinet Committees and Parliamentary Committees submit their reports to the Speaker of the Lok Sabha.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is false because Cabinet Committees are executive bodies reporting to/reviewed by the Union Cabinet, never to the Lok Sabha Speaker.",
+      "source": "Articles 77(3), 105, 118"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q066",
+      "question": "Under Article 77(3) of the Constitution of India, the President has framed two distinct sets of rules in 1961. Which pair correctly identifies them?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transaction of Business Rules and Allocation of Business Rules"
+        },
+        {
+          "id": "b",
+          "text": "Rules of Procedure of Lok Sabha and Rules of Procedure of Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "All-India Services Rules and Central Civil Services Conduct Rules"
+        },
+        {
+          "id": "d",
+          "text": "Supreme Court Rules and High Court Rules"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Under Article 77(3), the President framed the Government of India (Allocation of Business) Rules, 1961 (allocating departments/ministries) and the Government of India (Transaction of Business) Rules, 1961 (providing for Cabinet and Cabinet Committees).",
+      "source": "Article 77(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q067",
+      "question": "Which of the following statements accurately reflects the constitutional position regarding judicial scrutiny of Cabinet Committee advice/decisions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 74(2) bars courts from inquiring into what advice was tendered by Ministers/Cabinet Committees to the President, though executive orders issued pursuant to such decisions remain subject to judicial review."
+        },
+        {
+          "id": "b",
+          "text": "All executive orders approved by Cabinet Committees are completely immune from judicial review under Article 74(2)."
+        },
+        {
+          "id": "c",
+          "text": "The Supreme Court must countersign every decision of the Cabinet Committee on Security."
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee decisions can only be challenged in the International Court of Justice."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "As clarified in S.R. Bommai (1994), Article 74(2) bars inquiry into the advice tendered by Ministers to the President, but does NOT bar judicial review of the resulting executive action or the material on which it is based.",
+      "source": "Article 74(2); S.R. Bommai (1994)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q068",
+      "question": "Consider the following statements comparing the Cabinet Committee on Security (CCS) and the National Security Council (NSC):\n1. The CCS is the highest decision-making executive body on national security, consisting exclusively of senior Cabinet Ministers.\n2. The NSC is a three-tier advisory structure (Strategic Policy Group, National Security Advisory Board, and Joint Intelligence Committee) headed by the Prime Minister, with the National Security Advisor as its secretary.\n3. Both CCS and NSC are statutory bodies established under the National Security Act, 1980.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is false: neither CCS nor NSC is a statutory body under the NSA 1980—CCS operates under the 1961 Transaction of Business Rules, and NSC was created by an executive resolution in 1998.",
+      "source": "Transaction of Business Rules, 1961; NSC Resolution (1998)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q069",
+      "question": "Which of the following is NOT one of the 8 functional Standing Cabinet Committees constituted in June 2019?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Committee on Investment and Growth"
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committee on Employment and Skill Development"
+        },
+        {
+          "id": "c",
+          "text": "Cabinet Committee on Prices"
+        },
+        {
+          "id": "d",
+          "text": "Cabinet Committee on Accommodation"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "The Cabinet Committee on Prices was abolished in 2014. The 8 current committees are: Political Affairs, Economic Affairs, Appointments, Security, Parliamentary Affairs, Accommodation, Investment & Growth, and Employment & Skill Development.",
+      "source": "Cabinet Secretariat Notification (June 2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q070",
+      "question": "Identify the exact pair of Standing Cabinet Committees (out of the current 8) that are NOT headed by the Prime Minister:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Political Affairs and Parliamentary Affairs"
+        },
+        {
+          "id": "b",
+          "text": "Accommodation and Parliamentary Affairs"
+        },
+        {
+          "id": "c",
+          "text": "Accommodation and Appointments"
+        },
+        {
+          "id": "d",
+          "text": "Economic Affairs and Security"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Only two of the 8 Standing Cabinet Committees—Accommodation and Parliamentary Affairs—are not headed by the Prime Minister.",
+      "source": "Cabinet Secretariat Notification (2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q071",
+      "question": "How does the Appointments Committee of the Cabinet (ACC) interact with the Civil Services Board (CSB) for senior Central Staffing Scheme appointments?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The CSB is a political committee of MPs that overrides ACC."
+        },
+        {
+          "id": "b",
+          "text": "The CSB (headed by the Cabinet Secretary) screens and recommends panels of officers, while the ACC takes the final approval decision."
+        },
+        {
+          "id": "c",
+          "text": "The ACC recommends names to the CSB for final approval."
+        },
+        {
+          "id": "d",
+          "text": "The CSB handles only judicial appointments."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Civil Services Board, chaired by the Cabinet Secretary, recommends panels for senior posts under the Central Staffing Scheme, and the ACC (PM + Home Minister) grants final approval.",
+      "source": "Central Staffing Scheme; Transaction of Business Rules"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q072",
+      "question": "Which of the following statements about the Cabinet Committee on Political Affairs (CCPA) is/are correct?\n1. It is chaired by the Prime Minister.\n2. It deals with policy matters pertaining to domestic and foreign affairs.\n3. It is popularly described as the 'Super-Cabinet' because it is the most powerful Cabinet Committee.\n4. The Chief Minister of every State is an ex-officio member of CCPA.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statements 1, 2, and 3 are correct. Statement 4 is false because State Chief Ministers are NEVER members of Union Cabinet Committees (they sit on the Inter-State Council and NITI Aayog Governing Council).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q073",
+      "question": "Consider the following statements comparing the Cabinet Committee on Economic Affairs (CCEA) and NITI Aayog:\n1. Both are extra-constitutional bodies chaired by the Prime Minister.\n2. CCEA has executive decision-making power over budgetary allocations, MSP, and disinvestment, whereas NITI Aayog is a policy think tank without executive fund-allocation powers.\n3. Both consist exclusively of Union Cabinet Ministers.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is false because NITI Aayog's Governing Council includes all State Chief Ministers and UT Lt. Governors, plus full-time experts, whereas CCEA comprises only Union Ministers.",
+      "source": "Transaction of Business Rules; Cabinet Resolution (Jan 1, 2015)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q074",
+      "question": "Which statement accurately contrasts the Cabinet Committee on Parliamentary Affairs (CCPA-PA) with the Business Advisory Committee (BAC) of the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both are chaired by the Speaker of the Lok Sabha."
+        },
+        {
+          "id": "b",
+          "text": "CCPA-PA is an executive Cabinet Committee deciding government legislative priorities, while BAC is a Parliamentary Committee chaired by the Speaker allocating House time across parties."
+        },
+        {
+          "id": "c",
+          "text": "BAC recommends summoning of Parliament to the President, while CCPA-PA allocates time inside the Lok Sabha."
+        },
+        {
+          "id": "d",
+          "text": "Both are constitutional bodies under Article 85."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Cabinet Committee on Parliamentary Affairs is a government (executive) committee managing the government's legislative agenda, whereas the Business Advisory Committee is a House (Parliamentary) committee chaired by the Speaker that allots time for bills and debates.",
+      "source": "Transaction of Business Rules; Lok Sabha Rule 287"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q075",
+      "question": "Once a Cabinet Committee takes an executive decision, in whose name is the formal executive action of the Government of India expressed to be taken under Article 77(1)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In the name of the Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "In the name of the President of India"
+        },
+        {
+          "id": "c",
+          "text": "In the name of the Cabinet Secretary"
+        },
+        {
+          "id": "d",
+          "text": "In the name of the concerned Cabinet Committee Chairman"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 77(1), all executive action of the Government of India shall be expressed to be taken in the name of the President.",
+      "source": "Article 77(1)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q076",
+      "question": "Under Article 78(c) of the Constitution, if the President so requires, the Prime Minister must submit for the consideration of the Council of Ministers any matter on which a decision has been taken by a Minister but which has NOT been considered by the Council. How does this check individual/committee action?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It ensures collective responsibility by preventing unilateral ministerial decisions from bypassing the Council of Ministers."
+        },
+        {
+          "id": "b",
+          "text": "It allows the President to personally veto any bill passed by Parliament."
+        },
+        {
+          "id": "c",
+          "text": "It empowers the Supreme Court to dissolve a Cabinet Committee."
+        },
+        {
+          "id": "d",
+          "text": "It requires every ministerial file to be approved by the Rajya Sabha."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Article 78(c) serves as a constitutional safeguard of collective responsibility, allowing the President to require that a decision taken by an individual Minister be placed before the full Council of Ministers.",
+      "source": "Article 78(c)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q077",
+      "question": "Assertion (A): Cabinet Committees are not mentioned in the Constitution of India.\nReason (R): The Constitution makers wanted to leave internal executive organization flexible under the Rules of Business framed under Article 77(3).\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "b",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "c",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "d",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Both (A) and (R) are true, and (R) correctly explains why Cabinet Committees were left to the Rules of Business under Article 77(3) rather than rigid constitutional text.",
+      "source": "Article 77(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q078",
+      "question": "Assertion (A): The Finance Minister is a regular member of the Appointments Committee of the Cabinet (ACC).\nReason (R): The ACC approves appointments to top positions in public sector banks and financial institutions.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "b",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "c",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "d",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Assertion (A) is FALSE—the ACC has only two regular members (PM and Home Minister), not the Finance Minister (who is consulted/sends proposals through the Department of Financial Services). Reason (R) is TRUE.",
+      "source": "Cabinet Secretariat ACC Notification"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q079",
+      "question": "Assertion (A): Decisions of Cabinet Committees are final and cannot be altered by the Union Cabinet.\nReason (R): Cabinet Committees are constituted by the Prime Minister to reduce the workload of the Cabinet.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "b",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "c",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "d",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Assertion (A) is FALSE because the full Union Cabinet retains the authority to review, modify, or overturn any decision of a Cabinet Committee. Reason (R) is TRUE.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q080",
+      "question": "Which of the following correctly distinguishes the informal 'Kitchen Cabinet' (Inner Cabinet) from formal 'Cabinet Committees'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kitchen Cabinet is statutory, whereas Cabinet Committees are informal."
+        },
+        {
+          "id": "b",
+          "text": "Cabinet Committees are formally notified under the Rules of Business and consist only of Ministers, whereas a Kitchen Cabinet is an informal extra-constitutional circle that may even include friends or family members outside the Council of Ministers."
+        },
+        {
+          "id": "c",
+          "text": "Kitchen Cabinet is chaired by the President, whereas Cabinet Committees are chaired by the PM."
+        },
+        {
+          "id": "d",
+          "text": "There is no difference; both terms are official titles in the 1961 Rules."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Cabinet Committees are formally notified under the Transaction of Business Rules, 1961 and consist solely of Ministers, whereas the 'Kitchen Cabinet' is a completely informal advisory circle of the PM that may include non-minister confidants.",
+      "source": "Indian Polity (Union Executive)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q081",
+      "question": "Match the following Cabinet Committees with their status as of the 2019 reconstitution:\n1. Cabinet Committee on Investment and Growth — a. Abolished in 2014\n2. Cabinet Committee on UIDAI — b. Newly constituted in June 2019\n3. Cabinet Committee on Accommodation — c. Retained; NOT chaired by PM\n4. Cabinet Committee on Security — d. Retained; chaired by PM\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1-b, 2-a, 3-c, 4-d"
+        },
+        {
+          "id": "b",
+          "text": "1-a, 2-b, 3-c, 4-d"
+        },
+        {
+          "id": "c",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        },
+        {
+          "id": "d",
+          "text": "1-c, 2-a, 3-b, 4-d"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Investment & Growth was newly constituted in 2019 (1-b); UIDAI was abolished in 2014 (2-a); Accommodation was retained and not chaired by PM (3-c); Security was retained and chaired by PM (4-d).",
+      "source": "Cabinet Secretariat Notifications (2014 & 2019)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q082",
+      "question": "Which of the following matters fall within the purview of the Cabinet Committee on Accommodation?\n1. Determining guidelines for allotment of government accommodation\n2. Considering allotment of accommodation to non-eligible persons and organizations\n3. Approving the construction of new national highways\n4. Considering proposals for shifting existing Central Government offices outside Delhi\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 4 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Cabinet Committee on Accommodation determines allotment guidelines (1), considers exceptions/allotments to non-eligible persons or organizations (2), and considers proposals for shifting Central Government offices outside Delhi (4). National highways (3) fall under CCEA/MoRTH.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q083",
+      "question": "Under Article 352(3) of the Constitution, a Proclamation of National Emergency can be issued by the President only after receiving written communication of the decision of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Cabinet Committee on Security alone"
+        },
+        {
+          "id": "b",
+          "text": "The Union Cabinet (the Prime Minister and other Ministers of Cabinet rank)"
+        },
+        {
+          "id": "c",
+          "text": "The Cabinet Committee on Political Affairs alone"
+        },
+        {
+          "id": "d",
+          "text": "The Appointments Committee of the Cabinet"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 352(3) (44th Amendment, 1978) strictly requires the written decision of the full Union Cabinet—not merely a Cabinet Committee or the Prime Minister acting alone.",
+      "source": "Article 352(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q084",
+      "question": "In the context of administrative reforms in India, why have bodies like the Administrative Reforms Commission (ARC) emphasized effective use of Cabinet Committees?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To replace Parliament's legislative powers"
+        },
+        {
+          "id": "b",
+          "text": "To ensure focused inter-ministerial coordination, faster policy resolution, and prevent the full Cabinet from getting bogged down in routine detail"
+        },
+        {
+          "id": "c",
+          "text": "To subordinate the Supreme Court to the Cabinet"
+        },
+        {
+          "id": "d",
+          "text": "To transfer State List subjects to the Union Cabinet"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "ARC reports highlight Cabinet Committees as essential institutional filters that resolve inter-ministerial bottlenecks and let the full Cabinet focus on major national policies.",
+      "source": "Administrative Reforms Commission Reports"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q085",
+      "question": "Which of the following correctly contrasts the Cabinet Committee on Economic Affairs (CCEA) with the Finance Commission?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both are constitutional bodies under Article 280."
+        },
+        {
+          "id": "b",
+          "text": "CCEA is an extra-constitutional executive committee of Union Ministers, whereas the Finance Commission is a quasi-judicial constitutional body under Article 280 recommending vertical and horizontal tax devolution."
+        },
+        {
+          "id": "c",
+          "text": "Finance Commission approves MSPs, whereas CCEA recommends GST rates."
+        },
+        {
+          "id": "d",
+          "text": "Both are permanent standing committees of the Lok Sabha."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "CCEA is an extra-constitutional Union executive committee, while the Finance Commission is a constitutional body constituted every 5 years by the President under Article 280.",
+      "source": "Article 77(3) vs Article 280"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q086",
+      "question": "Which of the following functions is performed by the Cabinet Committee on Parliamentary Affairs?\n1. Watching the progress of government business in Parliament\n2. Scrutinizing proposals for legislation to be brought before Parliament\n3. Deciding the government's attitude toward non-official bills and resolutions\n4. Reviewing the constitutional validity of Acts passed by Parliament\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statements 1, 2, and 3 are official functions of the Cabinet Committee on Parliamentary Affairs. Statement 4 (reviewing constitutional validity of Acts) is the exclusive judicial review power of the Supreme Court and High Courts.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q087",
+      "question": "Which of the following appointments is NOT decided by the Appointments Committee of the Cabinet (ACC)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cabinet Secretary of India"
+        },
+        {
+          "id": "b",
+          "text": "Chief Justice of India and Supreme Court Judges"
+        },
+        {
+          "id": "c",
+          "text": "Chairman of the Railway Board"
+        },
+        {
+          "id": "d",
+          "text": "Secretary to the Government of India in a Union Ministry"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Supreme Court Judges and the Chief Justice of India are appointed by the President on the recommendation of the Judicial Collegium under Article 124(2), completely outside the ACC.",
+      "source": "Article 124(2); Transaction of Business Rules"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q088",
+      "question": "Which of the following items fall within the mandate of the Cabinet Committee on Security (CCS)?\n1. Issues relating to law and order and internal security\n2. Policy matters concerning foreign affairs with internal or external security implications\n3. Defence capital acquisitions exceeding prescribed financial thresholds\n4. Matters relating to Atomic Energy\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All four—internal security/law & order, security-linked foreign policy, major defence capital acquisitions, and strategic Atomic Energy matters—fall under the official mandate of the CCS.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q089",
+      "question": "Consider the following statements regarding the structure of Cabinet Committees:\n1. They are set up by the Prime Minister.\n2. They can include Ministers of State as members or special invitees.\n3. Every Cabinet Committee must have at least two members from the Rajya Sabha.\n4. The full Union Cabinet can review their decisions.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 4 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statements 1, 2, and 4 are correct. Statement 3 is false—there is NO rule requiring Rajya Sabha representation on a Cabinet Committee.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q090",
+      "question": "What is the fixed constitutional tenure of a Standing Cabinet Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 year, identical to Financial Parliamentary Committees"
+        },
+        {
+          "id": "b",
+          "text": "5 years, co-terminus with the Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "No fixed constitutional tenure; they continue until reconstituted or abolished by the Prime Minister/Cabinet"
+        },
+        {
+          "id": "d",
+          "text": "2 years, with one-third members retiring annually"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Unlike Parliamentary Financial Committees (which have a 1-year term), Standing Cabinet Committees have no fixed constitutional or statutory tenure—they remain in force until reconstituted (e.g., after a Cabinet reshuffle or new government).",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q091",
+      "question": "Which of the following correctly distinguishes the Cabinet Committee on Political Affairs (CCPA) from the Inter-State Council?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CCPA is established under Article 263, whereas Inter-State Council is extra-constitutional."
+        },
+        {
+          "id": "b",
+          "text": "Inter-State Council is a constitutional body under Article 263 (including State CMs), whereas CCPA is an extra-constitutional Union executive committee (Union Ministers only)."
+        },
+        {
+          "id": "c",
+          "text": "Both are chaired by the President of India."
+        },
+        {
+          "id": "d",
+          "text": "Both are statutory bodies created by the States Reorganisation Act, 1956."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Inter-State Council is a constitutional body under Article 263 (established in 1990 on Sarkaria Commission's recommendation) comprising the PM, all State CMs, and UT administrators/CMs, whereas CCPA is an extra-constitutional Union Cabinet Committee.",
+      "source": "Article 263 vs Article 77(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q092",
+      "question": "Which of the following matters are considered by the Cabinet Committee on Economic Affairs (CCEA)?\n1. Fixation of Minimum Support Prices (MSP) and Fair & Remunerative Price (FRP) for sugarcane\n2. Proposals for disinvestment of Central Public Sector Enterprises\n3. Major infrastructure and rural development schemes exceeding delegated financial powers\n4. Appointment of High Court Chief Justices\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "MSP/FRP (1), PSU disinvestment (2), and large infrastructure/development schemes (3) are all CCEA functions. Appointment of High Court Chief Justices (4) is governed by Article 217 and the Collegium, not CCEA.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q093",
+      "question": "Why is the Cabinet Secretary NOT a formal voting member of any Cabinet Committee despite attending their meetings?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because the Cabinet Secretary is a Rajya Sabha MP."
+        },
+        {
+          "id": "b",
+          "text": "Because Cabinet Committees are political bodies of Ministers collectively responsible to Parliament, whereas the Cabinet Secretary is a permanent civil servant providing non-political secretarial support."
+        },
+        {
+          "id": "c",
+          "text": "Because Article 312 bars IAS officers from entering Cabinet meetings."
+        },
+        {
+          "id": "d",
+          "text": "Because the Cabinet Secretary reports only to the President."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "In India's parliamentary system, political executive authority rests solely with Ministers accountable to Parliament; the Cabinet Secretary is the head of the civil service who assists Cabinet Committees without voting membership.",
+      "source": "Article 75(3); Transaction of Business Rules"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q094",
+      "question": "What was the officially stated governance rationale behind abolishing Groups of Ministers (GoMs) and Empowered Groups of Ministers (EGoMs) in May 2014?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To transfer all executive powers to the Supreme Court"
+        },
+        {
+          "id": "b",
+          "text": "To empower individual Ministries/Departments to take faster decisions and strengthen direct accountability, using Standing Cabinet Committees where inter-ministerial resolution is needed"
+        },
+        {
+          "id": "c",
+          "text": "To comply with a Constitutional Amendment passed in 2013"
+        },
+        {
+          "id": "d",
+          "text": "To merge all Union Ministries into a single department"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The 2014 order abolished 9 EGoMs and 21 GoMs to expedite decision-making, empower ministries directly, and restore clear accountability through ministries and Standing Cabinet Committees.",
+      "source": "Cabinet Secretariat Press Release (May 31, 2014)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q095",
+      "question": "Does the Constitution of India prescribe a 1/10th quorum requirement for meetings of Union Cabinet Committees?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, under Article 100(3)"
+        },
+        {
+          "id": "b",
+          "text": "Yes, under Article 77(3)"
+        },
+        {
+          "id": "c",
+          "text": "No, the 1/10th quorum under Article 100(3) applies to Houses of Parliament, not to Cabinet Committees"
+        },
+        {
+          "id": "d",
+          "text": "Yes, a minimum of 5 Cabinet Ministers is constitutionally mandatory for every committee"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Article 100(3)'s one-tenth quorum applies strictly to sittings of Lok Sabha and Rajya Sabha. Cabinet Committees have no constitutional quorum rule (in fact, ACC has only 2 members total).",
+      "source": "Article 100(3) vs Article 77(3)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q096",
+      "question": "Consider the following statements:\n1. All Cabinet Committees are headed by the Prime Minister.\n2. The Cabinet Committee on Accommodation is headed by the Home Minister.\n3. The Cabinet Committee on Parliamentary Affairs is headed by a senior Cabinet Minister other than the Prime Minister.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 1 is false because Accommodation and Parliamentary Affairs are not headed by the PM. Statements 2 and 3 are correct.",
+      "source": "Cabinet Secretariat Notification"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q097",
+      "question": "Which of the following correctly distinguishes the Cabinet Committee on Economic Affairs (CCEA) from the Monetary Policy Committee (MPC)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CCEA is statutory under the RBI Act, 1934, whereas MPC is extra-constitutional."
+        },
+        {
+          "id": "b",
+          "text": "CCEA is an extra-constitutional executive committee of Union Ministers handling fiscal/economic policy, whereas MPC is a statutory body under the RBI Act, 1934 (Section 45ZB) chaired by the RBI Governor to set the policy repo rate."
+        },
+        {
+          "id": "c",
+          "text": "Both CCEA and MPC are chaired by the Union Finance Minister."
+        },
+        {
+          "id": "d",
+          "text": "MPC approves MSPs, whereas CCEA sets the repo rate."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "CCEA is an extra-constitutional executive body chaired by the PM, whereas MPC is a 6-member statutory committee under the RBI Act (amended 2016) chaired by the RBI Governor to maintain inflation targeting via the repo rate.",
+      "source": "Transaction of Business Rules vs RBI Act, 1934 (Sec 45ZB)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q098",
+      "question": "Although the President of India is the Supreme Commander of the Defence Forces under Article 53(2), operational and strategic policy decisions on defence acquisitions and national security are taken by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President acting independently without ministerial advice"
+        },
+        {
+          "id": "b",
+          "text": "The Cabinet Committee on Security (CCS) / Union Cabinet, on whose aid and advice the President acts under Article 74(1)"
+        },
+        {
+          "id": "c",
+          "text": "The Rajya Sabha Defence Committee alone"
+        },
+        {
+          "id": "d",
+          "text": "The Chief Justice of India"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 53(2) read with Article 74(1), the President's command of the defence forces is exercised in accordance with law and on the aid and advice of the Council of Ministers, operationally driven by the CCS.",
+      "source": "Articles 53(2) & 74(1)"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q099",
+      "question": "Which of the following best illustrates the purpose of constituting an Ad hoc Cabinet Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Permanent annual review of the Union Budget"
+        },
+        {
+          "id": "b",
+          "text": "Handling a sudden, specific inter-ministerial crisis or time-bound policy task (such as a specific price surge, major event coordination, or targeted reform) and dissolving once resolved"
+        },
+        {
+          "id": "c",
+          "text": "Replacing the Election Commission during General Elections"
+        },
+        {
+          "id": "d",
+          "text": "Conducting judicial trials of Union Ministers"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Ad hoc Cabinet Committees are set up for specific, time-bound issues requiring rapid inter-ministerial resolution and are disbanded once their purpose is fulfilled.",
+      "source": "Transaction of Business Rules, 1961 (Art 77(3))"
+    },
+    {
+      "id": "CABINET-COMMITTEES-Q100",
+      "question": "In Indian political practice, how do Cabinet Committees function as an instrument of political management in coalition or multi-party governments?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By constitutionally banning coalition partners from the Union Cabinet"
+        },
+        {
+          "id": "b",
+          "text": "By accommodating senior leaders of key coalition partners on pivotal committees (like CCPA and CCEA) to build consensus and resolve policy disagreements before full Cabinet meetings"
+        },
+        {
+          "id": "c",
+          "text": "By allowing State Governors to vote in Union Cabinet meetings"
+        },
+        {
+          "id": "d",
+          "text": "By suspending the Anti-Defection Law during committee sessions"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Including senior coalition ministers in key Standing Cabinet Committees enables quiet consensus-building and conflict resolution before matters reach the full Cabinet or Parliament.",
+      "source": "Indian Parliamentary Practice"
+    }
+  ]
+}

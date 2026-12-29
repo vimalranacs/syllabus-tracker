@@ -1,0 +1,2614 @@
+{
+  "mockId": "judicial-activism-100",
+  "title": "Judicial Activism",
+  "category": "Indian Polity",
+  "description": "100 MCQs (30 easy, 30 moderate, 40 hard) on Judicial Activism: verified UPPSC RO/ARO PYQs and PYQ-aligned practice questions for the UPPSC Review Officer / Assistant Review Officer exam.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "judicial-activism",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "JUDICIAL-ACTIVISM-Q001",
+      "question": "'Judicial Activism' in India is most closely related to which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Committed Judiciary"
+        },
+        {
+          "id": "b",
+          "text": "Public Interest Litigation (PIL)"
+        },
+        {
+          "id": "c",
+          "text": "Judicial Review of Administrative Tribunals"
+        },
+        {
+          "id": "d",
+          "text": "Independence of Judiciary"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Judicial Activism in India is most closely linked to Public Interest Litigation (PIL) (also called Social Action Litigation), which became the primary vehicle through which courts proactively protected the rights of marginalized groups and directed executive action.",
+      "source": "Articles 32 & 226 (PIL Jurisprudence)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q002",
+      "question": "Who among the following Supreme Court Judges is widely celebrated as the 'Father of Public Interest Litigation (PIL)' in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Justice H.J. Kania"
+        },
+        {
+          "id": "b",
+          "text": "Justice P.N. Bhagwati"
+        },
+        {
+          "id": "c",
+          "text": "Justice A.N. Ray"
+        },
+        {
+          "id": "d",
+          "text": "Justice M. Hidayatullah"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Justice P.N. Bhagwati (alongside Justice V.R. Krishna Iyer) pioneered Public Interest Litigation and epistolary jurisdiction in India during the late 1970s and early 1980s, famously articulating PIL in S.P. Gupta v. Union of India (1981).",
+      "source": "S.P. Gupta v. Union of India (1981)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q003",
+      "question": "The term 'Judicial Activism' was first coined in 1947 in the United States by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chief Justice John Marshall"
+        },
+        {
+          "id": "b",
+          "text": "Arthur Schlesinger Jr."
+        },
+        {
+          "id": "c",
+          "text": "A.V. Dicey"
+        },
+        {
+          "id": "d",
+          "text": "Montesquieu"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "American historian and educator Arthur Schlesinger Jr. coined the term 'judicial activism' in January 1947 in a Fortune magazine article classifying US Supreme Court justices into judicial activists and champions of self-restraint.",
+      "source": "Comparative Constitutional Jurisprudence (USA, 1947)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q004",
+      "question": "What does 'Judicial Activism' broadly denote in Indian constitutional polity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The proactive role played by the judiciary in protecting citizens' rights and promoting justice, often directing the executive or legislature to fulfil constitutional duties"
+        },
+        {
+          "id": "b",
+          "text": "Refusal of courts to hear any case against the government"
+        },
+        {
+          "id": "c",
+          "text": "Subordination of the Supreme Court to the Union Cabinet"
+        },
+        {
+          "id": "d",
+          "text": "Abolition of trial courts in India"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Judicial Activism denotes the proactive role of courts in interpreting constitutional provisions dynamically to safeguard Fundamental Rights and compel executive/legislative accountability.",
+      "source": "Articles 32, 142, 226"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q005",
+      "question": "Which eminent Supreme Court advocate is popularly known as the 'Mother of Public Interest Litigation (PIL)' in India for filing the Hussainara Khatoon (1979) undertrial prisoners petition?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Indira Jaising"
+        },
+        {
+          "id": "b",
+          "text": "Pushpa Kapila Hingorani"
+        },
+        {
+          "id": "c",
+          "text": "Meenakshi Arora"
+        },
+        {
+          "id": "d",
+          "text": "Fathima Beevi"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Pushpa Kapila Hingorani filed the landmark Hussainara Khatoon v. State of Bihar (1979) petition based on a newspaper article, securing the release of ~40,000 undertrial prisoners and earning the title 'Mother of PIL'.",
+      "source": "Hussainara Khatoon v. State of Bihar (1979)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q006",
+      "question": "Which group of Supreme Court Judges laid the foundations of Judicial Activism and PIL in India during the late 1970s and 1980s?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Justices V.R. Krishna Iyer, P.N. Bhagwati, O. Chinnappa Reddy, and D.A. Desai"
+        },
+        {
+          "id": "b",
+          "text": "Justices H.J. Kania, Patanjali Sastri, B.K. Mukherjea, and S.R. Das"
+        },
+        {
+          "id": "c",
+          "text": "Justices A.N. Ray and M.U. Beg"
+        },
+        {
+          "id": "d",
+          "text": "Justices K.N. Singh and L.M. Sharma"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Justices V.R. Krishna Iyer, P.N. Bhagwati, O. Chinnappa Reddy, and D.A. Desai are widely celebrated as the four judicial pioneers who transformed Indian courts through PIL and Judicial Activism.",
+      "source": "M. Laxmikanth, Indian Polity (Judicial Activism)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q007",
+      "question": "Noted Indian jurist Prof. Upendra Baxi preferred to call Indian Public Interest Litigation (PIL) by which term to distinguish it from American PIL?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Social Action Litigation (SAL)"
+        },
+        {
+          "id": "b",
+          "text": "Corporate Interest Litigation"
+        },
+        {
+          "id": "c",
+          "text": "Executive Action Litigation"
+        },
+        {
+          "id": "d",
+          "text": "Commercial Arbitration"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Prof. Upendra Baxi coined the term 'Social Action Litigation (SAL)' to highlight that Indian PIL focused on state repression, poverty, and marginalized groups rather than American-style consumer/civic litigation.",
+      "source": "Constitutional Jurisprudence (Upendra Baxi)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q008",
+      "question": "What does the Latin term 'Suo Motu' mean when exercised by the Supreme Court or a High Court as a tool of Judicial Activism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acting only after the President files a petition"
+        },
+        {
+          "id": "b",
+          "text": "Taking cognizance of a matter on its own motion (without any formal petition from a party), often based on media reports or letters"
+        },
+        {
+          "id": "c",
+          "text": "Dismissing a case without hearing either side"
+        },
+        {
+          "id": "d",
+          "text": "Transferring a case to Parliament"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "'Suo motu' ('on its own motion') empowers constitutional courts to initiate proceedings independently upon noticing grave violations of public rights (e.g., migrant crisis, pollution, custodial violence).",
+      "source": "Articles 32 & 226"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q009",
+      "question": "In India, a Public Interest Litigation (PIL) can be filed in which courts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supreme Court (Article 32) and High Courts (Article 226) only"
+        },
+        {
+          "id": "b",
+          "text": "Any District Court or Magistrate Court"
+        },
+        {
+          "id": "c",
+          "text": "Supreme Court only"
+        },
+        {
+          "id": "d",
+          "text": "Gram Nyayalayas only"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "A PIL can be filed ONLY in the Supreme Court under Article 32 (for Fundamental Rights violations) or in a High Court under Article 226 (for Fundamental Rights or other legal/public rights)—NOT in subordinate/District Courts.",
+      "source": "Articles 32 & 226"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q010",
+      "question": "Like Judicial Review and Judicial Activism, the concept of Public Interest Litigation (PIL) originally emerged in the 1960s in which country?",
+      "options": [
+        {
+          "id": "a",
+          "text": "United Kingdom"
+        },
+        {
+          "id": "b",
+          "text": "United States of America"
+        },
+        {
+          "id": "c",
+          "text": "France"
+        },
+        {
+          "id": "d",
+          "text": "Canada"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Public Interest Litigation originated and developed in the USA in the 1960s to provide legal representation to previously unrepresented groups (poor, environmentalists, consumers, racial minorities) before being adapted uniquely in India in the late 1970s.",
+      "source": "Comparative Constitutional Law"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q011",
+      "question": "What is the conceptual opposite of 'Judicial Activism'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Judicial Review"
+        },
+        {
+          "id": "b",
+          "text": "Judicial Restraint"
+        },
+        {
+          "id": "c",
+          "text": "Judicial Independence"
+        },
+        {
+          "id": "d",
+          "text": "Judicial Accountability"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Judicial Restraint is the philosophy encouraging judges to limit the exercise of their own power, defer to elected legislatures/executives on policy matters, and strike down laws only when clearly unconstitutional.",
+      "source": "Constitutional Jurisprudence"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q012",
+      "question": "When Judicial Activism crosses its legitimate constitutional boundaries and encroaches upon the exclusive policy-making or administrative domains of the Executive and Legislature, it is criticized as:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Judicial Restraint"
+        },
+        {
+          "id": "b",
+          "text": "Judicial Overreach (or Judicial Adventurism)"
+        },
+        {
+          "id": "c",
+          "text": "Judicial Precedent"
+        },
+        {
+          "id": "d",
+          "text": "Judicial Immunity"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "When courts step beyond enforcing rights into micro-managing administration or making pure policy choices (e.g., banning liquor shops on highways or mandating national anthem in cinemas), critics term it 'Judicial Overreach' or 'Judicial Adventurism'.",
+      "source": "Separation of Powers (Article 50)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q013",
+      "question": "Which famous environmental lawyer filed a series of landmark PILs in the Supreme Court resulting in the Taj Trapezium Zone protection, CNG conversion in Delhi, Ganga pollution directives, and the Absolute Liability doctrine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prashant Bhushan"
+        },
+        {
+          "id": "b",
+          "text": "M.C. Mehta"
+        },
+        {
+          "id": "c",
+          "text": "Fali S. Nariman"
+        },
+        {
+          "id": "d",
+          "text": "Harish Salve"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Advocate M.C. Mehta (Ramon Magsaysay Awardee) filed numerous pioneering environmental PILs—Oleum Gas Leak (1986), Ganga Pollution (1987), Taj Trapezium (1996), and Delhi Vehicular Pollution (1998).",
+      "source": "Article 21 (Environmental Jurisprudence)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q014",
+      "question": "Through Judicial Activism (Subhash Kumar v. State of Bihar, 1991; M.C. Mehta cases), the Supreme Court read the 'Right to a Clean and Pollution-Free Environment' into which Fundamental Right?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 14"
+        },
+        {
+          "id": "b",
+          "text": "Article 19(1)(g)"
+        },
+        {
+          "id": "c",
+          "text": "Article 21"
+        },
+        {
+          "id": "d",
+          "text": "Article 25"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "In Subhash Kumar v. State of Bihar (1991), the SC explicitly held that the Right to Life under Article 21 includes the right to enjoyment of pollution-free water and air for full enjoyment of life.",
+      "source": "Article 21; Subhash Kumar (1991)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q015",
+      "question": "Through expansive Judicial Activism under Article 21, the Supreme Court recognized 'Right to Shelter' as a Fundamental Right in which case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chameli Singh v. State of Uttar Pradesh (1996)"
+        },
+        {
+          "id": "b",
+          "text": "A.K. Gopalan v. State of Madras (1950)"
+        },
+        {
+          "id": "c",
+          "text": "Berubari Union Case (1960)"
+        },
+        {
+          "id": "d",
+          "text": "Shankari Prasad Case (1951)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In Chameli Singh v. State of UP (1996), the Supreme Court held that the Right to Life under Article 21 encompasses the Right to Shelter with basic human dignity.",
+      "source": "Article 21; Chameli Singh v. State of UP (1996)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q016",
+      "question": "Which landmark activist judgment recognized 'Right to Free Legal Aid' for indigent accused persons as an essential ingredient of fair procedure under Article 21 (reinforcing DPSP Article 39A)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hussainara Khatoon (1979) & Khatri v. State of Bihar (1981)"
+        },
+        {
+          "id": "b",
+          "text": "ADM Jabalpur (1976)"
+        },
+        {
+          "id": "c",
+          "text": "S.P. Gupta (1981)"
+        },
+        {
+          "id": "d",
+          "text": "Indra Sawhney (1992)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In Hussainara Khatoon (1979) and Khatri (1981, Bhagalpur Blinding Case), the SC made free legal aid at State expense a mandatory Fundamental Right under Article 21 read with Article 39A.",
+      "source": "Articles 21 & 39A; Hussainara Khatoon (1979)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q017",
+      "question": "The famous 'Right to Food' PIL (PUCL v. Union of India, 2001 onwards), which led to universalized Mid-Day Meals in government schools and strengthened PDS/ICDS, invoked which Fundamental Right?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 17"
+        },
+        {
+          "id": "b",
+          "text": "Article 21"
+        },
+        {
+          "id": "c",
+          "text": "Article 28"
+        },
+        {
+          "id": "d",
+          "text": "Article 30"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "In PUCL v. Union of India (2001), the Supreme Court recognized the Right to Food as intrinsic to the Right to Life with dignity under Article 21, issuing continuing orders that eventually culminated in the National Food Security Act, 2013.",
+      "source": "Article 21; PUCL v. Union of India (2001)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q018",
+      "question": "Before Parliament added Article 21A via the 86th Amendment (2002), which activist Supreme Court judgment (1993) declared free education for children up to 14 years to be a Fundamental Right under Article 21?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unni Krishnan v. State of Andhra Pradesh (1993)"
+        },
+        {
+          "id": "b",
+          "text": "Minerva Mills v. Union of India (1980)"
+        },
+        {
+          "id": "c",
+          "text": "S.R. Bommai v. Union of India (1994)"
+        },
+        {
+          "id": "d",
+          "text": "I.R. Coelho v. State of Tamil Nadu (2007)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In Unni Krishnan v. State of AP (1993, modifying Mohini Jain 1992), the Supreme Court read the Right to Free Education up to age 14 into Article 21 (later codified by Parliament as Article 21A in 2002).",
+      "source": "Article 21 & 21A; Unni Krishnan (1993)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q019",
+      "question": "In which 1984 landmark PIL did Justice P.N. Bhagwati treat a letter from an NGO about stone-quarry workers in Haryana as a writ petition under Article 32 to enforce abolition of bonded labour (Article 23)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bandhua Mukti Morcha v. Union of India (1984)"
+        },
+        {
+          "id": "b",
+          "text": "Shayara Bano v. Union of India (2017)"
+        },
+        {
+          "id": "c",
+          "text": "Joseph Shine v. Union of India (2018)"
+        },
+        {
+          "id": "d",
+          "text": "Kihoto Hollohan (1992)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In Bandhua Mukti Morcha v. Union of India (1984), the SC entertained a letter-petition under epistolary jurisdiction, appointed socio-legal commissioners to investigate, and ordered release and rehabilitation of bonded labourers.",
+      "source": "Articles 21, 23, 32; Bandhua Mukti Morcha (1984)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q020",
+      "question": "In Judicial Activism and PIL cases, courts frequently appoint a senior lawyer as an 'Amicus Curiae'. What does this Latin phrase literally mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enemy of the State"
+        },
+        {
+          "id": "b",
+          "text": "Friend of the Court"
+        },
+        {
+          "id": "c",
+          "text": "Representative of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Prosecutor of the Government"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "'Amicus Curiae' literally means 'Friend of the Court'—an impartial expert advocate appointed by the court to assist it with unbiased legal research and arguments in complex public-interest matters.",
+      "source": "Supreme Court PIL Practice"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q021",
+      "question": "In Re: Ramlila Maidan Incident (2012), the Supreme Court expanded Article 21 through Judicial Activism to recognize which basic human need as a Fundamental Right?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Right to Sleep"
+        },
+        {
+          "id": "b",
+          "text": "Right to Own a Car"
+        },
+        {
+          "id": "c",
+          "text": "Right to Foreign Travel Only"
+        },
+        {
+          "id": "d",
+          "text": "Right to Strike"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In In re Ramlila Maidan Incident (2012), the Supreme Court held that 'Right to Sleep' is a basic biological necessity and a Fundamental Right under Article 21.",
+      "source": "Article 21; Ramlila Maidan Incident (2012)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q022",
+      "question": "In Common Cause v. Union of India (2018), a 5-judge Constitution Bench expanded Article 21 to recognize:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Active euthanasia only"
+        },
+        {
+          "id": "b",
+          "text": "Right to die with dignity, legalizing passive euthanasia and 'Living Wills' (Advance Medical Directives)"
+        },
+        {
+          "id": "c",
+          "text": "Abolition of all hospitals"
+        },
+        {
+          "id": "d",
+          "text": "Ban on organ donation"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "In Common Cause (2018, building on Aruna Shanbaug 2011), the SC held that Right to Life with dignity under Article 21 includes the right to die with dignity, permitting passive euthanasia and advance medical directives (Living Wills).",
+      "source": "Article 21; Common Cause (2018)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q023",
+      "question": "In which 2014 landmark activist judgment did the Supreme Court recognize transgender persons as the 'Third Gender' and affirm their Fundamental Rights under Articles 14, 15, 19, and 21?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NALSA v. Union of India (2014)"
+        },
+        {
+          "id": "b",
+          "text": "Navtej Singh Johar (2018)"
+        },
+        {
+          "id": "c",
+          "text": "Shreya Singhal (2015)"
+        },
+        {
+          "id": "d",
+          "text": "Vishaka (1997)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In National Legal Services Authority (NALSA) v. Union of India (2014), the SC recognized transgender persons as the 'Third Gender', affirmed self-identification of gender, and directed Centre and States to treat them as socially and educationally backward for welfare/quotas.",
+      "source": "Articles 14, 15, 19, 21; NALSA v. Union of India (2014)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q024",
+      "question": "In Paschim Banga Khet Mazdoor Samity v. State of West Bengal (1996), the Supreme Court held that failure of government hospitals to provide timely emergency medical treatment violates:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 19(1)(a)"
+        },
+        {
+          "id": "b",
+          "text": "Article 21 (Right to Life includes Right to Health / Emergency Medical Care)"
+        },
+        {
+          "id": "c",
+          "text": "Article 25"
+        },
+        {
+          "id": "d",
+          "text": "Article 300A"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "In Paschim Banga Khet Mazdoor Samity (1996), the SC ruled that providing adequate emergency medical care in government hospitals is a constitutional obligation of a welfare State under Article 21 and awarded compensation.",
+      "source": "Article 21; Paschim Banga Khet Mazdoor Samity (1996)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q025",
+      "question": "In Sunil Batra v. Delhi Administration (1978 & 1980), the Supreme Court exercised Judicial Activism (acting on a prisoner's letter) to rule that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prisoners lose all Fundamental Rights upon entering jail"
+        },
+        {
+          "id": "b",
+          "text": "Fundamental Rights do NOT flee the person as they enter prison—bar fetters, solitary confinement, and torture violate Article 21"
+        },
+        {
+          "id": "c",
+          "text": "Prisons should be abolished immediately"
+        },
+        {
+          "id": "d",
+          "text": "Only white-collar prisoners retain Article 21"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Justices V.R. Krishna Iyer and D.A. Desai held in Sunil Batra (1978/1980) that prisoners retain all Fundamental Rights consistent with incarceration, barring arbitrary solitary confinement and iron fetters.",
+      "source": "Article 21; Sunil Batra (1978)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q026",
+      "question": "In Anuradha Bhasin v. Union of India (2020), the Supreme Court held that freedom of speech and expression and freedom of trade/profession over the Internet are protected under:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 19(1)(a) and Article 19(1)(g), and indefinite internet suspension is impermissible"
+        },
+        {
+          "id": "b",
+          "text": "Article 324"
+        },
+        {
+          "id": "c",
+          "text": "Article 280"
+        },
+        {
+          "id": "d",
+          "text": "Article 312"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In Anuradha Bhasin (2020), the SC held that using the internet to exercise free speech (Art 19(1)(a)) and profession/trade (Art 19(1)(g)) is constitutionally protected, and indefinite internet shutdowns fail the proportionality test.",
+      "source": "Article 19(1)(a) & 19(1)(g); Anuradha Bhasin (2020)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q027",
+      "question": "In People's Union for Civil Liberties (PUCL) v. Union of India (2013), the Supreme Court directed the Election Commission to introduce which button on Electronic Voting Machines (EVMs) to uphold voters' freedom of expression under Article 19(1)(a)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recall Button"
+        },
+        {
+          "id": "b",
+          "text": "NOTA (None of the Above)"
+        },
+        {
+          "id": "c",
+          "text": "Right to Reject & Re-poll Button"
+        },
+        {
+          "id": "d",
+          "text": "Proxy Vote Button"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "In PUCL (2013), the SC directed ECI to provide a 'None of the Above (NOTA)' option on EVMs/ballot papers so voters can exercise their negative vote secretly under Article 19(1)(a).",
+      "source": "Article 19(1)(a); PUCL v. Union of India (2013)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q028",
+      "question": "In Union of India v. Association for Democratic Reforms (2002), the Supreme Court exercised Judicial Activism under Article 19(1)(a) to mandate that every candidate contesting Parliament or Assembly elections must disclose:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their criminal antecedents, financial assets & liabilities, and educational qualifications via affidavit"
+        },
+        {
+          "id": "b",
+          "text": "Their personal medical history only"
+        },
+        {
+          "id": "c",
+          "text": "Their family's caste certificate only"
+        },
+        {
+          "id": "d",
+          "text": "Their foreign travel itinerary for the next 5 years"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In ADR (2002) and PUCL (2003), the SC held that voters' Right to Know under Article 19(1)(a) requires candidates to file sworn affidavits disclosing criminal cases, assets/liabilities, and educational qualifications.",
+      "source": "Article 19(1)(a); ADR v. Union of India (2002)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q029",
+      "question": "In M.C. Mehta v. State of Tamil Nadu (1996, Sivakasi Match Factory Case), the Supreme Court issued activist directives under Article 24 to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ban child labour in hazardous industries, impose a Rs. 20,000 per child employer penalty into a Child Labour Rehabilitation-cum-Welfare Fund, and ensure alternative employment for an adult in the family"
+        },
+        {
+          "id": "b",
+          "text": "Lower the minimum working age to 10 years"
+        },
+        {
+          "id": "c",
+          "text": "Close all factories in Tamil Nadu permanently"
+        },
+        {
+          "id": "d",
+          "text": "Repeal Article 24"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In M.C. Mehta v. State of TN (1996), the SC gave teeth to Article 24 by ordering employers of child labour in hazardous industries to pay Rs. 20,000 per child into a welfare fund alongside education and adult employment measures.",
+      "source": "Article 24; M.C. Mehta v. State of TN (1996)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q030",
+      "question": "In M.K. Ranjitsinh v. Union of India (March 2024, Great Indian Bustard Case), the Supreme Court expanded Judicial Activism to recognize which emerging right as a distinct Fundamental Right under Articles 14 and 21?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Right to be free from the adverse effects of Climate Change"
+        },
+        {
+          "id": "b",
+          "text": "Right to Free Air Travel"
+        },
+        {
+          "id": "c",
+          "text": "Right to Unlimited Carbon Emissions"
+        },
+        {
+          "id": "d",
+          "text": "Right to Own Wildlife"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "In M.K. Ranjitsinh (2024), a 3-judge bench headed by CJI D.Y. Chandrachud explicitly recognized the 'Right to be free from the adverse effects of climate change' as a distinct Fundamental Right flowing from Articles 14 and 21.",
+      "source": "Articles 14 & 21; M.K. Ranjitsinh (2024)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q031",
+      "question": "Under the traditional rule of 'Locus Standi', who is permitted to approach a court for legal remedy, and how did Judicial Activism modify it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traditional rule allowed anyone; Judicial Activism restricted it only to the aggrieved person."
+        },
+        {
+          "id": "b",
+          "text": "Traditional rule allowed only the aggrieved person whose legal right was infringed; Judicial Activism relaxed it so any public-spirited citizen can move the court on behalf of disadvantaged groups."
+        },
+        {
+          "id": "c",
+          "text": "Traditional rule allowed only Members of Parliament; Judicial Activism opened it to Ministers."
+        },
+        {
+          "id": "d",
+          "text": "Traditional rule applied only to criminal trials; Judicial Activism abolished it in criminal law."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Traditional locus standi restricted court access to the person directly aggrieved. Through PIL and Judicial Activism, the Supreme Court relaxed locus standi so any public-spirited individual or organization can approach the court on behalf of persons unable to do so due to poverty, disability, or social disadvantage.",
+      "source": "Articles 32 & 226; S.P. Gupta (1981)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q032",
+      "question": "Which of the following is recognized as the first reported Public Interest Litigation (PIL) case in India, leading to the release of thousands of undertrial prisoners and recognizing the right to speedy trial under Article 21?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kesavananda Bharati v. State of Kerala (1973)"
+        },
+        {
+          "id": "b",
+          "text": "Hussainara Khatoon v. State of Bihar (1979)"
+        },
+        {
+          "id": "c",
+          "text": "Vishaka v. State of Rajasthan (1997)"
+        },
+        {
+          "id": "d",
+          "text": "K.S. Puttaswamy v. Union of India (2017)"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Hussainara Khatoon v. State of Bihar (1979), filed by advocate Pushpa Kapila Hingorani (popularly called the 'Mother of PIL') based on a newspaper report, is the first reported PIL in India. It recognized the right to speedy trial and free legal aid as integral to Article 21.",
+      "source": "Article 21; Hussainara Khatoon v. State of Bihar (1979)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q033",
+      "question": "Which landmark Supreme Court judgment is cited as the classic example of 'Judicial Legislation' (a proactive form of Judicial Activism) where the Court laid down binding guidelines on preventing sexual harassment of women at the workplace in the absence of parliamentary law?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shah Bano Begum Case (1985)"
+        },
+        {
+          "id": "b",
+          "text": "Vishaka v. State of Rajasthan (1997)"
+        },
+        {
+          "id": "c",
+          "text": "Olga Tellis v. Bombay Municipal Corporation (1985)"
+        },
+        {
+          "id": "d",
+          "text": "Indra Sawhney v. Union of India (1992)"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In Vishaka v. State of Rajasthan (1997), noting a legislative vacuum, the Supreme Court invoked Articles 14, 15, 19(1)(g), 21, and 141 alongside the UN CEDAW convention to lay down binding workplace sexual harassment guidelines that operated as law until Parliament enacted the POSH Act, 2013.",
+      "source": "Articles 14, 15, 19(1)(g), 21, 141; Vishaka v. State of Rajasthan (1997)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q034",
+      "question": "What is 'Continuing Mandamus', a signature procedural innovation of Indian Judicial Activism famously used in Vineet Narain v. Union of India (1997, Jain Hawala Case)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A writ that is dismissed on the very first hearing"
+        },
+        {
+          "id": "b",
+          "text": "Keeping a PIL petition pending on the court's docket while issuing periodic interim directions and monitoring compliance reports from executive agencies (such as CBI/ED) over months or years"
+        },
+        {
+          "id": "c",
+          "text": "A mandamus issued against the Supreme Court itself"
+        },
+        {
+          "id": "d",
+          "text": "A permanent ban on filing any future writ petitions"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In 'Continuing Mandamus' (pioneered in Vineet Narain, 1997 and Bandhua Mukti Morcha, 1984), instead of disposing of a case with one final order, the court monitors ongoing executive compliance through periodic status reports and directions.",
+      "source": "Articles 32 & 142; Vineet Narain (1997)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q035",
+      "question": "Which landmark 1997 activist judgment struck down the 'Single Directive' (requiring prior government sanction to probe senior bureaucrats) and directed that the Central Vigilance Commission (CVC) be conferred statutory status to oversee the CBI?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vineet Narain v. Union of India (1997)"
+        },
+        {
+          "id": "b",
+          "text": "Prakash Singh v. Union of India (2006)"
+        },
+        {
+          "id": "c",
+          "text": "Vishaka v. State of Rajasthan (1997)"
+        },
+        {
+          "id": "d",
+          "text": "D.K. Basu v. State of West Bengal (1997)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In Vineet Narain (1997, Jain Hawala Case), the SC used continuing mandamus to insulate the CBI/ED from political interference, struck down the Single Directive, and mandated statutory status for the CVC (leading to the CVC Act, 2003).",
+      "source": "Article 32 & 142; Vineet Narain (1997)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q036",
+      "question": "In Prakash Singh v. Union of India (2006), the Supreme Court issued seven binding directives to overhaul policing in India. Which of the following was NOT one of those directives?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constituting a State Security Commission to insulate police from unwarranted political pressure"
+        },
+        {
+          "id": "b",
+          "text": "Fixing a minimum two-year tenure for the Director General of Police (DGP) selected from a UPSC panel"
+        },
+        {
+          "id": "c",
+          "text": "Separating investigation wing from law-and-order wing"
+        },
+        {
+          "id": "d",
+          "text": "Placing all State Police forces directly under the Supreme Court Registrar"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "The 7 Prakash Singh directives included: State Security Commission, minimum 2-year DGP tenure via UPSC panel, minimum 2-year tenure for SPs/SHOs, separation of investigation & law-and-order, Police Establishment Board, Police Complaints Authority, and National Security Commission. Police remain a State executive subject, never placed under the SC Registrar.",
+      "source": "Prakash Singh v. Union of India (2006)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q037",
+      "question": "In D.K. Basu v. State of West Bengal (1997), the Supreme Court laid down 11 mandatory guidelines to prevent custodial torture and illegal detention (later incorporated into CrPC / BNSS). Which of the following is included in those guidelines?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arresting officers must wear clear name tags, prepare an arrest memo attested by a witness/family member, inform a relative/friend of the arrest, and ensure medical examination every 48 hours"
+        },
+        {
+          "id": "b",
+          "text": "Police may detain any suspect for 30 days without informing any family member"
+        },
+        {
+          "id": "c",
+          "text": "Confessions made to police officers in custody are automatically admissible as sole proof of guilt"
+        },
+        {
+          "id": "d",
+          "text": "Arrested persons are barred from meeting a lawyer during interrogation"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "D.K. Basu (1997) mandated clear officer identification, attested arrest memos, informing a relative/friend, periodic 48-hour medical checks, inspection memo, and right to meet a lawyer during interrogation (though not throughout).",
+      "source": "Articles 21 & 22; D.K. Basu (1997)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q038",
+      "question": "In M.C. Mehta v. Union of India (1986, Shriram Foods / Oleum Gas Leak Case), how did Justice P.N. Bhagwati's 'Doctrine of Absolute Liability' go beyond the British 'Strict Liability' rule (Rylands v. Fletcher, 1868)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absolute Liability allows NO exceptions (unlike Strict Liability's defences like Act of God or third-party sabotage) and links compensation directly to the enterprise's financial capacity to pay"
+        },
+        {
+          "id": "b",
+          "text": "Absolute Liability exempts all government companies from paying compensation"
+        },
+        {
+          "id": "c",
+          "text": "Absolute Liability caps compensation at Rs. 1 lakh"
+        },
+        {
+          "id": "d",
+          "text": "Absolute Liability applies only to road accidents"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In the 1986 Oleum Gas Leak case, the SC created an indigenous Indian tort doctrine—Absolute Liability—holding hazardous enterprises strictly liable with ZERO exceptions and scaling compensation to the enterprise's deep pockets for deterrent effect.",
+      "source": "Article 21 & 32; M.C. Mehta (1986, Oleum Gas Leak)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q039",
+      "question": "In M.C. Mehta v. Kamal Nath (1997, Span Motels Case), the Supreme Court imported which environmental doctrine into Indian jurisprudence, holding that natural resources (rivers, forests, air, sea) are held by the State as a trustee for public enjoyment rather than private commercial ownership?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doctrine of Eclipse"
+        },
+        {
+          "id": "b",
+          "text": "Public Trust Doctrine"
+        },
+        {
+          "id": "c",
+          "text": "Doctrine of Pleasure"
+        },
+        {
+          "id": "d",
+          "text": "Doctrine of Waiver"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In M.C. Mehta v. Kamal Nath (1997), the SC applied the 'Public Trust Doctrine' to quash a lease allowing a motel to divert the Beas River flow, ruling that the State is a trustee of natural resources for the public.",
+      "source": "Article 21; M.C. Mehta v. Kamal Nath (1997)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q040",
+      "question": "In Vellore Citizens' Welfare Forum v. Union of India (1996, Tamil Nadu Tanneries Case), the Supreme Court declared which two international environmental principles to be part of the domestic law of India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Precautionary Principle and Polluter Pays Principle (as part of Sustainable Development)"
+        },
+        {
+          "id": "b",
+          "text": "Doctrine of Laissez-Faire and Caveat Emptor"
+        },
+        {
+          "id": "c",
+          "text": "Doctrine of Sovereign Immunity and Act of State"
+        },
+        {
+          "id": "d",
+          "text": "Doctrine of Prospective Overruling and Severability"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In Vellore Citizens' Welfare Forum (1996), the SC read Sustainable Development, the Precautionary Principle (where environmental threat exists, lack of full scientific certainty is no excuse to delay preventive action), and the Polluter Pays Principle into Articles 21, 48A, and 51A(g).",
+      "source": "Articles 21, 48A, 51A(g); Vellore Citizens' Welfare Forum (1996)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q041",
+      "question": "In Rudul Sah v. State of Bihar (1983, where a prisoner was illegally kept in jail for 14 years AFTER acquittal), what groundbreaking activist remedy did the Supreme Court innovate under Article 32?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Awarding direct monetary compensation ('constitutional tort' / public law remedy) under Article 32 for egregious violations of Article 21 without forcing the victim to file a slow civil suit"
+        },
+        {
+          "id": "b",
+          "text": "Impeaching the Chief Minister of Bihar"
+        },
+        {
+          "id": "c",
+          "text": "Suspending the Bihar Legislative Assembly"
+        },
+        {
+          "id": "d",
+          "text": "Abolishing the Indian Penal Code"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In Rudul Sah (1983) (and later Nilabati Behera v. State of Orissa, 1993 for custodial death), the SC innovated public-law monetary compensation directly under Article 32/226 as a palliative and deterrent for Fundamental Right violations.",
+      "source": "Articles 21 & 32; Rudul Sah (1983); Nilabati Behera (1993)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q042",
+      "question": "Why was the Supreme Court's 2016 order banning all liquor vends within 500 metres of National and State Highways (State of Tamil Nadu v. K. Balu) frequently cited by constitutional scholars as an example of 'Judicial Overreach'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because it directly entered executive/legislative fiscal and excise policy-making (State List Entry 8) using Article 142, causing massive state revenue loss and job disruption, before the Court itself later diluted it for municipal areas"
+        },
+        {
+          "id": "b",
+          "text": "Because the Supreme Court lacked jurisdiction over Tamil Nadu"
+        },
+        {
+          "id": "c",
+          "text": "Because alcohol is a Fundamental Right under Article 19"
+        },
+        {
+          "id": "d",
+          "text": "Because the order was passed by a District Magistrate"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Critics cited the 500-metre highway liquor ban as Judicial Overreach because regulating intoxicating liquors is an exclusive State legislative/executive domain (Seventh Schedule List II, Entry 8) and the Court set an arbitrary 500m policy distance via Article 142.",
+      "source": "Article 142; Separation of Powers Debate"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q043",
+      "question": "Another widely debated instance of Judicial Activism/Overreach occurred in Shyam Narayan Chouksey v. Union of India (2016), where the Supreme Court mandated playing the National Anthem before every movie in cinema halls. What happened in January 2018?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Court made it punishable by life imprisonment."
+        },
+        {
+          "id": "b",
+          "text": "The Supreme Court modified its own 2016 order to make playing the National Anthem in cinema halls OPTIONAL rather than mandatory, leaving policy formulation to the Union Government."
+        },
+        {
+          "id": "c",
+          "text": "Parliament amended Article 51A to ban cinema halls."
+        },
+        {
+          "id": "d",
+          "text": "The order was extended to all private homes."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In January 2018, the Supreme Court stepped back from its 2016 interim directive, clarifying that playing the National Anthem in cinemas is optional and deferring to the executive committee on flag/anthem policy.",
+      "source": "Article 51A(a); Shyam Narayan Chouksey (2016/2018)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q044",
+      "question": "Prof. Upendra Baxi identified several 'activators of judicial activism' (groups who approach courts to trigger proactive intervention). Which of the following is a primary activator in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Civil rights groups, environmental action groups, women's rights groups, consumer rights groups, and bonded/unorganized labour groups"
+        },
+        {
+          "id": "b",
+          "text": "Foreign intelligence agencies"
+        },
+        {
+          "id": "c",
+          "text": "Military juntas"
+        },
+        {
+          "id": "d",
+          "text": "Monarchical councils"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Laxmikanth cites Upendra Baxi's typology of activators: civil rights activists, people's rights activists, consumer rights groups, bonded labour groups, citizens for environmental action, and women/child rights groups.",
+      "source": "M. Laxmikanth, Indian Polity (Judicial Activism)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q045",
+      "question": "To curb 'Publicity Interest Litigation', 'Private Interest Litigation', and 'Paisa Interest Litigation' (frivolous PILs), what measures did the Supreme Court mandate in State of Uttaranchal v. Balwant Singh Chaufal (2010)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verify credentials of the petitioner, verify prima facie correctness of contents, ensure substantial public interest is involved, and impose exemplary heavy costs on frivolous or mala fide PILs"
+        },
+        {
+          "id": "b",
+          "text": "Ban all PILs filed by citizens permanently"
+        },
+        {
+          "id": "c",
+          "text": "Charge a Rs. 10 lakh court fee on every PIL"
+        },
+        {
+          "id": "d",
+          "text": "Require prior approval of the Prime Minister before filing a PIL"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In Balwant Singh Chaufal (2010), the SC laid down 8 strict guidelines to preserve the purity of PIL—checking petitioner credentials, verifying bona fides, prioritizing genuine public interest, and imposing exemplary costs on busybodies/frivolous litigants.",
+      "source": "State of Uttaranchal v. Balwant Singh Chaufal (2010)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q046",
+      "question": "The judicial activism movement for access to justice and free legal aid under Articles 21 and 39A contributed directly to Parliament enacting which landmark 1987 statute establishing NALSA and Lok Adalats?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Legal Services Authorities Act, 1987"
+        },
+        {
+          "id": "b",
+          "text": "Consumer Protection Act, 1986"
+        },
+        {
+          "id": "c",
+          "text": "Environment Protection Act, 1986"
+        },
+        {
+          "id": "d",
+          "text": "Right to Information Act, 2005"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Justice P.N. Bhagwati chaired the Committee for Implementing Legal Aid Schemes (CILAS), paving the way for the Legal Services Authorities Act, 1987 (creating NALSA, SLSAs, DLSAs, and statutory Lok Adalats).",
+      "source": "Article 39A; Legal Services Authorities Act, 1987"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q047",
+      "question": "Which of the following factors is widely cited as a primary cause for the rise of Judicial Activism in India since the late 1970s?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Executive lethargy/inaction, legislative vacuum on emerging social issues, judicial enthusiasm to protect marginalized groups, and the expansive language of Articles 21, 32, 142, and 226"
+        },
+        {
+          "id": "b",
+          "text": "Abolition of Parliament in 1977"
+        },
+        {
+          "id": "c",
+          "text": "Deletion of Fundamental Rights in 1978"
+        },
+        {
+          "id": "d",
+          "text": "Replacement of the Constitution in 1980"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Constitutional scholars attribute Indian Judicial Activism to: (1) executive apathy/failure to enforce existing laws, (2) legislative vacuum (e.g., Vishaka), (3) post-Emergency judicial atonement for ADM Jabalpur, and (4) wide constitutional powers under Articles 21, 32, 142, and 226.",
+      "source": "Indian Constitutional Politics"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q048",
+      "question": "Scholars frequently observe that the Supreme Court's surge in Judicial Activism and PIL from 1978 onwards (Maneka Gandhi, Hussainara Khatoon, Sunil Batra) was partly driven by institutional atonement for which infamous 1976 Emergency-era judgment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kesavananda Bharati (1973)"
+        },
+        {
+          "id": "b",
+          "text": "ADM Jabalpur v. Shivkant Shukla (1976, Habeas Corpus Case)"
+        },
+        {
+          "id": "c",
+          "text": "Golaknath (1967)"
+        },
+        {
+          "id": "d",
+          "text": "Berubari Union (1960)"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In ADM Jabalpur (1976), a 4:1 majority (with Justice H.R. Khanna's lone heroic dissent) held that even the Right to Life under Article 21 could be suspended during Emergency. After the Emergency ended, the Court redeemed its credibility through Maneka Gandhi (1978) and the PIL/Judicial Activism revolution.",
+      "source": "ADM Jabalpur (1976) -> Maneka Gandhi (1978)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q049",
+      "question": "In Sheela Barse v. State of Maharashtra (1983), the Supreme Court acted on a journalist's letter highlighting custodial violence against women prisoners in police lock-ups to issue activist guidelines including:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Separate lock-ups for female suspects guarded by female constables, mandatory interrogation only in presence of female police officers, and immediate intimation to legal aid committees"
+        },
+        {
+          "id": "b",
+          "text": "Banning journalists from writing about prisons"
+        },
+        {
+          "id": "c",
+          "text": "Allowing police to detain women without judicial remand"
+        },
+        {
+          "id": "d",
+          "text": "Transferring all prisons to private companies"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Sheela Barse (1983) is a classic epistolary PIL establishing dedicated safeguards for women and juvenile prisoners in police custody.",
+      "source": "Articles 21 & 39A; Sheela Barse (1983)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q050",
+      "question": "Through activist interpretation of Article 21 starting with Hussainara Khatoon (1979) and Abdul Rehman Antulay (1992), the Supreme Court established that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Right to a reasonably speedy trial is an intrinsic Fundamental Right under Article 21, covering all stages from investigation to appeal"
+        },
+        {
+          "id": "b",
+          "text": "Undertrials can be detained indefinitely without trial"
+        },
+        {
+          "id": "c",
+          "text": "Speedy trial applies only to civil property suits"
+        },
+        {
+          "id": "d",
+          "text": "Only High Court judges are entitled to speedy trial"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "The SC held in Hussainara Khatoon (1979) and A.R. Antulay (1992) that speedy trial is an inalienable part of 'reasonable, fair, and just' procedure under Article 21.",
+      "source": "Article 21; Hussainara Khatoon (1979); A.R. Antulay (1992)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q051",
+      "question": "In Centre for Public Interest Litigation (CPIL) v. Union of India (2012, 2G Spectrum Case), the Supreme Court exercised Judicial Activism over natural resource allocation to hold that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Natural resources (like telecom spectrum) are public goods held under the Public Trust Doctrine, cancelling 122 arbitrary 'first-come, first-served' 2G licences and stressing transparent/auction-based allocation"
+        },
+        {
+          "id": "b",
+          "text": "Spectrum belongs privately to telecom CEOs"
+        },
+        {
+          "id": "c",
+          "text": "Courts cannot cancel arbitrary executive licences"
+        },
+        {
+          "id": "d",
+          "text": "Only the Rajya Sabha can allocate telecom spectrum"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Applying the Public Trust Doctrine and Article 14, the SC cancelled 122 2G licences granted arbitrarily in 2008 (later clarifying in the 2012 Presidential Reference that while auction is preferred for revenue maximization, it is not the sole constitutional mandate for every natural resource if a transparent non-arbitrary policy serves public good).",
+      "source": "Article 14; Public Trust Doctrine; CPIL v. Union of India (2012)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q052",
+      "question": "Critics and scholars debate Judicial Activism in religious reform cases (such as Indian Young Lawyers Association v. State of Kerala, 2018 — Sabarimala Temple entry) because:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courts apply the 'Essential Religious Practices (ERP) Test'—originally articulated in the Shirur Mutt Case (1954)—to decide which religious practices are protected under Articles 25–26, raising debates on whether secular judges should adjudicate theological essentials vs constitutional equality"
+        },
+        {
+          "id": "b",
+          "text": "Articles 25 and 26 were repealed in 2018"
+        },
+        {
+          "id": "c",
+          "text": "Courts banned all temple visits across India"
+        },
+        {
+          "id": "d",
+          "text": "The Essential Religious Practices test was invented by Parliament in 2015"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "The ERP test (Shirur Mutt, 1954) allows courts to separate core religious tenets from secular/discriminatory practices; in Sabarimala (2018), a 4:1 majority lifted the age-based ban on women, later referred in Kantaru Rajeevaru (2019) to a 9-judge bench to clarify the scope of judicial intervention in religious practices.",
+      "source": "Articles 14, 15, 25, 26; Shirur Mutt (1954); Sabarimala (2018)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q053",
+      "question": "In Shafin Jahan v. Asokan K.M. (2018, Hadiya Case) and Shakti Vahini v. Union of India (2018, Khap Panchayat Case), the Supreme Court affirmed through Judicial Activism that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "An adult's right to choose their own life partner (irrespective of caste or religion) is an integral part of personal liberty and dignity under Article 21, and Khap Panchayats interfering with consenting adults' marriages are completely illegal"
+        },
+        {
+          "id": "b",
+          "text": "Parental consent is legally mandatory for adults above 25 years to marry"
+        },
+        {
+          "id": "c",
+          "text": "Khap Panchayats have constitutional status under Article 243"
+        },
+        {
+          "id": "d",
+          "text": "Inter-caste marriages require High Court permission"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Both 2018 judgments strongly protected individual autonomy under Articles 19 and 21, issuing preventive, remedial, and punitive guidelines against honour killings and extra-constitutional Khap diktats.",
+      "source": "Article 21; Shafin Jahan (2018); Shakti Vahini (2018)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q054",
+      "question": "The Vishaka Guidelines laid down by the Supreme Court through Judicial Legislation in 1997 were eventually replaced by which comprehensive Act of Parliament 16 years later?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Protection of Women from Domestic Violence Act, 2005"
+        },
+        {
+          "id": "b",
+          "text": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act)"
+        },
+        {
+          "id": "c",
+          "text": "Dowry Prohibition Act, 1961"
+        },
+        {
+          "id": "d",
+          "text": "Maternity Benefit Act, 1961"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "In 2013, Parliament enacted the POSH Act, 2013, codifying and expanding the 1997 Vishaka Guidelines (including Internal Complaints Committees and Local Complaints Committees).",
+      "source": "Vishaka (1997) -> POSH Act, 2013"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q055",
+      "question": "In November 2024 (In Re: Directions in the Matter of Demolition of Structures), the Supreme Court exercised Judicial Activism under Article 142 to issue pan-India binding guidelines against punitive 'bulldozer demolitions' of properties of accused persons, holding that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Executive cannot become judge, jury, and executioner; demolishing homes merely because a family member is accused/convicted violates Rule of Law, Separation of Powers, and Right to Shelter (Article 21), requiring 15 days' prior show-cause notice and reasoned speaking orders"
+        },
+        {
+          "id": "b",
+          "text": "Municipal authorities can demolish any accused person's house without notice within 24 hours"
+        },
+        {
+          "id": "c",
+          "text": "Only the Supreme Court can approve building permits nationwide"
+        },
+        {
+          "id": "d",
+          "text": "Unauthorized encroachments on public roads or railway land can never be removed"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In Nov 2024, the SC laid down strict pan-India due-process guidelines (15-day notice, personal hearing, reasoned order, 15-day appeal window, videography) while explicitly clarifying that the guidelines do NOT protect unauthorized structures on public roads, footpaths, water bodies, or railway lines.",
+      "source": "Articles 14, 21, 142; In Re: Demolition of Structures (Nov 2024)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q056",
+      "question": "Even after Judicial Activism relaxed the rule of 'locus standi' for PIL, which type of petitioner will the Supreme Court refuse to entertain in a PIL?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A public-spirited citizen acting bona fide for bonded labourers"
+        },
+        {
+          "id": "b",
+          "text": "A meddlesome interloper acting for personal gain, private profit, political vendetta, or publicity"
+        },
+        {
+          "id": "c",
+          "text": "A registered NGO highlighting prison torture"
+        },
+        {
+          "id": "d",
+          "text": "A journalist writing about starving communities"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "As Justice P.N. Bhagwati famously cautioned in S.P. Gupta (1981) and Janata Dal v. H.S. Chowdhary (1992), PIL is open ONLY to bona fide public-spirited persons—never to busybodies or meddlesome interlopers driven by personal gain, private malice, or political oblique motives.",
+      "source": "S.P. Gupta (1981); Janata Dal v. H.S. Chowdhary (1992)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q057",
+      "question": "Which classic judicial activism intervention in the late 1990s (M.C. Mehta v. Union of India, 1998) mandated the conversion of Delhi's entire public transport fleet (buses, autos, taxis) to Compressed Natural Gas (CNG) and set up the Environment Pollution (Prevention and Control) Authority (EPCA)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Delhi Vehicular Pollution PIL (1998)"
+        },
+        {
+          "id": "b",
+          "text": "Narmada Bachao Andolan Case (2000)"
+        },
+        {
+          "id": "c",
+          "text": "T.N. Godavarman Forest Case (1996)"
+        },
+        {
+          "id": "d",
+          "text": "Olga Tellis Case (1985)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "In the Delhi Vehicular Pollution PIL (1998), the SC used continuing mandamus to mandate CNG conversion for Delhi public transport to protect citizens' Right to Clean Air under Article 21.",
+      "source": "Article 21; M.C. Mehta (Delhi Vehicular Pollution, 1998)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q058",
+      "question": "Which long-running Supreme Court continuing-mandamus PIL (since 1996) expanded the legal definition of 'forest' to its dictionary meaning irrespective of ownership, created the Central Empowered Committee (CEC), and led to the Compensatory Afforestation Fund (CAMPA)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T.N. Godavarman Thirumulpad v. Union of India (1996)"
+        },
+        {
+          "id": "b",
+          "text": "Hussainara Khatoon v. State of Bihar (1979)"
+        },
+        {
+          "id": "c",
+          "text": "Vishaka v. State of Rajasthan (1997)"
+        },
+        {
+          "id": "d",
+          "text": "Vineet Narain v. Union of India (1997)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "T.N. Godavarman (1996) is India's longest-running environmental continuing-mandamus PIL, defining 'forest' broadly by dictionary meaning, establishing the CEC, and driving the CAMPA Act, 2016.",
+      "source": "Article 21 & 48A; T.N. Godavarman (1996)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q059",
+      "question": "Although Directive Principles of State Policy (Part IV) are non-justiciable under Article 37, how has Judicial Activism effectively made several DPSPs enforceable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By repealing Article 37"
+        },
+        {
+          "id": "b",
+          "text": "By reading key DPSPs (such as equal pay, free legal aid Art 39A, early childhood/education Art 45, nutrition Art 47, environment Art 48A) into the expansive Right to Life with dignity under Article 21"
+        },
+        {
+          "id": "c",
+          "text": "By moving Part IV into the Ninth Schedule"
+        },
+        {
+          "id": "d",
+          "text": "By abolishing Part III Fundamental Rights"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Through harmonious construction and Article 21 expansion, courts have elevated core DPSP goals (Art 39A legal aid, Art 45 education, Art 47 health/nutrition, Art 48A environment) into enforceable facets of Article 21.",
+      "source": "Articles 21, 37, 39A, 45, 47, 48A"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q060",
+      "question": "Which Article in the Directive Principles of State Policy (Part IV) directs the State to take steps to separate the judiciary from the executive in the public services of the State—a core principle invoked in debates on Judicial Activism vs Judicial Overreach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 40"
+        },
+        {
+          "id": "b",
+          "text": "Article 44"
+        },
+        {
+          "id": "c",
+          "text": "Article 48A"
+        },
+        {
+          "id": "d",
+          "text": "Article 50"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Article 50 directs the State to separate the judiciary from the executive in the public services of the State, anchoring the constitutional doctrine of Separation of Powers.",
+      "source": "Article 50"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q061",
+      "question": "What does the term 'Epistolary Jurisdiction' signify in the context of Judicial Activism in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The exclusive jurisdiction of the Supreme Court to hear election petitions of the President"
+        },
+        {
+          "id": "b",
+          "text": "The practice of higher courts treating ordinary letters, postcards, or telegrams addressed to them as formal writ petitions (PILs)"
+        },
+        {
+          "id": "c",
+          "text": "The power of High Courts to supervise subordinate courts under Article 227"
+        },
+        {
+          "id": "d",
+          "text": "The advisory jurisdiction of the Supreme Court under Article 143"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Epistolary jurisdiction—pioneered by Justices V.R. Krishna Iyer and P.N. Bhagwati (e.g., Sunil Batra v. Delhi Administration, 1978, where a prisoner's letter was treated as a habeas corpus petition)—allows the Supreme Court and High Courts to treat simple letters or postcards highlighting gross rights violations as formal writ petitions.",
+      "source": "Articles 32 & 226; Sunil Batra (1978)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q062",
+      "question": "In which 2007 judgment did the Supreme Court (Justice Markandey Katju) strongly advocate 'Judicial Restraint' and caution that the judiciary must not cross the line from Judicial Activism into 'Judicial Overreach' by encroaching upon executive and legislative domains?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Divisional Manager, Aravali Golf Club v. Chander Hass (2007)"
+        },
+        {
+          "id": "b",
+          "text": "Maneka Gandhi v. Union of India (1978)"
+        },
+        {
+          "id": "c",
+          "text": "M.C. Mehta v. Union of India (1986)"
+        },
+        {
+          "id": "d",
+          "text": "Prakash Singh v. Union of India (2006)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In Divisional Manager, Aravali Golf Club v. Chander Hass (2007), the Supreme Court emphasized separation of powers and warned that judges must know their limits, must not run the government, and must exercise judicial restraint rather than judicial overreach.",
+      "source": "Article 50 (Separation of Powers); Aravali Golf Club (2007)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q063",
+      "question": "Match the following landmark Judicial Activism / PIL judgments with the rights or guidelines they established:\n1. D.K. Basu v. State of West Bengal (1997) — a. Doctrine of Absolute Liability in hazardous industries\n2. M.C. Mehta v. Union of India (1986) — b. Mandatory safeguards against custodial violence and arrest guidelines\n3. Prakash Singh v. Union of India (2006) — c. Right to livelihood as part of Right to Life (Article 21)\n4. Olga Tellis v. BMC (1985) — d. Directives for Police Reforms\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        },
+        {
+          "id": "b",
+          "text": "1-a, 2-b, 3-d, 4-c"
+        },
+        {
+          "id": "c",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        },
+        {
+          "id": "d",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "D.K. Basu (1997) laid down arrest and detention safeguards; M.C. Mehta (1986, Oleum Gas Leak) evolved Absolute Liability; Prakash Singh (2006) issued 7 directives on police reforms; Olga Tellis (1985) read the right to livelihood into Article 21.",
+      "source": "Article 21; Landmark PIL Judgments"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q064",
+      "question": "Consider the following statements comparing Judicial Review and Judicial Activism:\n1. Judicial Review is a constitutional power to invalidate unconstitutional laws/orders, whereas Judicial Activism is a proactive judicial philosophy aimed at advancing constitutional values and socio-economic justice.\n2. Judicial Review is always negative/prohibitory in nature, whereas Judicial Activism often involves issuing affirmative directions (such as continuing mandamus) to the executive.\n3. Both Judicial Review and Judicial Activism are explicitly defined in Part V of the Constitution of India.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statements 1 and 2 accurately capture the distinction: Judicial Review checks constitutionality and strikes down ultra vires acts, while Judicial Activism proactively expands rights and uses tools like 'continuing mandamus' (e.g., Vineet Narain case, 1997). Statement 3 is false because NEITHER phrase is defined in the Constitution.",
+      "source": "Articles 13, 32, 142, 226"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q065",
+      "question": "In which 1976 case did Justice V.R. Krishna Iyer sow the earliest seeds of Public Interest Litigation (PIL) in India by permitting an unregistered workers' association to file a writ petition on behalf of its members?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mumbai Kamgar Sabha v. Abdulbhai Faizullabhai (1976)"
+        },
+        {
+          "id": "b",
+          "text": "Minerva Mills v. Union of India (1980)"
+        },
+        {
+          "id": "c",
+          "text": "Bandhua Mukti Morcha v. Union of India (1984)"
+        },
+        {
+          "id": "d",
+          "text": "Subhash Kumar v. State of Bihar (1991)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In Mumbai Kamgar Sabha v. Abdulbhai (1976), Justice V.R. Krishna Iyer held that procedural technicalities of standing must not defeat substantive justice for poor workers, laying the doctrinal foundation of PIL in India.",
+      "source": "Mumbai Kamgar Sabha v. Abdulbhai (1976)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q066",
+      "question": "According to the Supreme Court's PIL Guidelines (1998, modified 2003), which of the following categories of petitions are ordinarily NOT entertained as Public Interest Litigation (PIL)?\n1. Landlord-tenant disputes\n2. Service matters and those pertaining to pension and gratuity\n3. Admission to medical and other educational institutions\n4. Petitions regarding bonded labour and neglected children\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "To prevent misuse of PIL for private or frivolous disputes, the Supreme Court's PIL Guidelines explicitly exclude: (1) landlord-tenant matters, (2) service matters, pension, and gratuity, and (3) admissions to medical/educational institutions. Conversely, bonded labour and neglected children (Statement 4) are core categories expressly entertained as PILs.",
+      "source": "Supreme Court of India PIL Compilation/Guidelines (1998/2003)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q067",
+      "question": "Arrange the following landmark Judicial Activism / PIL judgments in exact chronological order:\n1. Vishaka v. State of Rajasthan\n2. Hussainara Khatoon v. State of Bihar\n3. Mumbai Kamgar Sabha v. Abdulbhai\n4. Bandhua Mukti Morcha v. Union of India\n5. Prakash Singh v. Union of India\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 - 2 - 4 - 1 - 5"
+        },
+        {
+          "id": "b",
+          "text": "2 - 3 - 4 - 1 - 5"
+        },
+        {
+          "id": "c",
+          "text": "3 - 4 - 2 - 1 - 5"
+        },
+        {
+          "id": "d",
+          "text": "3 - 2 - 1 - 4 - 5"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Exact chronology: Mumbai Kamgar Sabha (1976) -> Hussainara Khatoon (1979) -> Bandhua Mukti Morcha (1984) -> Vishaka (1997) -> Prakash Singh (2006).",
+      "source": "Indian PIL Jurisprudence"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q068",
+      "question": "Consider the following statements regarding 'Judicial Legislation' (e.g., Vishaka 1997, Prakash Singh 2006, Anoop Baranwal 2023):\n1. The Supreme Court invokes Articles 141 and 142 to fill a 'legislative vacuum' when Fundamental Rights are violated and no Parliamentary statute exists.\n2. Guidelines issued by the Supreme Court to fill a legislative vacuum remain binding as law until Parliament enacts a suitable statute occupying the field.\n3. Once Parliament enacts a valid law on the subject, the Supreme Court's stop-gap guidelines permanently override the Parliamentary statute.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is FALSE: stop-gap judicial guidelines operate ONLY until Parliament enacts valid legislation occupying the field (e.g., POSH Act 2013 replaced Vishaka guidelines; CEC/ECs Act 2023 replaced Anoop Baranwal's stop-gap panel).",
+      "source": "Articles 141 & 142; Vishaka (1997); Anoop Baranwal (2023)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q069",
+      "question": "Assertion (A): Critics argue that unchecked Judicial Activism can turn into Judicial Overreach and disturb the constitutional balance of Separation of Powers.\nReason (R): Unlike the Legislature and the Executive, the Judiciary is not directly accountable to the electorate and lacks the institutional budget and administrative machinery to execute long-term policy.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "b",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "c",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "d",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Both (A) and (R) are true and (R) directly explains the core institutional critique of Judicial Overreach (as articulated by Justice Markandey Katju in Aravali Golf Club, 2007 and Dr. A.S. Anand).",
+      "source": "Separation of Powers; Aravali Golf Club (2007)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q070",
+      "question": "Assertion (A): Under Article 32, a formal writ petition drafted by a lawyer on stamped legal paper is strictly mandatory before the Supreme Court can take action.\nReason (R): Article 32(1) guarantees the right to move the Supreme Court by 'appropriate proceedings' for the enforcement of Fundamental Rights.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "b",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "c",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "d",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Assertion (A) is FALSE: in Bandhua Mukti Morcha (1984) and S.P. Gupta (1981), the SC interpreted 'appropriate proceedings' in Article 32(1) flexibly (not rigidly), creating epistolary jurisdiction where even a postcard or letter suffices. Reason (R) is TRUE.",
+      "source": "Article 32(1); Bandhua Mukti Morcha (1984)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q071",
+      "question": "According to the Supreme Court's PIL Guidelines, which of the following categories of letters/petitions ARE ordinarily entertained as Public Interest Litigation?\n1. Bonded labour and neglected children\n2. Non-payment of minimum wages and exploitation of casual workers\n3. Petitions from jails complaining of harassment, custodial death, or seeking speedy trial\n4. Atrocities on women (dowry harassment, bride burning, rape, kidnapping) and atrocities on SCs/STs\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All four are explicitly listed among the 10 approved categories of PIL in the Supreme Court's PIL Compilation/Guidelines (alongside environmental pollution, food adulteration, riot victims, and family pension).",
+      "source": "Supreme Court PIL Guidelines (1998/2003)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q072",
+      "question": "Match the following landmark activist rulings with the jurist/theme closely associated with them:\n1. S.P. Gupta v. Union of India (1981) — a. Justice V.R. Krishna Iyer (prisoners' rights via letter petition)\n2. Sunil Batra v. Delhi Administration (1978) — b. Justice P.N. Bhagwati (classic doctrinal exposition of PIL & locus standi)\n3. Aravali Golf Club v. Chander Hass (2007) — c. Justice Markandey Katju (stern warning on Judicial Restraint vs Overreach)\n4. Vishaka v. State of Rajasthan (1997) — d. CJI J.S. Verma (workplace sexual harassment guidelines using CEDAW)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1-b, 2-a, 3-c, 4-d"
+        },
+        {
+          "id": "b",
+          "text": "1-a, 2-b, 3-c, 4-d"
+        },
+        {
+          "id": "c",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        },
+        {
+          "id": "d",
+          "text": "1-c, 2-a, 3-b, 4-d"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "S.P. Gupta = Justice P.N. Bhagwati's PIL exposition (1-b); Sunil Batra = Justice V.R. Krishna Iyer on prisoners' rights (2-a); Aravali Golf Club = Justice Markandey Katju on Judicial Restraint (3-c); Vishaka = CJI J.S. Verma on workplace harassment guidelines (4-d).",
+      "source": "Landmark Indian Constitutional Cases"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q073",
+      "question": "Unlike ordinary adversarial litigation where parties bear the sole burden of proving facts, how does the Supreme Court gather ground-level evidence in PILs involving poor or marginalized victims (e.g., Bandhua Mukti Morcha, 1984)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It dismisses the petition if poor petitioners cannot afford private investigators."
+        },
+        {
+          "id": "b",
+          "text": "It adopts a non-adversarial / inquisitorial approach by appointing independent Fact-Finding Commissioners (journalists, social scientists, district judges, or lawyers) to inspect sites and submit verified reports."
+        },
+        {
+          "id": "c",
+          "text": "It relies exclusively on unverified social media posts."
+        },
+        {
+          "id": "d",
+          "text": "It delegates fact-finding to the Lok Sabha Secretariat."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "In Bandhua Mukti Morcha (1984), the SC explained that PIL is non-adversarial/collaborative; courts appoint socio-legal commissions of inquiry to gather objective ground facts on behalf of impoverished litigants.",
+      "source": "Bandhua Mukti Morcha (1984)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q074",
+      "question": "In Narmada Bachao Andolan v. Union of India (2000), the Supreme Court drew an important boundary for Judicial Activism in developmental mega-projects. What did the majority hold?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courts must halt every large dam in India permanently."
+        },
+        {
+          "id": "b",
+          "text": "While courts will strictly monitor human rights and rehabilitation of displaced persons (Article 21), the decision to construct a mega-dam or choose a development model is a technical policy matter best left to the Executive and experts (Judicial Restraint)."
+        },
+        {
+          "id": "c",
+          "text": "PILs can never be filed on environmental issues."
+        },
+        {
+          "id": "d",
+          "text": "Rehabilitation of displaced people is not a legal concern."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Narmada Bachao Andolan (2000) is a landmark illustration of balanced Judicial Restraint: the Court refused to substitute its own engineering/policy view on the Sardar Sarovar Dam height while insisting on parity-based rehabilitation.",
+      "source": "Narmada Bachao Andolan v. Union of India (2000)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q075",
+      "question": "In State of Rajasthan v. Union of India (1977) and Aravali Golf Club (2007), which of the following is a recognized tenet of 'Judicial Restraint'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courts should recognize the broad separation of powers, respect the democratic mandate of elected legislatures, avoid creating new posts or managing day-to-day administration, and invalidate laws only when clearly unconstitutional."
+        },
+        {
+          "id": "b",
+          "text": "Courts should strike down every statute passed by a narrow parliamentary majority."
+        },
+        {
+          "id": "c",
+          "text": "Courts should never hear any writ petition against the Union Government."
+        },
+        {
+          "id": "d",
+          "text": "Courts should take over municipal garbage collection directly across India."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Judicial restraint upholds separation of powers, respects legislative competence and executive domain, avoids micro-managing administration (like creating posts for tractor drivers in Aravali Golf Club), and intervenes only on clear constitutional/legal breaches.",
+      "source": "Aravali Golf Club v. Chander Hass (2007)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q076",
+      "question": "Why is the Supreme Court's intervention in Board of Control for Cricket in India (BCCI) v. Cricket Association of Bihar (2015–2016, Lodha Committee Reforms) frequently discussed under Judicial Activism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because the SC held that although BCCI is a private registered society (not 'State' under Article 12), it performs a 'public function' (selecting Team India) making it amenable to High Court writ jurisdiction under Article 226, and rewrote its governance constitution (age/tenure caps, cooling-off periods)."
+        },
+        {
+          "id": "b",
+          "text": "Because BCCI was declared a Union Ministry under Article 77."
+        },
+        {
+          "id": "c",
+          "text": "Because the SC banned cricket in India."
+        },
+        {
+          "id": "d",
+          "text": "Because BCCI is a constitutional body under Part XV."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In BCCI (2015/2016), the SC distinguished Article 12 ('State') from Article 226 ('any person or authority performing public functions'), subjecting BCCI to sweeping governance reforms via the Justice R.M. Lodha Committee.",
+      "source": "Article 226; BCCI v. Cricket Association of Bihar (2015/2016)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q077",
+      "question": "Through Judicial Activism since Maneka Gandhi (1978), the Supreme Court has read over 35 implied rights into Article 21. Which of the following has the Supreme Court expressly held is NOT a Fundamental Right under Article 21 (or Part III)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Right to Livelihood (Olga Tellis, 1985)"
+        },
+        {
+          "id": "b",
+          "text": "Right to Privacy (Puttaswamy, 2017)"
+        },
+        {
+          "id": "c",
+          "text": "Right to Strike by Government Employees (T.K. Rangarajan, 2003)"
+        },
+        {
+          "id": "d",
+          "text": "Right to Free Legal Aid (Hussainara Khatoon, 1979)"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "In T.K. Rangarajan v. Government of Tamil Nadu (2003) (and earlier Kameshwar Prasad, 1962), the Supreme Court explicitly held that government employees have NO fundamental, legal, or moral right to go on strike.",
+      "source": "Article 21; T.K. Rangarajan (2003)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q078",
+      "question": "Trace the Supreme Court's activist evolution on Article 21 and the 'Right to Die'. Which sequence of cases is completely accurate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P. Rathinam (1994, recognized right to die) -> Gian Kaur (1996, overruled Rathinam, held right to life does NOT include right to die) -> Aruna Shanbaug (2011, permitted passive euthanasia) -> Common Cause (2018, recognized right to die with dignity & Living Wills)"
+        },
+        {
+          "id": "b",
+          "text": "Gian Kaur (1996) legalized active euthanasia -> Common Cause (2018) banned passive euthanasia"
+        },
+        {
+          "id": "c",
+          "text": "P. Rathinam (1994) is still the binding law legalizing suicide"
+        },
+        {
+          "id": "d",
+          "text": "Aruna Shanbaug (2011) struck down Article 21"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Exact evolution: P. Rathinam (1994) struck down Sec 309 IPC -> Gian Kaur (1996, 5-judge bench) overruled it holding Art 21 does not include unnatural extinction of life -> Aruna Shanbaug (2011) allowed passive euthanasia -> Common Cause (2018, 5-judge bench) affirmed right to die with dignity, passive euthanasia, and Living Wills.",
+      "source": "Article 21; Gian Kaur (1996); Aruna Shanbaug (2011); Common Cause (2018)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q079",
+      "question": "In Janata Dal v. H.S. Chowdhary (1992, Bofors Case), why did the Supreme Court reject a PIL seeking to quash the FIR against accused persons in a criminal investigation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because in criminal law, a third-party stranger has NO locus standi to file a PIL to quash criminal prosecution or interfere on behalf of an accused person who is fully capable of approaching the court themselves"
+        },
+        {
+          "id": "b",
+          "text": "Because PILs can never be filed in the Supreme Court"
+        },
+        {
+          "id": "c",
+          "text": "Because the CBI is exempt from the Constitution"
+        },
+        {
+          "id": "d",
+          "text": "Because the petitioner was a sitting MP"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In Janata Dal (1992), the SC held that PIL is meant to empower the voiceless/disadvantaged, NOT to allow third-party strangers to meddle in criminal prosecutions on behalf of resourceful accused persons.",
+      "source": "Janata Dal v. H.S. Chowdhary (1992)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q080",
+      "question": "In Prem Shankar Shukla v. Delhi Administration (1980), the Supreme Court expanded prisoners' rights under Article 21 by holding that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Routine handcuffing of undertrial prisoners while escorting them to court is prima facie inhumane, arbitrary, and violative of Articles 14, 19, and 21, permissible ONLY in rare cases of clear escape risk with recorded judicial reasons"
+        },
+        {
+          "id": "b",
+          "text": "All prisoners must be handcuffed at all times"
+        },
+        {
+          "id": "c",
+          "text": "Only convicted murderers cannot be handcuffed"
+        },
+        {
+          "id": "d",
+          "text": "Police officers have absolute unreviewable discretion to use iron chains"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Justice V.R. Krishna Iyer ruled in Prem Shankar Shukla (1980) that 'handcuffing is prima facie inhuman and, therefore, unreasonable, is over-harsh and at the first flush, arbitrary', outlawing routine handcuffing.",
+      "source": "Articles 14, 19, 21; Prem Shankar Shukla (1980)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q081",
+      "question": "In Olga Tellis v. Bombay Municipal Corporation (1985), while the Supreme Court famously declared 'Right to Livelihood' to be part of Article 21, did it hold that pavement dwellers can NEVER be evicted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, it granted permanent ownership of Mumbai footpaths to pavement dwellers."
+        },
+        {
+          "id": "b",
+          "text": "No, it held that pavement dwellers CAN be evicted under a just, fair, and reasonable statutory procedure (prior notice and hearing, and preferably after monsoon), balancing public right to use footpaths with Article 21 livelihood."
+        },
+        {
+          "id": "c",
+          "text": "It held that pavement dwellers have no Article 21 rights at all."
+        },
+        {
+          "id": "d",
+          "text": "It abolished the Bombay Municipal Corporation."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Olga Tellis (1985) is a classic nuanced activist verdict: it elevated livelihood into Article 21, while refusing to create an absolute right to encroach on public footpaths—insisting instead on fair procedure (notice, hearing, humane timing).",
+      "source": "Article 21; Olga Tellis v. BMC (1985)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q082",
+      "question": "Decades before Parliament enacted the Right to Information (RTI) Act, 2005, which two activist Supreme Court judgments declared that the 'Right to Know' is an implicit Fundamental Right under Article 19(1)(a)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "State of UP v. Raj Narain (1975) and S.P. Gupta v. Union of India (1981)"
+        },
+        {
+          "id": "b",
+          "text": "A.K. Gopalan (1950) and Shankari Prasad (1951)"
+        },
+        {
+          "id": "c",
+          "text": "ADM Jabalpur (1976) and Minerva Mills (1980)"
+        },
+        {
+          "id": "d",
+          "text": "Kihoto Hollohan (1992) and Bommai (1994)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In State of UP v. Raj Narain (1975, Justice K.K. Mathew) and S.P. Gupta (1981, Justice P.N. Bhagwati), the SC held that citizens have a Fundamental Right to Know every public act done by public functionaries under Article 19(1)(a), laying the constitutional foundation for the RTI Act, 2005.",
+      "source": "Article 19(1)(a); State of UP v. Raj Narain (1975); S.P. Gupta (1981)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q083",
+      "question": "In In Re: Noise Pollution (2005), the Supreme Court exercised Judicial Activism under Article 21 to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ban the use of loudspeakers and firecrackers between 10:00 PM and 6:00 AM (subject to narrow statutory festive exemptions), holding that freedom of speech under Art 19(1)(a) does not include the right to force unwilling listeners to hear noise"
+        },
+        {
+          "id": "b",
+          "text": "Declare loudspeaker noise a Fundamental Right under Article 25"
+        },
+        {
+          "id": "c",
+          "text": "Abolish all religious festivals in India"
+        },
+        {
+          "id": "d",
+          "text": "Repeal the Air Act, 1981"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In In Re: Noise Pollution (2005), the SC balanced Article 19(1)(a)/25 against Article 21, holding that nobody can claim a right to create noise pollution disrupting others' sleep and peaceful life between 10 PM and 6 AM.",
+      "source": "Article 21; In Re: Noise Pollution (2005)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q084",
+      "question": "In Laxmi v. Union of India (2013/2015), a PIL filed by an acid-attack survivor prompted the Supreme Court to issue activist directives including:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strict regulation of over-the-counter acid sales (photo ID, age 18+, register), minimum Rs. 3 lakh victim compensation by States, and mandatory free medical treatment including reconstructive surgery in BOTH government and private hospitals"
+        },
+        {
+          "id": "b",
+          "text": "Banning all private hospitals in India"
+        },
+        {
+          "id": "c",
+          "text": "Abolishing the Indian Penal Code"
+        },
+        {
+          "id": "d",
+          "text": "Allowing unrestricted sale of acid to minors"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Laxmi v. Union of India (2013–2015) is a landmark victim-centric PIL that regulated retail acid sales, fixed minimum Rs. 3 lakh compensation, and mandated free treatment for acid-attack survivors across public and private hospitals.",
+      "source": "Article 21; Laxmi v. Union of India (2013/2015)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q085",
+      "question": "In K.S. Puttaswamy (2017) and subsequent activist rulings, 'decisional autonomy' under Article 21 has been interpreted to protect:",
+      "options": [
+        {
+          "id": "a",
+          "text": "An individual's intimate personal choices—including privacy, reproductive autonomy, choice of food, dress, faith, and partner—subject to reasonable, proportionate legal restrictions"
+        },
+        {
+          "id": "b",
+          "text": "Absolute immunity from all criminal laws"
+        },
+        {
+          "id": "c",
+          "text": "Right to evade income tax"
+        },
+        {
+          "id": "d",
+          "text": "Right to violate traffic rules"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Post-Puttaswamy jurisprudence treats decisional autonomy (bodily integrity, reproductive choice as in X v. Principal Secretary, Health 2022, marital choice, privacy) as core to Article 21 dignity, subject to the 4-prong proportionality test.",
+      "source": "Article 21; K.S. Puttaswamy (2017)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q086",
+      "question": "In X v. Principal Secretary, Health and Family Welfare Department, NCT of Delhi (September 2022), the Supreme Court exercised progressive statutory interpretation / activism under the Medical Termination of Pregnancy (MTP) Act to hold that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both married and unmarried women have an equal right to safe and legal abortion up to 24 weeks under the MTP Rules, and the definition of 'rape' under the MTP Act includes marital rape solely for accessing abortion"
+        },
+        {
+          "id": "b",
+          "text": "Only married women can access abortion up to 24 weeks"
+        },
+        {
+          "id": "c",
+          "text": "Abortion is banned completely in India"
+        },
+        {
+          "id": "d",
+          "text": "Husbands have an absolute veto over a woman's abortion"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In September 2022, the SC held that excluding unmarried women from the 20–24 week abortion window violates Article 14 and reproductive autonomy under Article 21, granting equal access regardless of marital status.",
+      "source": "Articles 14 & 21; MTP Act; X v. Principal Secretary (2022)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q087",
+      "question": "In Safai Karamchari Andolan v. Union of India (2014) and Dr. Balram Singh v. Union of India (2023), the Supreme Court exercised Judicial Activism under Articles 17 and 21 to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Direct complete eradication of manual scavenging and hazardous sewer cleaning, mandate rehabilitation, and raise compensation for sewer-cleaning deaths to Rs. 30 lakh (2023 order, up from Rs. 10 lakh in 2014)"
+        },
+        {
+          "id": "b",
+          "text": "Legalize manual scavenging in rural areas"
+        },
+        {
+          "id": "c",
+          "text": "Reduce compensation for sewer deaths to Rs. 50,000"
+        },
+        {
+          "id": "d",
+          "text": "Exempt municipal corporations from the 2013 Act"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Building on the 2014 Safai Karamchari Andolan judgment (Rs. 10 lakh compensation), the SC in Dr. Balram Singh (Oct 2023) raised compensation for sewer deaths to Rs. 30 lakh (and Rs. 20 lakh for permanent disability) and directed 100% mechanization of sewer cleaning.",
+      "source": "Articles 17 & 21; Safai Karamchari Andolan (2014); Dr. Balram Singh (2023)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q088",
+      "question": "In Public Interest Foundation v. Union of India (2018), a 5-judge Constitution Bench was asked via PIL to disqualify candidates merely upon framing of criminal charges (before conviction). How did the Court balance Judicial Activism with Judicial Restraint?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It exercised Judicial Restraint by refusing to add a new disqualification ground not found in Article 102/RPA 1951 (leaving it to Parliament), while exercising Judicial Activism by ordering political parties to publish candidates' criminal antecedents prominently on websites and newspapers."
+        },
+        {
+          "id": "b",
+          "text": "It immediately disqualified every candidate with an FIR."
+        },
+        {
+          "id": "c",
+          "text": "It abolished all political parties."
+        },
+        {
+          "id": "d",
+          "text": "It held voters have no right to know candidates' criminal records."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Public Interest Foundation (2018) is a textbook example of calibrated restraint + activism: the SC declined to usurp Parliament's legislative role under Article 102(1)(e) to disqualify mere charge-sheeted persons, while mandating wide publicity of criminal records by parties (reinforced in Rambabu Singh Thakur, 2020).",
+      "source": "Article 102; Public Interest Foundation (2018)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q089",
+      "question": "Why did constitutional scholars criticize the Supreme Court's 2012 direction in In Re: Networking of Rivers (directing the Union Government to constitute a Special Committee to implement the Interlinking of Rivers project in a time-bound manner)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because large-scale hydro-engineering, federal water-sharing, and multi-lakh-crore budgetary allocations are quintessentially executive/legislative policy decisions where judicial mandates risk Judicial Overreach"
+        },
+        {
+          "id": "b",
+          "text": "Because rivers are not mentioned anywhere in the Seventh Schedule"
+        },
+        {
+          "id": "c",
+          "text": "Because the Supreme Court has no jurisdiction over environmental PILs"
+        },
+        {
+          "id": "d",
+          "text": "Because the project was already completed in 1950"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Scholars cite In Re: Networking of Rivers (2012) alongside the highway liquor ban as examples where the Court moved from rights enforcement into directing massive executive infrastructure policy.",
+      "source": "Separation of Powers; In Re: Networking of Rivers (2012)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q090",
+      "question": "Which of the following accurately contrasts Public Interest Litigation (PIL) with Traditional Litigation in India?\n1. Traditional litigation enforces individual legal rights (strict locus standi), whereas PIL enforces diffuse/collective public or disadvantaged-group rights (relaxed locus standi).\n2. Traditional litigation is strictly adversarial, whereas PIL is collaborative/non-adversarial.\n3. In PIL, the court can fashion innovative remedies (continuing mandamus, guidelines, commissions) beyond rigid binary win/lose decrees.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All three statements accurately capture the structural transformation introduced by PIL in Indian jurisprudence (as articulated by Justice P.N. Bhagwati in People's Union for Democratic Rights v. Union of India, 1982 — Asiad Workers Case).",
+      "source": "PUDR v. Union of India (1982, Asiad Workers Case)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q091",
+      "question": "In People's Union for Democratic Rights (PUDR) v. Union of India (1982, Asiad Workers Case), the Supreme Court expanded Article 23 ('forced labour / begar') through Judicial Activism by holding that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paying a worker less than the statutory minimum wage amounts to 'forced labour' under Article 23 (since economic compulsion leaves no real choice), AND Article 23 is enforceable even against private contractors, not just the State"
+        },
+        {
+          "id": "b",
+          "text": "Minimum wage laws apply only to government IAS officers"
+        },
+        {
+          "id": "c",
+          "text": "Article 23 applies only to slavery in foreign countries"
+        },
+        {
+          "id": "d",
+          "text": "Private contractors are completely immune from Fundamental Rights"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In PUDR (1982), Justice P.N. Bhagwati gave a revolutionary reading of Article 23: labour compelled by hunger/poverty at below minimum wage is 'forced labour', and the State has a positive duty to ensure private contractors pay minimum wages.",
+      "source": "Article 23; PUDR v. Union of India (1982)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q092",
+      "question": "In Kaushal Kishor v. State of Uttar Pradesh (January 2023), a 5-judge Constitution Bench expanded Indian constitutional activism by holding (4:1) that:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fundamental Rights under Articles 19 and 21 can be enforced even against private non-State actors (horizontal application), and the State has an affirmative obligation to protect citizens' Art 21 rights even against threats from private individuals"
+        },
+        {
+          "id": "b",
+          "text": "Articles 19 and 21 can never apply against anyone except Parliament"
+        },
+        {
+          "id": "c",
+          "text": "Ministers are automatically vicariously liable in tort for every statement"
+        },
+        {
+          "id": "d",
+          "text": "Article 19(2) allows unlimited new restrictions on speech by judicial decree"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In Kaushal Kishor (2023), the SC held (4:1) that Articles 19 and 21 are enforceable even against non-State actors (horizontal effect), while also ruling that the grounds in Article 19(2) are exhaustive and cannot be judicially expanded, and a minister's individual statement is not automatically vicariously attributable to the government.",
+      "source": "Articles 19 & 21; Kaushal Kishor v. State of UP (2023)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q093",
+      "question": "Former Chief Justice of India Dr. A.S. Anand famously cautioned that Judicial Activism must not degenerate into 'Judicial Adventurism'—meaning:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Judges must remember that judicial activism is a delicate exercise in self-discipline; while filling executive gaps to protect rights is legitimate, courts must not cross into taking over governance or violating the doctrine of separation of powers"
+        },
+        {
+          "id": "b",
+          "text": "Courts should stop hearing all Fundamental Rights petitions"
+        },
+        {
+          "id": "c",
+          "text": "Judges should join political parties to reform laws directly"
+        },
+        {
+          "id": "d",
+          "text": "Parliament should abolish Article 142"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "CJI A.S. Anand's famous maxim—'Judicial activism should not become judicial adventurism'—encapsulates the golden mean between proactive rights protection and disciplined respect for separation of powers.",
+      "source": "Judicial Ethics & Constitutional Jurisprudence"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q094",
+      "question": "Match the following Article 21 implied rights created via Judicial Activism with their landmark Supreme Court judgments:\n1. Right to Livelihood — a. Chameli Singh v. State of UP (1996)\n2. Right to Shelter — b. Olga Tellis v. BMC (1985)\n3. Right to Emergency Medical Care — c. Subhash Kumar v. State of Bihar (1991)\n4. Right to Pollution-Free Water and Air — d. Paschim Banga Khet Mazdoor Samity (1996)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        },
+        {
+          "id": "b",
+          "text": "1-a, 2-b, 3-d, 4-c"
+        },
+        {
+          "id": "c",
+          "text": "1-b, 2-a, 3-c, 4-d"
+        },
+        {
+          "id": "d",
+          "text": "1-d, 2-a, 3-b, 4-c"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Livelihood = Olga Tellis (1-b); Shelter = Chameli Singh (2-a); Emergency Medical Care = Paschim Banga Khet Mazdoor Samity (3-d); Pollution-Free Water & Air = Subhash Kumar (4-c).",
+      "source": "Article 21 Implied Rights"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q095",
+      "question": "Before Maneka Gandhi (1978), in which 1967 landmark case did the Supreme Court FIRST recognize the 'Right to Travel Abroad' as part of 'personal liberty' under Article 21?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Satwant Singh Sawhney v. D. Ramarathnam (1967)"
+        },
+        {
+          "id": "b",
+          "text": "A.K. Gopalan v. State of Madras (1950)"
+        },
+        {
+          "id": "c",
+          "text": "Kharak Singh v. State of UP (1962)"
+        },
+        {
+          "id": "d",
+          "text": "Hussainara Khatoon v. State of Bihar (1979)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In Satwant Singh Sawhney (1967), a 5-judge bench first held that 'personal liberty' in Article 21 includes the right to travel abroad and that refusing a passport without statutory procedure violates Article 21 (prompting the Passports Act, 1967; later broadened in Maneka Gandhi, 1978).",
+      "source": "Article 21; Satwant Singh Sawhney (1967)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q096",
+      "question": "In Nilabati Behera v. State of Orissa (1993), the Supreme Court firmly rejected which colonial legal defence raised by the State to avoid paying compensation for a custodial death under Article 32?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The defence of 'Sovereign Immunity' (holding that sovereign immunity has NO application to public-law compensation for violation of Fundamental Rights under Articles 32 and 226)"
+        },
+        {
+          "id": "b",
+          "text": "The defence of Res Judicata"
+        },
+        {
+          "id": "c",
+          "text": "The defence of Double Jeopardy"
+        },
+        {
+          "id": "d",
+          "text": "The defence of Parliamentary Privilege"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "In Nilabati Behera (1993), the SC drew a sharp line between private tort suits (where sovereign immunity once applied) and public-law remedies under Articles 32/226—holding that Sovereign Immunity NEVER shields the State from compensating Fundamental Right violations like custodial death.",
+      "source": "Articles 21 & 32; Nilabati Behera v. State of Orissa (1993)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q097",
+      "question": "In Supriyo v. Union of India (October 2023, Marriage Equality Case), how did a 5-judge Constitution Bench of the Supreme Court demonstrate 'Judicial Restraint' while still affirming queer citizens' dignity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It unanimously held there is NO fundamental right to marry under the Constitution and declined to read same-sex marriage into the Special Marriage Act, 1954 (leaving marriage law reform to Parliament), while affirming queer persons' right to choose partners free from state/police harassment."
+        },
+        {
+          "id": "b",
+          "text": "It struck down the Special Marriage Act, 1954 completely."
+        },
+        {
+          "id": "c",
+          "text": "It recriminalized Section 377 IPC."
+        },
+        {
+          "id": "d",
+          "text": "It ordered Parliament to pass a new Marriage Act within 30 days."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Supriyo (2023) is a notable recent example of Judicial Restraint: the Constitution Bench refused to judicially rewrite the Special Marriage Act or create a new civil institution of marriage, holding that such polycentric legislative reform belongs to Parliament.",
+      "source": "Separation of Powers; Supriyo v. Union of India (2023)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q098",
+      "question": "Even in the era of vigorous Judicial Activism, what is the settled constitutional rule regarding whether a High Court or the Supreme Court can issue a writ of Mandamus compelling Parliament or a State Legislature to ENACT a particular law?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, courts routinely issue Mandamus ordering Parliament to pass bills within 60 days."
+        },
+        {
+          "id": "b",
+          "text": "No, a court CANNOT issue a writ of Mandamus directing a Legislature to enact or amend a statute (though it can fill a vacuum with temporary guidelines under Art 142 or recommend legislation)."
+        },
+        {
+          "id": "c",
+          "text": "Only High Courts can issue Mandamus to Parliament."
+        },
+        {
+          "id": "d",
+          "text": "Only the Rajya Sabha can be compelled by Mandamus."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Separation of Powers (A.K. Roy 1982; Supreme Court Employees' Welfare Association 1989; Supriyo 2023), courts can NEVER issue a Mandamus compelling a legislature to enact a particular law—they can only make recommendations or issue temporary Art 142 guidelines where FRs face a vacuum.",
+      "source": "Separation of Powers; A.K. Roy (1982)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q099",
+      "question": "In M.C. Mehta v. Union of India (1996, Taj Trapezium Zone Case), which Constitutional Directive Principle did the Supreme Court invoke alongside Article 21 and the Precautionary Principle to order 292 polluting coke/coal industries around the Taj Mahal to switch to natural gas or relocate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 49 (Protection of monuments and places and objects of national importance) and Article 48A"
+        },
+        {
+          "id": "b",
+          "text": "Article 40 (Village Panchayats)"
+        },
+        {
+          "id": "c",
+          "text": "Article 44 (Uniform Civil Code)"
+        },
+        {
+          "id": "d",
+          "text": "Article 51 (International Peace)"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "The SC invoked Articles 21, 48A (environment), 49 (protection of monuments of national importance), and 51A(g) to protect the Taj Mahal from acid rain and sulphur dioxide emissions across the 10,400 sq km Taj Trapezium Zone.",
+      "source": "Articles 21, 48A, 49, 51A(g); Taj Trapezium Case (1996)"
+    },
+    {
+      "id": "JUDICIAL-ACTIVISM-Q100",
+      "question": "Which of the following statements accurately synthesizes the relationship among Judicial Review, Judicial Activism, and Judicial Restraint in India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Judicial Review is the constitutional POWER to test the validity of laws and executive acts; Judicial Activism and Judicial Restraint are two competing judicial PHILOSOPHIES governing how proactively or deferentially judges exercise that power."
+        },
+        {
+          "id": "b",
+          "text": "Judicial Review, Judicial Activism, and Judicial Restraint are three completely unrelated organs of Parliament."
+        },
+        {
+          "id": "c",
+          "text": "Judicial Activism replaces Judicial Review whenever a PIL is filed."
+        },
+        {
+          "id": "d",
+          "text": "Judicial Restraint means courts must never exercise Judicial Review."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Judicial Review is the constitutional power itself (anchored in Arts 13, 32, 226, etc.), while Judicial Activism (proactive rights expansion/executive direction) and Judicial Restraint (deference to elected branches unless clearly unconstitutional) are the two philosophical approaches to exercising judicial power.",
+      "source": "Constitutional Jurisprudence Synthesis"
+    }
+  ]
+}

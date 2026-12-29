@@ -1,0 +1,2614 @@
+{
+  "mockId": "parliament-100",
+  "title": "Parliament of India",
+  "category": "Indian Polity",
+  "description": "100 MCQs (30 easy, 30 moderate, 40 hard) on Parliament of India: verified UPPSC RO/ARO PYQs and PYQ-aligned practice questions for the UPPSC Review Officer / Assistant Review Officer exam.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "polity",
+    "parliament",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "PARLIAMENT-Q001",
+      "question": "Under Article 79 of the Constitution of India, the Parliament of the Union consists of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lok Sabha and Rajya Sabha only"
+        },
+        {
+          "id": "b",
+          "text": "The President, the Council of States (Rajya Sabha), and the House of the People (Lok Sabha)"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister, Lok Sabha, and Rajya Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The President, the Vice-President, Lok Sabha, and Rajya Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 79 explicitly provides that there shall be a Parliament for the Union which shall consist of the President and two Houses to be known respectively as the Council of States (Rajya Sabha) and the House of the People (Lok Sabha).",
+      "source": "Article 79"
+    },
+    {
+      "id": "PARLIAMENT-Q002",
+      "question": "With reference to the representation of Uttar Pradesh in the Parliament of India, which of the following statements is/are correct?\n1. Uttar Pradesh has 31 seats allotted in the Rajya Sabha.\n2. 80 members of the Lok Sabha are elected from Uttar Pradesh.\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only 1"
+        },
+        {
+          "id": "b",
+          "text": "Only 2"
+        },
+        {
+          "id": "c",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "d",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Uttar Pradesh has the highest representation in both Houses of Parliament: 31 seats in the Rajya Sabha (Fourth Schedule) and 80 seats in the Lok Sabha (of which 17 are reserved for SCs).",
+      "source": "Fourth Schedule; Representation of the People Act, 1950"
+    },
+    {
+      "id": "PARLIAMENT-Q003",
+      "question": "How many seats are required by the largest opposition party to be recognized as the official Leader of the Opposition in a House of Parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One-sixth of the total strength of the House"
+        },
+        {
+          "id": "b",
+          "text": "One-eighth of the total strength of the House"
+        },
+        {
+          "id": "c",
+          "text": "One-tenth of the total strength of the House"
+        },
+        {
+          "id": "d",
+          "text": "One-fourth of the total strength of the House"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "To be recognized as the official Leader of the Opposition, the leader must belong to the largest opposition party having not less than one-tenth (10%) of the total strength of the House (i.e., at least 55 seats in the 543-member Lok Sabha).",
+      "source": "Salary and Allowances of Leaders of Opposition in Parliament Act, 1977; Speaker's Directions"
+    },
+    {
+      "id": "PARLIAMENT-Q004",
+      "question": "Identify the WRONG statement regarding the Parliament of India:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The quorum to constitute a sitting of either House is one-tenth of the total number of members of the House."
+        },
+        {
+          "id": "b",
+          "text": "Rajya Sabha is also called the 'popular chamber'."
+        },
+        {
+          "id": "c",
+          "text": "The Speaker and the Deputy Speaker are the presiding officers of the Lok Sabha."
+        },
+        {
+          "id": "d",
+          "text": "In case any question arises whether a bill is a Money Bill or not, the decision of the Speaker of the Lok Sabha is final."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The Lok Sabha (House of the People)—not the Rajya Sabha—is called the 'popular chamber' because its members are directly elected by the people of India. Rajya Sabha is the Upper House / Council of States / Second Chamber.",
+      "source": "Articles 93, 100(3), 110(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q005",
+      "question": "The Parliamentary procedure that enables the Government to draw funds from the Consolidated Fund of India to meet expenses during the interval between the presentation of the Budget and its final approval is known as:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vote of Credit"
+        },
+        {
+          "id": "b",
+          "text": "Vote on Account"
+        },
+        {
+          "id": "c",
+          "text": "Exceptional Grant"
+        },
+        {
+          "id": "d",
+          "text": "Supplementary Grant"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 116(1)(a), a Vote on Account is a grant in advance made by the Lok Sabha to meet estimated expenditure for a part of the financial year pending the completion of the voting of demands for grants and the passing of the Appropriation Act.",
+      "source": "Article 116(1)(a)"
+    },
+    {
+      "id": "PARLIAMENT-Q006",
+      "question": "Which of the following statements is NOT correct with respect to the Parliament of India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President summons each House of Parliament to meet."
+        },
+        {
+          "id": "b",
+          "text": "The President declares the House adjourned sine die."
+        },
+        {
+          "id": "c",
+          "text": "Prorogation of the House is done by the President."
+        },
+        {
+          "id": "d",
+          "text": "Prorogation terminates a session of the House."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "The power of adjournment as well as adjournment sine die (terminating a sitting for an indefinite period) lies with the Presiding Officer of the House (Speaker in Lok Sabha, Chairman in Rajya Sabha), NOT the President.",
+      "source": "Article 85"
+    },
+    {
+      "id": "PARLIAMENT-Q007",
+      "question": "What is the minimum age prescribed by the Constitution of India to be chosen as a member of the Rajya Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21 years"
+        },
+        {
+          "id": "b",
+          "text": "25 years"
+        },
+        {
+          "id": "c",
+          "text": "30 years"
+        },
+        {
+          "id": "d",
+          "text": "35 years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Under Article 84(b) of the Constitution, a person must be not less than 30 years of age to be qualified to fill a seat in the Council of States (Rajya Sabha).",
+      "source": "Article 84(b)"
+    },
+    {
+      "id": "PARLIAMENT-Q008",
+      "question": "For how many days can the Rajya Sabha delay a Money Bill after receiving it from the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 days"
+        },
+        {
+          "id": "b",
+          "text": "14 days"
+        },
+        {
+          "id": "c",
+          "text": "30 days"
+        },
+        {
+          "id": "d",
+          "text": "6 months"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 109(2), the Rajya Sabha must return a Money Bill to the Lok Sabha within 14 days with or without recommendations. If it fails to do so, the bill is deemed to have been passed by both Houses in the form passed by the Lok Sabha.",
+      "source": "Article 109"
+    },
+    {
+      "id": "PARLIAMENT-Q009",
+      "question": "According to Article 85 of the Indian Constitution, the maximum permissible gap between two consecutive sessions of Parliament is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 months"
+        },
+        {
+          "id": "b",
+          "text": "4 months"
+        },
+        {
+          "id": "c",
+          "text": "6 months"
+        },
+        {
+          "id": "d",
+          "text": "12 months"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 85(1) mandates that six months shall not intervene between the last sitting of one session and the date appointed for the first sitting in the next session. Thus, Parliament must meet at least twice a year.",
+      "source": "Article 85(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q010",
+      "question": "What is the maximum strength of the Rajya Sabha fixed under Article 80 of the Constitution of India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "238"
+        },
+        {
+          "id": "b",
+          "text": "245"
+        },
+        {
+          "id": "c",
+          "text": "250"
+        },
+        {
+          "id": "d",
+          "text": "252"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 80 fixes the maximum strength of the Rajya Sabha at 250 members: 238 representatives of States and Union Territories, and 12 nominated by the President.",
+      "source": "Article 80(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q011",
+      "question": "How many members are nominated by the President of India to the Rajya Sabha from fields of Literature, Science, Art, and Social Service?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Under Article 80(1)(a) and 80(3), the President nominates 12 members to the Rajya Sabha having special knowledge or practical experience in Literature, Science, Art, and Social Service.",
+      "source": "Article 80(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q012",
+      "question": "After the 104th Constitutional Amendment Act, 2019, what is the maximum permissible strength of the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "530"
+        },
+        {
+          "id": "b",
+          "text": "543"
+        },
+        {
+          "id": "c",
+          "text": "550"
+        },
+        {
+          "id": "d",
+          "text": "552"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "With the discontinuation of 2 Anglo-Indian nominations under Article 331, the maximum strength of the Lok Sabha under Article 81 is 550 (up to 530 from States + up to 20 from Union Territories).",
+      "source": "Article 81; 104th Amendment Act, 2019"
+    },
+    {
+      "id": "PARLIAMENT-Q013",
+      "question": "What is the minimum age prescribed by Article 84 of the Constitution to contest elections to the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 years"
+        },
+        {
+          "id": "b",
+          "text": "21 years"
+        },
+        {
+          "id": "c",
+          "text": "25 years"
+        },
+        {
+          "id": "d",
+          "text": "30 years"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 84(b) requires a candidate for the Lok Sabha to be not less than 25 years of age.",
+      "source": "Article 84(b)"
+    },
+    {
+      "id": "PARLIAMENT-Q014",
+      "question": "What is the normal term of the Lok Sabha from the date appointed for its first meeting under Article 83(2)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 years"
+        },
+        {
+          "id": "b",
+          "text": "5 years"
+        },
+        {
+          "id": "c",
+          "text": "6 years"
+        },
+        {
+          "id": "d",
+          "text": "Permanent House"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 83(2), the Lok Sabha, unless sooner dissolved, continues for 5 years from the date appointed for its first meeting.",
+      "source": "Article 83(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q015",
+      "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President of India"
+        },
+        {
+          "id": "b",
+          "text": "The Vice-President of India"
+        },
+        {
+          "id": "c",
+          "text": "The Prime Minister of India"
+        },
+        {
+          "id": "d",
+          "text": "The senior-most Rajya Sabha MP"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 64 and Article 89(1), the Vice-President of India is the ex-officio Chairman of the Council of States (Rajya Sabha).",
+      "source": "Articles 64 & 89(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q016",
+      "question": "To whom does the Speaker of the Lok Sabha submit their letter of resignation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President of India"
+        },
+        {
+          "id": "b",
+          "text": "The Prime Minister of India"
+        },
+        {
+          "id": "c",
+          "text": "The Deputy Speaker of the Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "The Chief Justice of India"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Under Article 94(b), the Speaker of the Lok Sabha resigns by writing under their hand addressed to the Deputy Speaker (and vice versa).",
+      "source": "Article 94(b)"
+    },
+    {
+      "id": "PARLIAMENT-Q017",
+      "question": "Which Article of the Constitution of India defines a 'Money Bill'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 108"
+        },
+        {
+          "id": "b",
+          "text": "Article 109"
+        },
+        {
+          "id": "c",
+          "text": "Article 110"
+        },
+        {
+          "id": "d",
+          "text": "Article 112"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 110 defines what constitutes a Money Bill (taxation, borrowing by GoI, Consolidated/Contingency Fund custody/appropriation, etc.).",
+      "source": "Article 110"
+    },
+    {
+      "id": "PARLIAMENT-Q018",
+      "question": "The term 'Budget' is not used in the Constitution of India. Instead, it is referred to as the 'Annual Financial Statement' under which Article?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 110"
+        },
+        {
+          "id": "b",
+          "text": "Article 112"
+        },
+        {
+          "id": "c",
+          "text": "Article 114"
+        },
+        {
+          "id": "d",
+          "text": "Article 116"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 112 refers to the Union Budget as the 'Annual Financial Statement' of estimated receipts and expenditure of the Government of India for a financial year.",
+      "source": "Article 112"
+    },
+    {
+      "id": "PARLIAMENT-Q019",
+      "question": "The first hour of every parliamentary sitting (11:00 AM to 12:00 noon) is normally devoted to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zero Hour"
+        },
+        {
+          "id": "b",
+          "text": "Question Hour"
+        },
+        {
+          "id": "c",
+          "text": "Calling Attention Motion"
+        },
+        {
+          "id": "d",
+          "text": "Adjournment Motion"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Question Hour is the first hour of every parliamentary sitting during which MPs ask Starred, Unstarred, and Short Notice Questions to ministers.",
+      "source": "Lok Sabha Rule 32"
+    },
+    {
+      "id": "PARLIAMENT-Q020",
+      "question": "In Parliament, which type of question requires an oral answer on the floor of the House and consequently allows supplementary questions to follow?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unstarred Question"
+        },
+        {
+          "id": "b",
+          "text": "Starred Question"
+        },
+        {
+          "id": "c",
+          "text": "Short Notice Question only"
+        },
+        {
+          "id": "d",
+          "text": "Private Member Question"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "A Starred Question (distinguished by an asterisk) requires an oral answer from the minister, and supplementary questions can follow.",
+      "source": "Lok Sabha Rules 36–41"
+    },
+    {
+      "id": "PARLIAMENT-Q021",
+      "question": "A Money Bill can be introduced in:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Either House of Parliament"
+        },
+        {
+          "id": "b",
+          "text": "Lok Sabha only"
+        },
+        {
+          "id": "c",
+          "text": "Rajya Sabha only"
+        },
+        {
+          "id": "d",
+          "text": "A Joint Sitting of both Houses"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 109(1), a Money Bill shall NOT be introduced in the Council of States (Rajya Sabha); it can be introduced only in the Lok Sabha with the prior recommendation of the President.",
+      "source": "Article 109(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q022",
+      "question": "By established convention, how many regular sessions of the Indian Parliament are held in a calendar year?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two (Budget and Winter)"
+        },
+        {
+          "id": "b",
+          "text": "Three (Budget, Monsoon, and Winter)"
+        },
+        {
+          "id": "c",
+          "text": "Four (Quarterly sessions)"
+        },
+        {
+          "id": "d",
+          "text": "One continuous year-long session"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "By convention, Parliament holds three sessions a year: Budget Session (Feb–May, longest), Monsoon Session (July–Sept), and Winter Session (Nov–Dec, shortest).",
+      "source": "Article 85 & Parliamentary Convention"
+    },
+    {
+      "id": "PARLIAMENT-Q023",
+      "question": "Under Article 83(1), the Rajya Sabha is:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dissolved every 5 years along with the Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "Dissolved every 6 years by the President"
+        },
+        {
+          "id": "c",
+          "text": "A permanent House not subject to dissolution"
+        },
+        {
+          "id": "d",
+          "text": "Dissolved whenever the Prime Minister resigns"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 83(1) declares that the Council of States (Rajya Sabha) shall not be subject to dissolution, with one-third of its members retiring every second year.",
+      "source": "Article 83(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q024",
+      "question": "Under Article 114, no money can be withdrawn from the Consolidated Fund of India except under appropriation made by law through:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Finance Bill"
+        },
+        {
+          "id": "b",
+          "text": "An Appropriation Bill"
+        },
+        {
+          "id": "c",
+          "text": "A Private Member's Bill"
+        },
+        {
+          "id": "d",
+          "text": "An Executive Ordinance"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 114(3) mandates that no money shall be withdrawn from the Consolidated Fund of India except under an Appropriation Act passed by Parliament.",
+      "source": "Article 114"
+    },
+    {
+      "id": "PARLIAMENT-Q025",
+      "question": "Who appoints the 'Speaker Pro Tem' of a newly elected Lok Sabha to administer oaths to new members and conduct the election of the regular Speaker?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "The President of India"
+        },
+        {
+          "id": "c",
+          "text": "The outgoing Speaker"
+        },
+        {
+          "id": "d",
+          "text": "The Chief Election Commissioner"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 95(1) / parliamentary convention, the President appoints the Speaker Pro Tem (usually the senior-most member of the newly elected Lok Sabha) and administers their oath.",
+      "source": "Article 95(1); Parliamentary Convention"
+    },
+    {
+      "id": "PARLIAMENT-Q026",
+      "question": "Who was the first Speaker of the Lok Sabha of independent India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M. Ananthasayanam Ayyangar"
+        },
+        {
+          "id": "b",
+          "text": "G.V. Mavalankar"
+        },
+        {
+          "id": "c",
+          "text": "Sardar Hukam Singh"
+        },
+        {
+          "id": "d",
+          "text": "Neelam Sanjiva Reddy"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Ganesh Vasudev (G.V.) Mavalankar served as the first Speaker of the Lok Sabha (1952–1956) and is also known as the 'Father of the Lok Sabha'.",
+      "source": "Lok Sabha Secretariat History"
+    },
+    {
+      "id": "PARLIAMENT-Q027",
+      "question": "Under Article 101(4), a House of Parliament may declare a member's seat vacant if the member is absent from all meetings of the House without permission for a continuous period of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 days"
+        },
+        {
+          "id": "b",
+          "text": "45 days"
+        },
+        {
+          "id": "c",
+          "text": "60 days"
+        },
+        {
+          "id": "d",
+          "text": "90 days"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Article 101(4) allows a House to declare a seat vacant if a member is absent without permission for 60 days (excluding any period of prorogation or adjournment for more than 4 consecutive days).",
+      "source": "Article 101(4)"
+    },
+    {
+      "id": "PARLIAMENT-Q028",
+      "question": "The Consolidated Fund of India and the Public Account of India are constituted under which Article of the Constitution?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 265"
+        },
+        {
+          "id": "b",
+          "text": "Article 266"
+        },
+        {
+          "id": "c",
+          "text": "Article 267"
+        },
+        {
+          "id": "d",
+          "text": "Article 280"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Article 266 establishes both the Consolidated Fund of India (and of each State) and the Public Account of India.",
+      "source": "Article 266"
+    },
+    {
+      "id": "PARLIAMENT-Q029",
+      "question": "The Contingency Fund of India (Article 267) is placed at the disposal of the President to meet unforeseen expenditure pending parliamentary authorization. Who operates it on behalf of the President?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Prime Minister"
+        },
+        {
+          "id": "b",
+          "text": "The Finance Secretary"
+        },
+        {
+          "id": "c",
+          "text": "The Comptroller and Auditor General"
+        },
+        {
+          "id": "d",
+          "text": "The Speaker of the Lok Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under the Contingency Fund of India Act, 1950, the fund is held by the Finance Secretary on behalf of the President.",
+      "source": "Article 267; Contingency Fund of India Act, 1950"
+    },
+    {
+      "id": "PARLIAMENT-Q030",
+      "question": "In a joint sitting of both Houses of Parliament under Article 108, a bill is passed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Special majority (two-thirds present and voting)"
+        },
+        {
+          "id": "b",
+          "text": "Simple majority of the total number of members of both Houses present and voting"
+        },
+        {
+          "id": "c",
+          "text": "Absolute majority of both Houses separately"
+        },
+        {
+          "id": "d",
+          "text": "Consensus without voting"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Under Article 108(4), a bill at a joint sitting is passed by a simple majority of the total number of members of both Houses present and voting.",
+      "source": "Article 108(4)"
+    },
+    {
+      "id": "PARLIAMENT-Q031",
+      "question": "A joint sitting of the Lok Sabha and the Rajya Sabha under Article 108 can be summoned to resolve a deadlock over which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordinary Bill"
+        },
+        {
+          "id": "b",
+          "text": "Money Bill"
+        },
+        {
+          "id": "c",
+          "text": "Constitutional Amendment Bill"
+        },
+        {
+          "id": "d",
+          "text": "Both Ordinary Bill and Constitutional Amendment Bill"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Article 108 provides for a joint sitting of both Houses to resolve a deadlock ONLY in respect of Ordinary Bills and Financial Bills (Category I). Money Bills and Constitutional Amendment Bills are explicitly excluded.",
+      "source": "Article 108"
+    },
+    {
+      "id": "PARLIAMENT-Q032",
+      "question": "Which of the following statements about 'Zero Hour' in the Indian Parliament is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is formally defined under Rule 377 of the Lok Sabha Rules of Procedure."
+        },
+        {
+          "id": "b",
+          "text": "It is an Indian parliamentary innovation in existence since 1962, not mentioned in the Rules of Procedure."
+        },
+        {
+          "id": "c",
+          "text": "It takes place immediately before Question Hour at 11:00 AM."
+        },
+        {
+          "id": "d",
+          "text": "It was borrowed directly from the British House of Commons."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Zero Hour is an informal Indian parliamentary device introduced in 1962—not mentioned in the Rules of Procedure—during which MPs can raise matters of urgent public importance without prior notice, immediately following Question Hour.",
+      "source": "Parliamentary Convention (since 1962)"
+    },
+    {
+      "id": "PARLIAMENT-Q033",
+      "question": "In the absence of both the Speaker and the Deputy Speaker of the Lok Sabha, who presides over a joint sitting of both Houses of Parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Chairman of the Rajya Sabha"
+        },
+        {
+          "id": "b",
+          "text": "The Deputy Chairman of the Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The President of India"
+        },
+        {
+          "id": "d",
+          "text": "The senior-most member of the Lok Sabha"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Under Article 118(4) and the Houses of Parliament (Joint Sittings and Communications) Rules, a joint sitting is presided over by: (1) Speaker of LS, (2) Deputy Speaker of LS, (3) Deputy Chairman of RS, and if all three are absent, (4) such other person as may be determined by the members present. The Chairman of Rajya Sabha (Vice-President) NEVER presides because he is not a member of either House.",
+      "source": "Article 118(4)"
+    },
+    {
+      "id": "PARLIAMENT-Q034",
+      "question": "Who among the following is NOT a member of either House of Parliament, yet has the constitutional right to speak and take part in the proceedings of both Houses without the right to vote?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comptroller and Auditor General of India"
+        },
+        {
+          "id": "b",
+          "text": "Solicitor General of India"
+        },
+        {
+          "id": "c",
+          "text": "Attorney General of India"
+        },
+        {
+          "id": "d",
+          "text": "Chief Election Commissioner"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Under Article 88, the Attorney General of India (and every Minister) has the right to speak in and take part in the proceedings of either House, any joint sitting, and any parliamentary committee of which they may be named a member, without the right to vote.",
+      "source": "Article 88"
+    },
+    {
+      "id": "PARLIAMENT-Q035",
+      "question": "Which Article of the Indian Constitution empowers the Rajya Sabha to authorize Parliament to create one or more new All-India Services common to the Union and the States?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 249"
+        },
+        {
+          "id": "b",
+          "text": "Article 310"
+        },
+        {
+          "id": "c",
+          "text": "Article 312"
+        },
+        {
+          "id": "d",
+          "text": "Article 315"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Under Article 312, if the Rajya Sabha declares by a resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest, Parliament may by law provide for the creation of one or more All-India Services.",
+      "source": "Article 312"
+    },
+    {
+      "id": "PARLIAMENT-Q036",
+      "question": "Which of the following statements about a No-Confidence Motion in the Indian Parliament is NOT correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can be moved only in the Lok Sabha."
+        },
+        {
+          "id": "b",
+          "text": "It requires the support of at least 50 members for admission."
+        },
+        {
+          "id": "c",
+          "text": "It must explicitly state the specific reasons for its adoption in the Lok Sabha."
+        },
+        {
+          "id": "d",
+          "text": "It can be moved only against the entire Council of Ministers, not against an individual minister."
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "A No-Confidence Motion need NOT state the reasons for its adoption in the Lok Sabha (Rule 198). In contrast, a Censure Motion must state the specific reasons for its adoption.",
+      "source": "Article 75(3); Rule 198, Lok Sabha Rules of Procedure"
+    },
+    {
+      "id": "PARLIAMENT-Q037",
+      "question": "Which Constitutional Amendment Act discontinued the provision for nominating two members of the Anglo-Indian community to the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "101st Constitutional Amendment Act, 2016"
+        },
+        {
+          "id": "b",
+          "text": "102nd Constitutional Amendment Act, 2018"
+        },
+        {
+          "id": "c",
+          "text": "103rd Constitutional Amendment Act, 2019"
+        },
+        {
+          "id": "d",
+          "text": "104th Constitutional Amendment Act, 2019"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "The 104th Constitutional Amendment Act, 2019 (effective January 25, 2020) extended reservation for SCs and STs in Lok Sabha and State Assemblies for 10 years (until 2030) while discontinuing the nomination of Anglo-Indians under Articles 331 and 333.",
+      "source": "104th Constitutional Amendment Act, 2019; Articles 331 & 334"
+    },
+    {
+      "id": "PARLIAMENT-Q038",
+      "question": "Under which Article of the Constitution of India does the Speaker of the Lok Sabha exercise a 'casting vote' in the case of an equality of votes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 93"
+        },
+        {
+          "id": "b",
+          "text": "Article 96"
+        },
+        {
+          "id": "c",
+          "text": "Article 100"
+        },
+        {
+          "id": "d",
+          "text": "Article 105"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Article 100(1) states that the Chairman or Speaker shall not vote in the first instance, but shall have and exercise a casting vote in the case of an equality of votes.",
+      "source": "Article 100(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q039",
+      "question": "Under Article 87 of the Constitution, the President addresses both Houses of Parliament assembled together at which two occasions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "At the start of every session and at the end of every session"
+        },
+        {
+          "id": "b",
+          "text": "At the commencement of the first session after each general election to the Lok Sabha and at the commencement of the first session of each year"
+        },
+        {
+          "id": "c",
+          "text": "Only when a National Emergency is proclaimed"
+        },
+        {
+          "id": "d",
+          "text": "Only before a Constitutional Amendment Bill is introduced"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 87(1) mandates the President's Special Address at the start of the first session after each general election to the Lok Sabha and at the start of the first session of every calendar year.",
+      "source": "Article 87(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q040",
+      "question": "What is the political consequence if the 'Motion of Thanks' on the President's Special Address is defeated in the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President must resign immediately."
+        },
+        {
+          "id": "b",
+          "text": "It amounts to the defeat of the Government (Council of Ministers)."
+        },
+        {
+          "id": "c",
+          "text": "The Rajya Sabha is automatically dissolved."
+        },
+        {
+          "id": "d",
+          "text": "No consequence; it is purely ceremonial."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Because the President's Address outlines the policies and programmes of the government, the Motion of Thanks must be passed in the Lok Sabha; its defeat amounts to the defeat of the government.",
+      "source": "Article 87; Parliamentary Convention"
+    },
+    {
+      "id": "PARLIAMENT-Q041",
+      "question": "Which of the following parliamentary devices is an Indian innovation (introduced in 1954) that IS explicitly mentioned in the Rules of Procedure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zero Hour"
+        },
+        {
+          "id": "b",
+          "text": "Calling Attention Motion"
+        },
+        {
+          "id": "c",
+          "text": "No-Confidence Motion"
+        },
+        {
+          "id": "d",
+          "text": "Adjournment Motion"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Unlike Zero Hour (1962, informal and absent from Rules), Calling Attention Motion is an Indian innovation introduced in 1954 that IS formally mentioned in the Rules of Procedure (Rule 197).",
+      "source": "Rule 197, Lok Sabha Rules of Procedure"
+    },
+    {
+      "id": "PARLIAMENT-Q042",
+      "question": "Which of the following statements about an 'Adjournment Motion' in Parliament is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can be moved in both the Lok Sabha and the Rajya Sabha."
+        },
+        {
+          "id": "b",
+          "text": "It is permitted only in the Lok Sabha, needs the support of 50 members, and involves an element of censure against the government."
+        },
+        {
+          "id": "c",
+          "text": "It is used to adjourn the House sine die at the end of a session."
+        },
+        {
+          "id": "d",
+          "text": "Its discussion cannot exceed 30 minutes."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "An Adjournment Motion draws attention to a definite matter of urgent public importance, involves an element of censure (hence barred in Rajya Sabha), requires 50 MPs' support, and lasts not less than 2 hours and 30 minutes.",
+      "source": "Rules 56–63, Lok Sabha Rules"
+    },
+    {
+      "id": "PARLIAMENT-Q043",
+      "question": "Which of the following accurately distinguishes a 'Censure Motion' from a 'No-Confidence Motion' in the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Censure Motion need not state reasons, whereas a No-Confidence Motion must state reasons."
+        },
+        {
+          "id": "b",
+          "text": "A Censure Motion can be moved against an individual minister, a group of ministers, or the entire Council of Ministers, and MUST state specific reasons."
+        },
+        {
+          "id": "c",
+          "text": "If a Censure Motion is passed, the Council of Ministers must mandatorily resign immediately."
+        },
+        {
+          "id": "d",
+          "text": "A Censure Motion can be moved in the Rajya Sabha as well."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "A Censure Motion must state reasons for its adoption and can target a single minister, a group of ministers, or the entire Council. If passed, the Council need not immediately resign (though it must seek confidence soon).",
+      "source": "Lok Sabha Rules of Procedure"
+    },
+    {
+      "id": "PARLIAMENT-Q044",
+      "question": "In Indian parliamentary terminology, what is a 'Lame-Duck Session'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A session held exclusively to pass a Vote on Account"
+        },
+        {
+          "id": "b",
+          "text": "The last session of the existing Lok Sabha after a new Lok Sabha has been elected"
+        },
+        {
+          "id": "c",
+          "text": "A session in which the Opposition boycotts Question Hour"
+        },
+        {
+          "id": "d",
+          "text": "A special session convened during a Financial Emergency"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "A Lame-Duck Session refers to the last session of an outgoing Lok Sabha after a new Lok Sabha has been elected; outgoing members who were not re-elected are called 'lame-ducks'.",
+      "source": "Parliamentary Terminology"
+    },
+    {
+      "id": "PARLIAMENT-Q045",
+      "question": "Does the Speaker of the Lok Sabha take a separate constitutional oath of office upon being elected as Speaker?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, administered by the President of India under the Third Schedule"
+        },
+        {
+          "id": "b",
+          "text": "Yes, administered by the Chief Justice of India"
+        },
+        {
+          "id": "c",
+          "text": "No, the Speaker does not take a separate oath as Speaker; they take oath only as a Member of Parliament"
+        },
+        {
+          "id": "d",
+          "text": "Yes, administered by the outgoing Speaker"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "The Constitution does not prescribe a separate oath or affirmation for the Speaker or Deputy Speaker of the Lok Sabha; they subscribe to the oath only once as Members of Parliament under Article 99.",
+      "source": "Article 99; Third Schedule"
+    },
+    {
+      "id": "PARLIAMENT-Q046",
+      "question": "When the Lok Sabha is dissolved by the President, when does the Speaker vacate their office?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Immediately on the date of dissolution"
+        },
+        {
+          "id": "b",
+          "text": "Immediately before the first meeting of the newly elected Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "After the new Prime Minister is sworn in"
+        },
+        {
+          "id": "d",
+          "text": "Six months after dissolution"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Under the second proviso to Article 94, whenever the Lok Sabha is dissolved, the Speaker shall NOT vacate office until immediately before the first meeting of the newly elected Lok Sabha.",
+      "source": "Article 94 (Second Proviso)"
+    },
+    {
+      "id": "PARLIAMENT-Q047",
+      "question": "Under Article 110(3), if any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the Lok Sabha is final. Is this certificate endorsed when transmitting the bill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, the Speaker endorses a certificate on the Money Bill both when sending it to the Rajya Sabha and when presenting it to the President for assent."
+        },
+        {
+          "id": "b",
+          "text": "No, certification is required only when sending it to the Rajya Sabha."
+        },
+        {
+          "id": "c",
+          "text": "No, the Finance Minister signs the Money Bill certificate."
+        },
+        {
+          "id": "d",
+          "text": "No, the Attorney General certifies Money Bills."
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Under Article 110(4), the Speaker must endorse a certificate on every Money Bill both when it is transmitted to the Rajya Sabha under Article 109 and when it is presented to the President for assent under Article 111.",
+      "source": "Article 110(3) & 110(4)"
+    },
+    {
+      "id": "PARLIAMENT-Q048",
+      "question": "What is the maximum possible lifespan of a Presidential Ordinance promulgated under Article 123 without parliamentary approval?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 weeks"
+        },
+        {
+          "id": "b",
+          "text": "6 months"
+        },
+        {
+          "id": "c",
+          "text": "6 months and 6 weeks"
+        },
+        {
+          "id": "d",
+          "text": "1 year"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "An ordinance must be laid before both Houses and ceases to operate 6 weeks from the reassembly of Parliament. Since the maximum gap between two sessions is 6 months (Article 85), the maximum life of an ordinance without approval is 6 months and 6 weeks.",
+      "source": "Articles 85 & 123"
+    },
+    {
+      "id": "PARLIAMENT-Q049",
+      "question": "Which Article of the Constitution of India deals with the powers, privileges, and immunities of Parliament and its members and committees?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 102"
+        },
+        {
+          "id": "b",
+          "text": "Article 105"
+        },
+        {
+          "id": "c",
+          "text": "Article 118"
+        },
+        {
+          "id": "d",
+          "text": "Article 122"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Article 105 guarantees freedom of speech in Parliament, immunity from court proceedings for anything said or any vote given in Parliament or its committees, and other parliamentary privileges.",
+      "source": "Article 105"
+    },
+    {
+      "id": "PARLIAMENT-Q050",
+      "question": "The parliamentary privilege of 'freedom from arrest' of an MP during a session (and 40 days before and 40 days after a session) applies to:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both civil and criminal cases"
+        },
+        {
+          "id": "b",
+          "text": "Civil cases ONLY (not criminal cases or preventive detention)"
+        },
+        {
+          "id": "c",
+          "text": "Criminal cases ONLY"
+        },
+        {
+          "id": "d",
+          "text": "Preventive detention cases ONLY"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Under Section 135A of the Code of Civil Procedure and parliamentary privilege law, freedom from arrest (40 days before, during, and 40 days after a session) applies ONLY in civil cases—never in criminal arrests or preventive detention.",
+      "source": "Article 105; Section 135A CPC"
+    },
+    {
+      "id": "PARLIAMENT-Q051",
+      "question": "Which Article of the Constitution prohibits courts from inquiring into the validity of any proceedings in Parliament on the ground of any alleged irregularity of procedure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 118"
+        },
+        {
+          "id": "b",
+          "text": "Article 120"
+        },
+        {
+          "id": "c",
+          "text": "Article 121"
+        },
+        {
+          "id": "d",
+          "text": "Article 122"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Article 122(1) bars judicial inquiry into parliamentary proceedings on the ground of alleged procedural irregularity (though substantive illegality or unconstitutionality can be reviewed).",
+      "source": "Article 122"
+    },
+    {
+      "id": "PARLIAMENT-Q052",
+      "question": "Under Article 120 of the Constitution, business in Parliament is transacted in Hindi or English. However, who can permit a member who cannot adequately express themselves in Hindi or English to address the House in their mother tongue?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President of India"
+        },
+        {
+          "id": "b",
+          "text": "The Chairman of the Rajya Sabha or the Speaker of the Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Union Home Minister"
+        },
+        {
+          "id": "d",
+          "text": "The Supreme Court of India"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Under the proviso to Article 120(1), the Chairman of the Rajya Sabha or Speaker of the Lok Sabha may permit any member to address the House in their mother tongue.",
+      "source": "Article 120(1)"
+    },
+    {
+      "id": "PARLIAMENT-Q053",
+      "question": "How much prior notice is generally required for introducing a Private Member's Bill in Parliament, compared to a Government (Public) Bill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 days for Private Member's Bill; 1 month for Government Bill"
+        },
+        {
+          "id": "b",
+          "text": "1 month for Private Member's Bill; 7 days for Government Bill"
+        },
+        {
+          "id": "c",
+          "text": "14 days for both"
+        },
+        {
+          "id": "d",
+          "text": "No prior notice is required for either"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Introduction of a Private Member's Bill requires 1 month's notice (and is taken up only on Fridays), whereas a Government Bill requires only 7 days' notice.",
+      "source": "Lok Sabha Rules of Procedure"
+    },
+    {
+      "id": "PARLIAMENT-Q054",
+      "question": "In the Indian Parliament, who is classified as a 'Private Member'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only Independent MPs who do not belong to any political party"
+        },
+        {
+          "id": "b",
+          "text": "Only MPs belonging to Opposition parties"
+        },
+        {
+          "id": "c",
+          "text": "Any Member of Parliament (whether from the ruling party or Opposition) who is NOT a Minister"
+        },
+        {
+          "id": "d",
+          "text": "Only nominated members of the Rajya Sabha"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Any MP who is not a Minister—even if they belong to the ruling party—is a Private Member, and a bill introduced by them is a Private Member's Bill.",
+      "source": "Parliamentary Terminology"
+    },
+    {
+      "id": "PARLIAMENT-Q055",
+      "question": "Which Constitutional Amendment Act made it obligatory for the President of India to give assent to a Constitutional Amendment Bill passed by both Houses of Parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24th Constitutional Amendment Act, 1971"
+        },
+        {
+          "id": "b",
+          "text": "42nd Constitutional Amendment Act, 1976"
+        },
+        {
+          "id": "c",
+          "text": "44th Constitutional Amendment Act, 1978"
+        },
+        {
+          "id": "d",
+          "text": "52nd Constitutional Amendment Act, 1985"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "The 24th Constitutional Amendment Act, 1971 amended Article 368(2) to replace 'it shall be presented to the President for his assent and upon such assent being given' with 'he shall give his assent', removing any Presidential veto over Constitutional Amendment Bills.",
+      "source": "Article 368(2); 24th Amendment Act, 1971"
+    },
+    {
+      "id": "PARLIAMENT-Q056",
+      "question": "Under Article 111 of the Constitution, can the President return a Money Bill to Parliament for reconsideration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, within 14 days"
+        },
+        {
+          "id": "b",
+          "text": "No, the President may either give assent or withhold assent to a Money Bill, but CANNOT return it for reconsideration"
+        },
+        {
+          "id": "c",
+          "text": "Yes, only if the Rajya Sabha requests it"
+        },
+        {
+          "id": "d",
+          "text": "Yes, after consulting the Supreme Court under Article 143"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The proviso to Article 111 explicitly excludes Money Bills from being returned for reconsideration (because a Money Bill is introduced with the President's prior recommendation).",
+      "source": "Article 111 (Proviso)"
+    },
+    {
+      "id": "PARLIAMENT-Q057",
+      "question": "A grant made by the Lok Sabha to meet an unexpected demand upon the resources of India when, on account of the magnitude or indefinite character of the service, the demand cannot be stated with usual budget details is called:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excess Grant"
+        },
+        {
+          "id": "b",
+          "text": "Vote of Credit"
+        },
+        {
+          "id": "c",
+          "text": "Token Grant"
+        },
+        {
+          "id": "d",
+          "text": "Additional Grant"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Under Article 116(1)(b), a Vote of Credit is like a 'blank cheque' given to the Executive by the Lok Sabha for an unexpected, indefinite-scale expenditure (e.g., sudden war or emergency).",
+      "source": "Article 116(1)(b)"
+    },
+    {
+      "id": "PARLIAMENT-Q058",
+      "question": "Before an 'Excess Grant' (when expenditure exceeds the amount granted for a service in a financial year) is submitted to the Lok Sabha for voting, it must be approved by which Parliamentary Committee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estimates Committee"
+        },
+        {
+          "id": "b",
+          "text": "Public Accounts Committee"
+        },
+        {
+          "id": "c",
+          "text": "Business Advisory Committee"
+        },
+        {
+          "id": "d",
+          "text": "Rules Committee"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Demands for Excess Grants (Article 115) are first scrutinized and recommended for regularization by the Public Accounts Committee (PAC) before being voted by the Lok Sabha.",
+      "source": "Article 115(1)(b); Lok Sabha Practice"
+    },
+    {
+      "id": "PARLIAMENT-Q059",
+      "question": "Which Constitutional Amendment Act froze the total number of Lok Sabha seats allotted to each State on the basis of the 1971 Census until the first census taken after the year 2026?",
+      "options": [
+        {
+          "id": "a",
+          "text": "42nd Amendment Act, 1976"
+        },
+        {
+          "id": "b",
+          "text": "84th Amendment Act, 2001"
+        },
+        {
+          "id": "c",
+          "text": "87th Amendment Act, 2003"
+        },
+        {
+          "id": "d",
+          "text": "91st Amendment Act, 2003"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "The 84th Constitutional Amendment Act, 2001 extended the freeze on inter-state allocation of Lok Sabha seats (based on the 1971 Census) by another 25 years, until the first census taken after 2026.",
+      "source": "Articles 81 & 82; 84th Amendment Act, 2001"
+    },
+    {
+      "id": "PARLIAMENT-Q060",
+      "question": "What is the maximum time limit for a 'Short Duration Discussion' (also known as a Two-Hour Discussion) in Parliament?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 minutes"
+        },
+        {
+          "id": "b",
+          "text": "1 hour"
+        },
+        {
+          "id": "c",
+          "text": "2 hours"
+        },
+        {
+          "id": "d",
+          "text": "5 hours"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "A Short Duration Discussion (Rule 193 in LS) is allotted a maximum of 2 hours to discuss a matter of urgent public importance, with no formal motion or vote at the end.",
+      "source": "Rule 193, Lok Sabha Rules"
+    },
+    {
+      "id": "PARLIAMENT-Q061",
+      "question": "The Parliament of India has the 'power to make laws' for which of the following?\n1. The Union of India\n2. Any part of the territory/sub-territory of India\n3. Indian citizens living anywhere in the world and their property\nSelect the correct answer from the code given below:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only 1"
+        },
+        {
+          "id": "b",
+          "text": "Only 1 and 2"
+        },
+        {
+          "id": "c",
+          "text": "Only 2 and 3"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Under Article 245(1), Parliament may make laws for the whole or any part of the territory of India. Under Article 245(2), no law made by Parliament shall be deemed invalid on the ground that it would have extra-territorial operation—hence Parliament alone can make laws binding on Indian citizens and their property anywhere in the world.",
+      "source": "Article 245(1) & 245(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q062",
+      "question": "Which of the following bills does NOT lapse upon the dissolution of the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A bill originating in the Lok Sabha and pending in the Lok Sabha"
+        },
+        {
+          "id": "b",
+          "text": "A bill originating in the Lok Sabha, passed by it, and pending in the Rajya Sabha"
+        },
+        {
+          "id": "c",
+          "text": "A bill originating in the Rajya Sabha and pending in the Lok Sabha"
+        },
+        {
+          "id": "d",
+          "text": "A bill originating in the Rajya Sabha and still pending in the Rajya Sabha (not yet passed by the Lok Sabha)"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Under Article 107(4), a bill pending in the Rajya Sabha which has not been passed by the Lok Sabha does NOT lapse on the dissolution of the Lok Sabha. All other three categories (pending in LS, or passed by LS and pending in RS) lapse.",
+      "source": "Article 107(4) & 107(5)"
+    },
+    {
+      "id": "PARLIAMENT-Q063",
+      "question": "Consider the following statements regarding the Rajya Sabha:\n1. The Constitution of India fixes the term of office of a member of the Rajya Sabha at six years.\n2. One-third of its members retire every second year.\n3. The first batch of retiring members in 1952 was decided by lottery.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Statement 1 is a classic UPPSC trap: the Constitution (Article 83(1)) did NOT fix the term of Rajya Sabha members—it left it to Parliament! Parliament fixed the 6-year term in the Representation of the People Act, 1951. Statements 2 and 3 are correct.",
+      "source": "Article 83(1); Representation of the People Act, 1951"
+    },
+    {
+      "id": "PARLIAMENT-Q064",
+      "question": "Match the following Cut Motions moved in the Lok Sabha with their exact monetary proposals:\n1. Policy Cut Motion — a. Reduce the demand by Rs. 100\n2. Economy Cut Motion — b. Reduce the demand to Re. 1\n3. Token Cut Motion — c. Reduce the demand by a specified amount\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1-b, 2-c, 3-a"
+        },
+        {
+          "id": "b",
+          "text": "1-a, 2-b, 3-c"
+        },
+        {
+          "id": "c",
+          "text": "1-c, 2-b, 3-a"
+        },
+        {
+          "id": "d",
+          "text": "1-b, 2-a, 3-c"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Policy Cut reduces the demand to Re. 1 (disapproval of underlying policy); Economy Cut reduces the demand by a specific amount (for economy in expenditure); Token Cut reduces the demand by Rs. 100 (to ventilate a specific grievance).",
+      "source": "Rule 209, Lok Sabha Rules of Procedure"
+    },
+    {
+      "id": "PARLIAMENT-Q065",
+      "question": "When a resolution for the removal of the Speaker of the Lok Sabha is under consideration in the House, which of the following statements are correct?\n1. The Speaker cannot preside over the sitting of the House.\n2. The Speaker cannot speak or take part in the proceedings of the House.\n3. The Speaker is entitled to vote in the first instance, but NOT in the case of an equality of votes.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 96, while a resolution for removal is under consideration, the Speaker shall not preside (Statement 1 is true), DOES have the right to speak and take part in proceedings (Statement 2 is false), and is entitled to vote only in the first instance, NOT a casting vote in case of equality (Statement 3 is true).",
+      "source": "Article 96(1) & 96(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q066",
+      "question": "Since 1950, a joint sitting of both Houses of Parliament under Article 108 has been convened to pass which of the following bills?\n1. Dowry Prohibition Bill, 1960\n2. Banking Service Commission (Repeal) Bill, 1977\n3. Prevention of Terrorism Bill (POTA), 2002\n4. Women's Reservation Bill, 2008\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 108 has been invoked only three times in Indian parliamentary history: Dowry Prohibition Bill (1961 sitting), Banking Service Commission (Repeal) Bill (1978 sitting), and Prevention of Terrorism Bill / POTA (2002 sitting). The Women's Reservation Bill was a Constitutional Amendment Bill, for which no joint sitting is constitutionally permitted.",
+      "source": "Article 108"
+    },
+    {
+      "id": "PARLIAMENT-Q067",
+      "question": "Which of the following correctly distinguishes a Financial Bill (Category I) under Article 117(1) from a Financial Bill (Category II) under Article 117(3)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Financial Bill (I) can be introduced in either House, whereas Financial Bill (II) can be introduced only in the Lok Sabha."
+        },
+        {
+          "id": "b",
+          "text": "Financial Bill (I) can be introduced only in the Lok Sabha with the President's recommendation, whereas Financial Bill (II) can be introduced in either House without prior Presidential recommendation (needed only at the consideration stage)."
+        },
+        {
+          "id": "c",
+          "text": "Neither Financial Bill (I) nor Financial Bill (II) can be referred to a joint sitting of Parliament."
+        },
+        {
+          "id": "d",
+          "text": "The Rajya Sabha can detain Financial Bill (I) for only 14 days."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "A Financial Bill (Category I, Art 117(1)) shares two features with a Money Bill: introduction only in Lok Sabha and prior recommendation of the President; otherwise it is treated like an Ordinary Bill. A Financial Bill (Category II, Art 117(3)) involves expenditure from the Consolidated Fund of India without Art 110 matters, can be introduced in EITHER House, and requires Presidential recommendation only at the consideration stage.",
+      "source": "Article 117(1) & 117(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q068",
+      "question": "Who is the final deciding authority on questions of disqualification of a Member of Parliament under (i) Article 102(1) (e.g., holding an office of profit) and (ii) the Tenth Schedule (defection), respectively?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(i) Supreme Court; (ii) President of India"
+        },
+        {
+          "id": "b",
+          "text": "(i) President of India (on the binding opinion of the Election Commission); (ii) Presiding Officer of the concerned House"
+        },
+        {
+          "id": "c",
+          "text": "(i) Election Commission of India; (ii) Prime Minister of India"
+        },
+        {
+          "id": "d",
+          "text": "(i) Presiding Officer of the concerned House; (ii) President of India"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 103, questions of disqualification under Article 102(1) are decided by the President, who MUST obtain and act according to the opinion of the Election Commission. Under the Tenth Schedule (Article 102(2)), the Chairman (RS) or Speaker (LS) decides defection disqualifications (subject to judicial review per Kihoto Hollohan, 1992).",
+      "source": "Articles 102, 103; Tenth Schedule"
+    },
+    {
+      "id": "PARLIAMENT-Q069",
+      "question": "Which of the following expenditures is/are NOT 'charged' on the Consolidated Fund of India under Article 112(3)?\n1. Emoluments and allowances of the President\n2. Salaries and allowances of the Speaker and Deputy Speaker of the Lok Sabha\n3. Salaries and allowances of the Prime Minister and Union Ministers\n4. Debt charges for which the Government of India is liable\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "3 and 4 only"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Under Article 112(3), salaries of the President, Chairman/Deputy Chairman of RS, Speaker/Deputy Speaker of LS, SC judges, CAG, and Union debt charges are 'charged' on the Consolidated Fund of India (non-votable, though discussable). Salaries of the Prime Minister and Union Ministers are VOTABLE expenditure ('expenditure made from' CFI), not charged expenditure.",
+      "source": "Article 112(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q070",
+      "question": "A resolution passed by the Rajya Sabha under Article 249 empowering Parliament to legislate on a State List subject in the national interest remains in force for a maximum period of:",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 months at a time, extendable once only"
+        },
+        {
+          "id": "b",
+          "text": "1 year at a time, renewable any number of times (each time not exceeding 1 year)"
+        },
+        {
+          "id": "c",
+          "text": "2 years at a time, non-renewable"
+        },
+        {
+          "id": "d",
+          "text": "3 years at a time, subject to Lok Sabha ratification"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 249(2), such a resolution remains in force for a period not exceeding one year, but can be renewed any number of times, each renewal not exceeding one year. Laws made under it cease to have effect six months after the resolution expires.",
+      "source": "Article 249(2) & 249(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q071",
+      "question": "In parliamentary terminology, what does the term 'Guillotine' refer to?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Expulsion of a member from the House for the remainder of the session"
+        },
+        {
+          "id": "b",
+          "text": "Putting all remaining undiscussed demands for grants to vote together on the last allotted day of the Budget"
+        },
+        {
+          "id": "c",
+          "text": "Permanent dissolution of a Parliamentary Standing Committee"
+        },
+        {
+          "id": "d",
+          "text": "Stopping debate on a bill immediately after the Prime Minister speaks"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "In budgetary procedure, 'Guillotine' occurs on the last of the days allotted for discussion and voting of Demands for Grants, when the Speaker puts all remaining undiscussed demands to vote at once to dispose of them within the time limit.",
+      "source": "Lok Sabha Rules of Procedure (Rule 208)"
+    },
+    {
+      "id": "PARLIAMENT-Q072",
+      "question": "Under Article 101 and the Representation of the People Act, 1951, what happens if a person is elected to BOTH Houses of Parliament (Lok Sabha and Rajya Sabha) and fails to intimate their choice within 10 days?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their seat in the Lok Sabha becomes vacant automatically."
+        },
+        {
+          "id": "b",
+          "text": "Their seat in the Rajya Sabha becomes vacant automatically."
+        },
+        {
+          "id": "c",
+          "text": "Both seats become vacant automatically."
+        },
+        {
+          "id": "d",
+          "text": "The Election Commission decides which seat they retain."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Section 68 of the RPA, 1951, if a person elected to both Houses does not intimate their choice within 10 days, their seat in the RAJYA SABHA becomes vacant automatically.",
+      "source": "Article 101; Section 68, RPA 1951"
+    },
+    {
+      "id": "PARLIAMENT-Q073",
+      "question": "If a person is elected simultaneously to a seat in Parliament and a seat in a State Legislature, and fails to resign from the State Legislature within 14 days, which seat becomes vacant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The seat in the State Legislature becomes vacant."
+        },
+        {
+          "id": "b",
+          "text": "The seat in Parliament becomes vacant."
+        },
+        {
+          "id": "c",
+          "text": "Both seats become vacant."
+        },
+        {
+          "id": "d",
+          "text": "The President decides which seat is vacated."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under the Prohibition of Simultaneous Membership Rules, 1950 (framed under Article 101(2)), if a person does not resign their seat in the State Legislature within 14 days, their seat in PARLIAMENT becomes vacant!",
+      "source": "Article 101(2); Prohibition of Simultaneous Membership Rules, 1950"
+    },
+    {
+      "id": "PARLIAMENT-Q074",
+      "question": "What is the exact effect of 'Prorogation' of a House of Parliament on (i) pending Bills and (ii) pending Notices (other than notices for introducing bills)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(i) Pending bills lapse; (ii) Pending notices do not lapse."
+        },
+        {
+          "id": "b",
+          "text": "(i) Pending bills do NOT lapse; (ii) Pending notices (except for introducing bills) lapse and fresh notice must be given for the next session."
+        },
+        {
+          "id": "c",
+          "text": "Both pending bills and pending notices lapse."
+        },
+        {
+          "id": "d",
+          "text": "Neither pending bills nor pending notices lapse."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 107(3), prorogation does NOT cause any pending bill to lapse. However, all pending notices (motions, questions, resolutions—other than notices for introducing bills) lapse on prorogation and must be renewed in the next session.",
+      "source": "Article 107(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q075",
+      "question": "A bill passed by the Lok Sabha is pending in the Rajya Sabha, and the President has ALREADY notified their intention to summon a joint sitting of both Houses under Article 108. If the Lok Sabha is subsequently dissolved before the joint sitting meets, what happens to the bill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The bill lapses automatically under Article 107(5)."
+        },
+        {
+          "id": "b",
+          "text": "The bill does NOT lapse, and the joint sitting can still be held and pass the bill."
+        },
+        {
+          "id": "c",
+          "text": "The bill is converted into an Ordinance by the President."
+        },
+        {
+          "id": "d",
+          "text": "The bill is referred to the Supreme Court for approval."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 108(5), once the President has notified their intention to summon a joint sitting, the bill does NOT lapse even if the Lok Sabha is subsequently dissolved.",
+      "source": "Article 108(5)"
+    },
+    {
+      "id": "PARLIAMENT-Q076",
+      "question": "In which of the following matters does the Rajya Sabha enjoy EQUAL constitutional powers with the Lok Sabha?\n1. Introduction and passage of Constitutional Amendment Bills\n2. Election and impeachment of the President\n3. Approval of ordinances issued by the President\n4. Removal of the Council of Ministers via No-Confidence Motion\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Rajya Sabha has equal status with Lok Sabha in Constitutional Amendment Bills (Art 368), election and impeachment of the President (Art 54, 61), and approval of Ordinances (Art 123). However, No-Confidence Motions (4) are exclusive to the Lok Sabha.",
+      "source": "Articles 54, 61, 75(3), 123, 368"
+    },
+    {
+      "id": "PARLIAMENT-Q077",
+      "question": "While BOTH Houses must approve a proclamation of National Emergency (Article 352) within one month, a resolution for the DISCONTINUANCE (revocation) of a National Emergency can be passed ONLY by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Rajya Sabha by special majority"
+        },
+        {
+          "id": "b",
+          "text": "The Lok Sabha by simple majority"
+        },
+        {
+          "id": "c",
+          "text": "Both Houses sitting jointly"
+        },
+        {
+          "id": "d",
+          "text": "A two-thirds majority of State Legislatures"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 352(7) and 352(8) (inserted by the 44th Amendment, 1978), a resolution disapproving the continuance of a National Emergency is considered and passed ONLY by the Lok Sabha by a simple majority.",
+      "source": "Article 352(7) & 352(8) (44th Amendment)"
+    },
+    {
+      "id": "PARLIAMENT-Q078",
+      "question": "A resolution for the removal of the Vice-President of India (ex-officio Chairman of Rajya Sabha) under Article 67(b) can be introduced ONLY in the Rajya Sabha and must be passed by:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Special majority (2/3rd present & voting) in both Houses"
+        },
+        {
+          "id": "b",
+          "text": "Effective majority (majority of all the then members) in the Rajya Sabha and agreed to by a simple majority in the Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "Simple majority in both Houses"
+        },
+        {
+          "id": "d",
+          "text": "Two-thirds of the total membership of both Houses (same as Presidential impeachment)"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 67(b), a resolution to remove the Vice-President (with 14 days' notice) must be passed by an effective majority ('majority of all the then members') of the Rajya Sabha and agreed to by the Lok Sabha (simple majority).",
+      "source": "Article 67(b)"
+    },
+    {
+      "id": "PARLIAMENT-Q079",
+      "question": "Which of the following statements about the Deputy Chairman of the Rajya Sabha is/are correct?\n1. The Deputy Chairman is subordinate to the Chairman of the Rajya Sabha.\n2. The Deputy Chairman is directly responsible to the Rajya Sabha, not subordinate to the Chairman.\n3. The Deputy Chairman submits their resignation to the Chairman of the Rajya Sabha.\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 only"
+        },
+        {
+          "id": "d",
+          "text": "2 only"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Just like the Deputy Speaker of the Lok Sabha, the Deputy Chairman of the Rajya Sabha is NOT subordinate to the Chairman; they are directly responsible to the Rajya Sabha (Statement 2 is true, 1 is false). Under Article 90(b), they resign to the Chairman (Statement 3 is true).",
+      "source": "Articles 89 & 90"
+    },
+    {
+      "id": "PARLIAMENT-Q080",
+      "question": "Under the Tenth Schedule (Anti-Defection Law, 52nd Amendment 1985), a NOMINATED member of a House of Parliament incurs disqualification if they join any political party:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Immediately upon taking their seat"
+        },
+        {
+          "id": "b",
+          "text": "After the expiry of 6 months from the date on which they take their seat in the House"
+        },
+        {
+          "id": "c",
+          "text": "Only if they vote against the government on a Money Bill"
+        },
+        {
+          "id": "d",
+          "text": "Nominated members are completely exempt from the Tenth Schedule"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Paragraph 2(3) of the Tenth Schedule, a nominated member may join a political party within 6 months of taking their seat without disqualification, but incurs disqualification if they join any political party AFTER the expiry of those 6 months.",
+      "source": "Tenth Schedule, Paragraph 2(3)"
+    },
+    {
+      "id": "PARLIAMENT-Q081",
+      "question": "Under the Tenth Schedule of the Constitution, an independently elected Member of Parliament becomes disqualified if they:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Join any political party after their election"
+        },
+        {
+          "id": "b",
+          "text": "Support a coalition government from outside without joining any party"
+        },
+        {
+          "id": "c",
+          "text": "Abstain from voting on an Ordinary Bill"
+        },
+        {
+          "id": "d",
+          "text": "Join a political party only after 6 months of election"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Under Paragraph 2(2) of the Tenth Schedule, an independently elected member incurs disqualification immediately if they join ANY political party after election.",
+      "source": "Tenth Schedule, Paragraph 2(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q082",
+      "question": "The 91st Constitutional Amendment Act, 2003 omitted the 'split' exemption (one-third members) from the Tenth Schedule. Currently, disqualification on the ground of defection does NOT apply in case of a 'merger' if at least what fraction of a legislature party agrees to merge with another party?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One-third (1/3)"
+        },
+        {
+          "id": "b",
+          "text": "One-half (1/2)"
+        },
+        {
+          "id": "c",
+          "text": "Two-thirds (2/3)"
+        },
+        {
+          "id": "d",
+          "text": "Three-fourths (3/4)"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "After the 91st Amendment (2003) deleted Paragraph 3 (split by 1/3rd), Paragraph 4 still protects a 'merger' when not less than two-thirds (2/3rd) of the members of the legislature party agree to the merger.",
+      "source": "Tenth Schedule, Paragraph 4; 91st Amendment Act, 2003"
+    },
+    {
+      "id": "PARLIAMENT-Q083",
+      "question": "Under Article 110(2), a Bill shall NOT be deemed to be a Money Bill by reason ONLY that it provides for which of the following?\n1. Imposition of fines or other pecuniary penalties\n2. Demand or payment of fees for licences or fees for services rendered\n3. Imposition, abolition, remission, alteration, or regulation of any tax by any local authority for local purposes\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 only"
+        },
+        {
+          "id": "b",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Article 110(2) explicitly lists all three—fines/pecuniary penalties, licence/service fees, and local taxes by local authorities—as exclusions that by themselves do NOT make a bill a Money Bill.",
+      "source": "Article 110(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q084",
+      "question": "Which of the following statements regarding the 'Panel of Chairpersons' of the Lok Sabha is NOT correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Speaker nominates from among the members a panel of not more than 10 chairpersons."
+        },
+        {
+          "id": "b",
+          "text": "Any of them can preside over the House in the absence of the Speaker or the Deputy Speaker."
+        },
+        {
+          "id": "c",
+          "text": "A member of the panel can preside even when the office of the Speaker or Deputy Speaker is VACANT."
+        },
+        {
+          "id": "d",
+          "text": "They have the same powers as the Speaker when presiding."
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "A member of the Panel of Chairpersons can preside ONLY during the ABSENCE of the Speaker/Deputy Speaker, NOT when their offices are VACANT. When vacant, the President appoints a member of the House under Article 95(1) to perform the Speaker's duties.",
+      "source": "Article 95(1); Rule 9, Lok Sabha Rules"
+    },
+    {
+      "id": "PARLIAMENT-Q085",
+      "question": "Which of the following offices are NOT mentioned in the Constitution of India?\n1. Leader of the House\n2. Leader of the Opposition\n3. Whip\n4. Deputy Speaker of Lok Sabha\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Leader of the House (mentioned in Rules of Procedure), Leader of the Opposition (mentioned in 1977 statute), and Whip (based on parliamentary convention, neither in Constitution nor Rules nor statute) are NOT mentioned in the Constitution. Deputy Speaker IS explicitly provided in Article 93.",
+      "source": "Article 93; Parliamentary Statutes & Conventions"
+    },
+    {
+      "id": "PARLIAMENT-Q086",
+      "question": "Under the Constitution of India, Parliament can legislate on a subject in the State List under which of the following extraordinary circumstances?\n1. When Rajya Sabha passes a resolution under Article 249\n2. During a Proclamation of National Emergency under Article 250\n3. When two or more States request Parliament under Article 252\n4. For implementing international treaties and agreements under Article 253\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All four Articles (249, 250, 252, and 253)—plus President's Rule under Article 356/357—empower Parliament to legislate on State List subjects.",
+      "source": "Articles 249, 250, 252, 253, 356"
+    },
+    {
+      "id": "PARLIAMENT-Q087",
+      "question": "When Parliament enacts a law on a State List subject upon the request of two or more States under Article 252, who has the power to amend or repeal that law later?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Either Parliament or the Legislatures of the requesting States"
+        },
+        {
+          "id": "b",
+          "text": "Parliament ONLY (the requesting State Legislatures cannot amend or repeal it)"
+        },
+        {
+          "id": "c",
+          "text": "Only the requesting State Legislatures"
+        },
+        {
+          "id": "d",
+          "text": "The President by Ordinance"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Under Article 252(2), a law enacted by Parliament on State request can be amended or repealed ONLY by an Act of Parliament, NOT by the State Legislatures that originally requested it.",
+      "source": "Article 252(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q088",
+      "question": "A law made by Parliament on a State List subject during a National Emergency under Article 250 ceases to have effect on the expiration of what period after the Proclamation of Emergency ceases to operate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Immediately upon revocation of Emergency"
+        },
+        {
+          "id": "b",
+          "text": "Six weeks after Emergency ceases"
+        },
+        {
+          "id": "c",
+          "text": "Six months after Emergency ceases"
+        },
+        {
+          "id": "d",
+          "text": "One year after Emergency ceases"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Under Article 250(2), a law made by Parliament on a State List subject during a National Emergency becomes inoperative on the expiration of 6 months after the Emergency ceases to operate (unlike President's Rule laws under Art 357, which continue even after President's Rule ends until altered/repealed by the State Legislature).",
+      "source": "Article 250(2) vs Article 357(2)"
+    },
+    {
+      "id": "PARLIAMENT-Q089",
+      "question": "Which amendment to the Representation of the People Act, 1951 replaced the secret ballot with an 'open ballot' system for Rajya Sabha elections and removed the domicile requirement for Rajya Sabha candidates?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RPA (Amendment) Act, 1988"
+        },
+        {
+          "id": "b",
+          "text": "RPA (Amendment) Act, 2003"
+        },
+        {
+          "id": "c",
+          "text": "RPA (Amendment) Act, 2010"
+        },
+        {
+          "id": "d",
+          "text": "RPA (Amendment) Act, 2017"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "The Representation of the People (Amendment) Act, 2003 introduced open ballot voting (MLAs show their marked ballot to their party's authorized agent to curb cross-voting) and removed the requirement that a Rajya Sabha candidate be an elector in the same State—both upheld by the SC in Kuldip Nayar v. Union of India (2006).",
+      "source": "RPA (Amendment) Act, 2003; Kuldip Nayar (2006)"
+    },
+    {
+      "id": "PARLIAMENT-Q090",
+      "question": "In Shailesh Manubhai Parmar v. Election Commission of India (2018), what did the Supreme Court rule regarding the use of the NOTA (None of the Above) option in Rajya Sabha elections?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NOTA is mandatory in Rajya Sabha elections."
+        },
+        {
+          "id": "b",
+          "text": "NOTA is NOT applicable to Rajya Sabha elections, which use indirect proportional representation with open ballot."
+        },
+        {
+          "id": "c",
+          "text": "NOTA applies only to nominated seats."
+        },
+        {
+          "id": "d",
+          "text": "NOTA can be used only by independent MLAs."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "In 2018, the Supreme Court struck down ECI's notifications introducing NOTA in Rajya Sabha elections, holding that NOTA is meant only for direct elections (Lok Sabha/Assemblies) and would undermine party discipline and foster defection in indirect PR-STV Rajya Sabha polls.",
+      "source": "Shailesh Manubhai Parmar v. ECI (2018)"
+    },
+    {
+      "id": "PARLIAMENT-Q091",
+      "question": "Arrange the following six stages of enactment of the Union Budget in Parliament in the exact correct chronological sequence:\n1. Passing of Appropriation Bill\n2. Presentation of Budget\n3. Scrutiny by Departmental Committees\n4. General Discussion\n5. Voting on Demands for Grants\n6. Passing of Finance Bill\nSelect the correct code:",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 - 4 - 3 - 5 - 1 - 6"
+        },
+        {
+          "id": "b",
+          "text": "2 - 3 - 4 - 5 - 1 - 6"
+        },
+        {
+          "id": "c",
+          "text": "2 - 4 - 5 - 3 - 6 - 1"
+        },
+        {
+          "id": "d",
+          "text": "2 - 4 - 3 - 1 - 5 - 6"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Exact 6 stages: (1) Presentation of Budget -> (2) General Discussion -> (3) Scrutiny by DRSCs (during recess) -> (4) Voting on Demands for Grants (LS only) -> (5) Passing of Appropriation Bill -> (6) Passing of Finance Bill (within 75 days of introduction).",
+      "source": "Articles 112–117; Budget Procedure"
+    },
+    {
+      "id": "PARLIAMENT-Q092",
+      "question": "Under the Provisional Collection of Taxes Act, 1931, the Finance Bill must be enacted (passed by Parliament and assented to by the President) within how many days of its introduction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 days"
+        },
+        {
+          "id": "b",
+          "text": "60 days"
+        },
+        {
+          "id": "c",
+          "text": "75 days"
+        },
+        {
+          "id": "d",
+          "text": "90 days"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Under the Provisional Collection of Taxes Act, 1931, the Finance Bill must be enacted within 75 days of its introduction.",
+      "source": "Provisional Collection of Taxes Act, 1931"
+    },
+    {
+      "id": "PARLIAMENT-Q093",
+      "question": "Under Article 121 of the Constitution of India, no discussion shall take place in Parliament with respect to the conduct of any Judge of the Supreme Court or of a High Court in the discharge of their duties EXCEPT:",
+      "options": [
+        {
+          "id": "a",
+          "text": "During Question Hour with the Speaker's permission"
+        },
+        {
+          "id": "b",
+          "text": "Upon a motion for presenting an address to the President praying for the removal of the Judge"
+        },
+        {
+          "id": "c",
+          "text": "Whenever the Union Law Minister introduces a censure motion"
+        },
+        {
+          "id": "d",
+          "text": "During the General Discussion on the Union Budget"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 121 protects judicial independence by prohibiting parliamentary discussion of an SC or HC judge's conduct EXCEPT upon a substantive motion for presenting an address to the President for the judge's removal.",
+      "source": "Article 121"
+    },
+    {
+      "id": "PARLIAMENT-Q094",
+      "question": "Under Article 98 of the Constitution, each House of Parliament has its own separate secretarial staff headed by a Secretary-General. Who appoints the Secretary-General of the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The President of India on Cabinet advice"
+        },
+        {
+          "id": "b",
+          "text": "The Speaker of the Lok Sabha"
+        },
+        {
+          "id": "c",
+          "text": "The Union Public Service Commission"
+        },
+        {
+          "id": "d",
+          "text": "The Prime Minister of India"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "To safeguard legislative independence from the executive, each House has a separate secretariat under Article 98, and its permanent head (Secretary-General) is appointed by the Presiding Officer of that House (Speaker for LS, Chairman for RS).",
+      "source": "Article 98"
+    },
+    {
+      "id": "PARLIAMENT-Q095",
+      "question": "Which of the following statements about a 'Point of Order' in Parliament is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is a regular motion that is put to vote at the end of a debate."
+        },
+        {
+          "id": "b",
+          "text": "It is an extraordinary device raised when House proceedings do not follow normal rules; it suspends proceedings and NO debate is allowed on it."
+        },
+        {
+          "id": "c",
+          "text": "It can be raised only by the Prime Minister or a Cabinet Minister."
+        },
+        {
+          "id": "d",
+          "text": "It requires 14 days' prior written notice."
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "A Point of Order relates to the interpretation or enforcement of the Rules of Procedure or Articles of the Constitution regulating House business. Usually raised by an opposition MP to control government, it suspends proceedings and allows no debate (the Presiding Officer's ruling is final).",
+      "source": "Rule 376, Lok Sabha Rules"
+    },
+    {
+      "id": "PARLIAMENT-Q096",
+      "question": "What is a 'No-Day-Yet-Named Motion' in the Lok Sabha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A motion rejected outright by the Speaker"
+        },
+        {
+          "id": "b",
+          "text": "A motion admitted by the Speaker, but for which no date has yet been fixed for discussion"
+        },
+        {
+          "id": "c",
+          "text": "A motion that cannot be discussed until the next Lok Sabha is elected"
+        },
+        {
+          "id": "d",
+          "text": "A secret motion kept in a sealed cover"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "A No-Day-Yet-Named Motion is a motion that has been admitted by the Speaker, but no specific date has been fixed for its discussion (the Speaker later allots time in consultation with the Leader of the House or BAC).",
+      "source": "Rule 189, Lok Sabha Rules"
+    },
+    {
+      "id": "PARLIAMENT-Q097",
+      "question": "In parliamentary procedure, which type of 'Closure Motion' allows ONLY important clauses of a bill to be taken up for debate and voting while intervening clauses are skipped and taken as passed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Simple Closure"
+        },
+        {
+          "id": "b",
+          "text": "Closure by Compartments"
+        },
+        {
+          "id": "c",
+          "text": "Kangaroo Closure"
+        },
+        {
+          "id": "d",
+          "text": "Guillotine Closure"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Under 'Kangaroo Closure', only selected important clauses are debated and voted upon, while intervening clauses are jumped over (like a kangaroo) and taken as passed.",
+      "source": "Parliamentary Procedure (Closure Motions)"
+    },
+    {
+      "id": "PARLIAMENT-Q098",
+      "question": "Under Article 104 of the Constitution, what is the daily monetary penalty prescribed if a person sits or votes as a Member of Parliament before taking the oath under Article 99 or knowing they are disqualified?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs. 100 per day"
+        },
+        {
+          "id": "b",
+          "text": "Rs. 500 per day"
+        },
+        {
+          "id": "c",
+          "text": "Rs. 1,000 per day"
+        },
+        {
+          "id": "d",
+          "text": "Rs. 5,000 per day"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Article 104 prescribes a penalty of Rs. 500 for each day on which a person sits or votes as a member before complying with Article 99 (oath) or when they know they are not qualified or are disqualified.",
+      "source": "Article 104"
+    },
+    {
+      "id": "PARLIAMENT-Q099",
+      "question": "Which of the following constitutional amendments does NOT require ratification by half of the State Legislatures under the proviso to Article 368(2)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Election of the President (Articles 54 & 55)"
+        },
+        {
+          "id": "b",
+          "text": "Supreme Court and High Courts (Chapter IV of Part V & Chapter V of Part VI)"
+        },
+        {
+          "id": "c",
+          "text": "Any of the Lists in the Seventh Schedule"
+        },
+        {
+          "id": "d",
+          "text": "Fundamental Rights (Part III) and Directive Principles of State Policy (Part IV)"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Amendments to Fundamental Rights (Part III) and DPSPs (Part IV) require only a special majority of Parliament (subject to Basic Structure)—they do NOT require ratification by half of the States. Federal provisions (Presidential election, SC/HC, Seventh Schedule, GST Council, Art 368 itself) require ratification by at least half the States.",
+      "source": "Article 368(2) Proviso"
+    },
+    {
+      "id": "PARLIAMENT-Q100",
+      "question": "Consider the following statements regarding 'Parliamentary Forums' in India:\n1. The first Parliamentary Forum on Water Conservation and Management was constituted in 2005.\n2. The Speaker of the Lok Sabha is the ex-officio President of all Parliamentary Forums (except the Forum on Population and Public Health, where the Rajya Sabha Chairman is President).\n3. Each Forum consists of not more than 31 members (excluding the President, Co-President, and Vice-Presidents).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "b",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "c",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "d",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "All three statements are correct: the first Parliamentary Forum (Water Conservation & Management) was set up in 2005; the LS Speaker is ex-officio President of all Forums except Population & Public Health (chaired by RS Chairman); and each Forum has up to 31 members (21 LS + 10 RS).",
+      "source": "Lok Sabha Secretariat (Parliamentary Forums)"
+    }
+  ]
+}
