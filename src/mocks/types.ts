@@ -47,6 +47,8 @@ export interface MockMeta {
   mockId: string;
   title: string;
   category: string;
+  /** Subject grouping key (e.g. "Indian Polity") used for the subject-first catalogue. */
+  subject?: string;
   description?: string;
   secondsPerQuestion: number;
   questionCount: number;

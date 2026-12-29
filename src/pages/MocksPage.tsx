@@ -1,36 +1,68 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-hot-toast';
-import { ClipboardList, Clock, History, Play, Trophy, Target, Layers } from 'lucide-react';
+import {
+  ArrowLeft,
+  BookOpen,
+  Book,
+  Calendar,
+  Clock,
+  Globe,
+  History,
+  Microscope,
+  Play,
+  Search,
+  TrendingUp,
+  Flag,
+} from 'lucide-react';
 import { listMocks, formatMinutes } from '../mocks/registry';
-import { listMockAttempts, clearMockAttempts } from '../mocks/mockService';
+import { listMockAttempts } from '../mocks/mockService';
 import { useStudyStore } from '../store/studyStore';
 import { getActiveStudentId } from '../services/authService';
-import { AnimatedNumber } from '../components/ui/AnimatedNumber';
+import { formatRelativeTime } from '../utils/dates';
 import { EmptyState } from '../components/ui/EmptyState';
-import { draftAnsweredCount, listDrafts, type MockDraft } from '../utils/mockDrafts';
-import { formatDuration } from '../mocks/registry';
+import {
+  SUBJECTS,
+  subjectByKey,
+  subjectBgClass,
+  subjectBorderClass,
+} from '../utils/subjects';
+import type { Subject } from '../utils/subjects';
 import type { MockAttempt, MockMeta } from '../mocks/types';
+
+const SUBJECT_ICONS: Record<string, typeof BookOpen> = {
+  'Indian Polity': BookOpen,
+  History: Book,
+  Geography: Globe,
+  'Indian Economy': TrendingUp,
+  'General Science': Microscope,
+  'Current Affairs': Calendar,
+};
 
 export default function MocksPage() {
   const navigate = useNavigate();
   const { user } = useStudyStore();
   const uid = user?.uid || getActiveStudentId();
-  const [attempts, setAttempts] = useState<MockAttempt[]>([]);
-  const [drafts, setDrafts] = useState<Map<string, MockDraft>>(new Map());
   const [mocks, setMocks] = useState<MockMeta[]>([]);
+  const [attempts, setAttempts] = useState<MockAttempt[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
+  const [view, setView] = useState<'subjects' | 'subjectDetail'>('subjects');
+  const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
+  const [search, setSearch] = useState('');
+  const [confirmMockId, setConfirmMockId] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const [list, available] = await Promise.all([listMockAttempts(uid), listMocks()]);
+        const [list, available] = await Promise.all([
+          listMockAttempts(uid),
+          listMocks(),
+        ]);
         if (!cancelled) {
           setAttempts(list);
           setMocks(available);
-          setDrafts(listDrafts(uid));
         }
       } catch (error) {
         console.error('Failed to load mock tests', error);
@@ -44,180 +76,406 @@ export default function MocksPage() {
     };
   }, [uid]);
 
-  const attemptsByMock = useMemo(() => {
-    const map = new Map<string, MockAttempt[]>();
+  // Latest attempt per mock (for the "attempt again" badge).
+  const latestAttemptByMock = useMemo(() => {
+    const map = new Map<string, MockAttempt>();
     for (const a of attempts) {
-      const arr = map.get(a.mockId) || [];
-      arr.push(a);
-      map.set(a.mockId, arr);
+      const existing = map.get(a.mockId);
+      if (!existing || new Date(a.timestamp) > new Date(existing.timestamp)) {
+        map.set(a.mockId, a);
+      }
     }
     return map;
   }, [attempts]);
 
-  const grouped = useMemo(() => {
-    const map = new Map<string, MockMeta[]>();
-    for (const m of mocks) {
-      const arr = map.get(m.category) || [];
-      arr.push(m);
-      map.set(m.category, arr);
+  const latestAttempt = (mockId: string): MockAttempt | undefined =>
+    latestAttemptByMock.get(mockId);
+
+  // ---- Filtering ----
+  const searchLower = search.toLowerCase().trim();
+
+  const visibleSubjects = useMemo(() => {
+    return SUBJECTS.filter(s => {
+      if (!searchLower) return true;
+      return s.name.toLowerCase().includes(searchLower);
+    });
+  }, [searchLower]);
+
+  const visibleMocks = useMemo(() => {
+    if (!selectedSubject) return [];
+    return mocks
+      .filter(m => (m.subject ?? m.category) === selectedSubject.key)
+      .filter(m => {
+        if (!searchLower) return true;
+        return m.title.toLowerCase().includes(searchLower);
+      })
+      .sort((a, b) => a.title.localeCompare(b.title));
+  }, [selectedSubject, mocks, searchLower]);
+
+  const goToSubject = (subject: Subject) => {
+    setSelectedSubject(subject);
+    setView('subjectDetail');
+    setSearch('');
+  };
+
+  const backToSubjects = () => {
+    setSelectedSubject(null);
+    setView('subjects');
+    setSearch('');
+  };
+
+  const handleStartMock = (mockId: string) => {
+    const last = latestAttempt(mockId);
+    if (last) {
+      // Ask before starting a new attempt — results are kept per user.
+      setConfirmMockId(mockId);
+      return;
     }
-    return [...map.entries()];
-  }, [mocks]);
+    navigate(`/mocks/${mockId}`);
+  };
 
-  const bestOverall = useMemo(
-    () => attempts.reduce((best, a) => (a.percentage > best ? a.percentage : best), 0),
-    [attempts]
-  );
-
-  const handleResetMock = async (mockId: string, title: string) => {
-    if (!window.confirm(`Reset "${title}"? All its attempts will be deleted. You can then give it fresh.`)) return;
-    try {
-      await clearMockAttempts(uid, mockId);
-      setAttempts(await listMockAttempts(uid));
-      toast.success(`"${title}" reset — ready to attempt fresh`);
-    } catch {
-      toast.error('Failed to reset mock');
+  const confirmStart = () => {
+    if (confirmMockId) {
+      navigate(`/mocks/${confirmMockId}`);
+      setConfirmMockId(null);
     }
   };
+
+  const requestMock = (subjectName: string) => {
+    toast.success(`Request noted — we'll add ${subjectName} mocks soon.`);
+  };
+
+  if (loading) {
+    return (
+      <div className="py-20 text-center text-xs text-zinc-400">
+        Loading mock catalogue…
+      </div>
+    );
+  }
+
+  if (loadError) {
+    return (
+      <EmptyState
+        icon={History}
+        title="Could not load mock tests"
+        description="Check your connection and refresh the page to try again."
+      />
+    );
+  }
+
+  const totalMocks = mocks.length;
+  const totalAttempts = attempts.length;
+  const bestOverall = attempts.reduce(
+    (best, a) => (a.percentage > best ? a.percentage : best),
+    0
+  );
+
+  // =====================================================================
+  // VIEW: SUBJECT GRID (default landing)
+  // =====================================================================
+  if (view === 'subjects') {
+    return (
+      <div className="stagger space-y-6 max-w-4xl">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <h1 className="text-xl font-bold text-zinc-900 tracking-tight">
+              Mock Tests
+            </h1>
+            <p className="text-xs text-zinc-400 mt-0.5">
+              Choose a subject, then pick a mock. Results are saved per user.
+            </p>
+          </div>
+          <button
+            onClick={() => navigate('/mock-history')}
+            className="self-start sm:self-auto flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium border border-zinc-200 bg-white text-zinc-600 transition-colors hover:border-teal-200 hover:text-teal-700"
+          >
+            <History className="w-3.5 h-3.5" />
+            <span>My History</span>
+          </button>
+        </div>
+
+        {/* Quick stats */}
+        <div className="grid grid-cols-3 gap-3">
+          <div className={`${subjectBgClass(SUBJECTS[0])} ${subjectBorderClass(SUBJECTS[0])} rounded-2xl p-3.5`}>
+            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-teal-700">
+              <BookOpen className="h-3.5 w-3.5" /> Available tests
+            </div>
+            <div className="text-lg font-extrabold tabular-nums text-zinc-900 mt-1">
+              <span className="relative"> {totalMocks}</span>
+            </div>
+          </div>
+          <div className="rounded-2xl border border-zinc-200/80 bg-white p-3.5">
+            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-zinc-500">
+              <Clock className="h-3.5 w-3.5" /> Attempts logged
+            </div>
+            <div className="text-lg font-extrabold tabular-nums text-zinc-900 mt-1">
+              {totalAttempts}
+            </div>
+          </div>
+          <div className="rounded-2xl border border-zinc-200/80 bg-white p-3.5">
+            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-zinc-500">
+              <Flag className="h-3.5 w-3.5" /> Best score
+            </div>
+            <div className="text-lg font-extrabold tabular-nums text-zinc-900 mt-1">
+              {bestOverall}%
+            </div>
+          </div>
+        </div>
+
+        {/* Search */}
+        <div className="relative">
+          <Search className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+          <input
+            type="text"
+            placeholder="Search subjects…"
+            value={search}
+            onChange={e => setSearch(e.target.value)}
+            className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-4 py-2.5 text-sm text-zinc-800 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100"
+          />
+        </div>
+
+        <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-500 mt-5 mb-2">
+          Subjects
+        </p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {visibleSubjects.map(subject => {
+            const subjectMocks = mocks.filter(
+              m => (m.subject ?? m.category) === subject.key
+            );
+            const Icon = SUBJECT_ICONS[subject.key] || BookOpen;
+            const lastAttempts = subjectMocks.flatMap(m =>
+              latestAttempt(m.mockId) ? [latestAttempt(m.mockId)!] : []
+            );
+            const bestInSubject = lastAttempts.reduce(
+              (best, a) => (a.percentage > best ? a.percentage : best),
+              0
+            );
+            return (
+              <button
+                key={subject.key}
+                onClick={() => goToSubject(subject)}
+                className={
+                  'group flex items-center gap-3 rounded-2xl border p-4 text-left transition-all ' +
+                  subjectBgClass(subject) +
+                  ' ' +
+                  subjectBorderClass(subject) +
+                  ' hover:border-' +
+                  subject.color +
+                  '-200 hover:shadow-md active:scale-[0.99]'
+                }
+              >
+                <div className={`flex h-9 w-9 items-center justify-center rounded-xl ${subjectBgClass(subject)} text-${subject.color}-600`}>
+                  <Icon className="h-4 w-4" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-1.5">
+                    <span className="text-sm font-bold text-zinc-900 group-hover:text-zinc-800">
+                      {subject.name}
+                    </span>
+                    <span
+                      className={
+                        'rounded-full px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider ' +
+                        subjectBgClass(subject) +
+                        ' text-' +
+                        subject.color +
+                        '-600'
+                      }
+                    >
+                      {subjectMocks.length} mocks
+                    </span>
+                  </div>
+                  {subjectMocks.length > 0 ? (
+                    <p className="mt-1 text-[11px] text-zinc-500">
+                      Best: {bestInSubject}%{' '}
+                      {lastAttempts.length > 0 && formatRelativeTime(lastAttempts[0].timestamp)}
+                    </p>
+                  ) : (
+                    <p className="mt-1 text-[11px] text-zinc-400">
+                      No mocks yet — request a topic's mock
+                    </p>
+                  )}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+
+        {visibleSubjects.length === 0 && searchLower && (
+          <EmptyState
+            icon={Search}
+            title="No subject matches"
+            description="Try a different keyword or clear the search."
+            action={
+              <button
+                onClick={() => setSearch('')}
+                className="rounded-xl border border-zinc-200 px-3 py-1.5 text-[11px] font-medium text-zinc-600 hover:bg-zinc-50"
+              >
+                Clear
+              </button>
+            }
+          />
+        )}
+      </div>
+    );
+  }
+
+  // =====================================================================
+  // VIEW: SUBJECT DETAIL (mocks under one subject)
+  // =====================================================================
+  const subject = subjectByKey(selectedSubject!.key)!;
+  const Icon = SUBJECT_ICONS[subject.key] || BookOpen;
 
   return (
     <div className="stagger space-y-6 max-w-4xl">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <button
+          onClick={backToSubjects}
+          className="flex items-center gap-1.5 text-xs font-semibold text-zinc-500 hover:text-zinc-800"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" /> Subjects
+        </button>
         <div>
-          <h1 className="text-xl font-bold text-zinc-900 tracking-tight">Mock Tests</h1>
+          <div className={`flex items-center gap-1.5`}>
+            <div className={`flex h-8 w-8 items-center justify-center rounded-xl ${subjectBgClass(subject)} text-${subject.color}-600`}>
+              <Icon className="h-3.5 w-3.5" />
+            </div>
+            <h1 className="text-lg font-bold text-zinc-900">{subject.name}</h1>
+          </div>
           <p className="text-xs text-zinc-400 mt-0.5">
-            Choose Serious (exam-like) or Practice (pausable) before you begin
+            {visibleMocks.length} mock{'s'}
+            {visibleMocks.length > 0 &&
+              ` • ${visibleMocks.reduce((s, m) => s + m.questionCount, 0)} questions`}
           </p>
         </div>
-        <button
-          onClick={() => navigate('/mock-history')}
-          className="self-start sm:self-auto flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium border border-zinc-200 bg-white text-zinc-600 transition-colors hover:border-pink-200 hover:text-pink-600"
-        >
-          <History className="w-3.5 h-3.5" />
-          <span>Mock History</span>
-        </button>
       </div>
 
-      {/* Quick stats */}
-      <div className="grid grid-cols-3 gap-3">
-        <div className="rounded-2xl border border-pink-100 bg-pink-50/60 p-3.5">
-          <Layers className="mb-1.5 h-3.5 w-3.5 text-pink-500" />
-          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
-            <AnimatedNumber value={mocks.length} />
-          </div>
-          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
-            Available tests
-          </div>
-        </div>
-        <div className="rounded-2xl border border-blue-100 bg-blue-50/60 p-3.5">
-          <Target className="mb-1.5 h-3.5 w-3.5 text-blue-600" />
-          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
-            <AnimatedNumber value={attempts.length} />
-          </div>
-          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
-            Attempts logged
-          </div>
-        </div>
-        <div className="rounded-2xl border border-emerald-100 bg-emerald-50/60 p-3.5">
-          <Trophy className="mb-1.5 h-3.5 w-3.5 text-emerald-600" />
-          <div className="text-lg font-extrabold tabular-nums text-zinc-900">
-            <AnimatedNumber value={bestOverall} />%
-          </div>
-          <div className="text-[10px] font-medium uppercase tracking-wider text-zinc-400">
-            Best score
-          </div>
-        </div>
-      </div>
-
-      {loading ? (
-        <div className="py-16 text-center text-xs text-zinc-400">Loading available mocks…</div>
-      ) : loadError ? (
-        <EmptyState
-          icon={ClipboardList}
-          title="Could not load mock tests"
-          description="Check your connection and refresh the page to try again."
+      {/* Search within subject */}
+      <div className="relative">
+        <Search className="absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+        <input
+          type="text"
+          placeholder={`Search mocks in ${subject.name}…`}
+          value={search}
+          onChange={e => setSearch(e.target.value)}
+          className="w-full rounded-xl border border-zinc-200 bg-white pl-10 pr-4 py-2.5 text-sm text-zinc-800 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-100"
         />
-      ) : grouped.length === 0 ? (
+      </div>
+
+      {visibleMocks.length === 0 ? (
         <EmptyState
-          icon={ClipboardList}
-          title="No mock tests available yet"
-          description="New practice sets will appear here as soon as they are published."
+          icon={BookOpen}
+          title={`No mocks for ${subject.name} yet`}
+          description={
+            searchLower
+              ? "No mocks match your search. Try a different keyword."
+              : "Practice questions for this subject haven't been added yet."
+          }
+          action={
+            <div className="flex justify-center">
+              <button
+                onClick={() => requestMock(subject.name)}
+                className="rounded-xl border border-zinc-200 bg-white px-4 py-2 text-xs font-semibold text-zinc-600 transition-colors hover:bg-zinc-50"
+              >
+                Request a topic's mock
+              </button>
+            </div>
+          }
         />
       ) : (
-        grouped.map(([category, items]) => (
-          <div key={category} className="space-y-3">
-            <h2 className="text-xs font-bold text-zinc-500 uppercase tracking-wider">{category}</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {items.map(m => {
-                const mockAttempts = attemptsByMock.get(m.mockId) || [];
-                const best = mockAttempts.reduce<number | null>(
-                  (acc, a) => (acc === null || a.percentage > acc ? a.percentage : acc),
-                  null
-                );
-                return (
-                  <div
-                    key={m.mockId}
-                    className="hover-lift bg-white rounded-2xl p-5 border border-zinc-200/80 shadow-xs flex flex-col gap-3 hover:border-pink-200"
-                  >
-                    <div>
-                      <h3 className="text-sm font-bold text-zinc-900">{m.title}</h3>
-                      {m.description && (
-                        <p className="text-[11px] text-zinc-400 mt-1 leading-relaxed">
-                          {m.description}
-                        </p>
-                      )}
-                    </div>
-                    <div className="flex items-center gap-4 text-[11px] text-zinc-500">
-                      <span className="flex items-center gap-1">
-                        <ClipboardList className="w-3.5 h-3.5" />
-                        {m.questionCount} Questions
-                      </span>
-                      <span className="flex items-center gap-1">
-                        <Clock className="w-3.5 h-3.5" />
-                        {formatMinutes(m.totalSeconds)}
-                      </span>
-                    </div>
-                    {drafts.get(m.mockId) && (
-                      <div className="text-[11px] font-medium text-teal-800 bg-teal-50 border border-teal-100 rounded-lg px-2.5 py-1.5">
-                        Practice in progress · {draftAnsweredCount(drafts.get(m.mockId)!)} answered ·{' '}
-                        {formatDuration(drafts.get(m.mockId)!.remainingSeconds)} left
-                      </div>
-                    )}
-                    {mockAttempts.length > 0 && (
-                      <div className="text-[11px] text-zinc-500 bg-zinc-50 border border-zinc-100 rounded-lg px-2.5 py-1.5">
-                        {mockAttempts.length} attempt{mockAttempts.length !== 1 ? 's' : ''}
-                        {best !== null && (
-                          <span className="font-semibold text-zinc-800"> · best {best}%</span>
-                        )}
-                      </div>
-                    )}
-                    <button
-                      onClick={() => navigate('/mocks/' + m.mockId)}
-                      className="mt-auto flex items-center justify-center gap-2 px-4 py-2 bg-teal-700 hover:bg-teal-800 text-white rounded-xl text-xs font-semibold transition-all hover:shadow-md active:scale-[0.99]"
-                    >
-                      <Play className="w-3.5 h-3.5" />
-                      <span>
-                        {drafts.get(m.mockId)
-                          ? 'Resume Practice'
-                          : mockAttempts.length > 0
-                            ? 'Attempt Again'
-                            : 'Start Mock'}
-                      </span>
-                    </button>
-                    {mockAttempts.length > 0 && (
-                      <button
-                        onClick={() => handleResetMock(m.mockId, m.title)}
-                        className="text-[11px] text-zinc-400 hover:text-red-600 font-medium transition-colors"
-                      >
-                        Reset — clear {mockAttempts.length} attempt{mockAttempts.length !== 1 ? 's' : ''} & start fresh
-                      </button>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {visibleMocks.map(m => {
+            const last = latestAttempt(m.mockId);
+            return (
+              <div
+                key={m.mockId}
+                className="hover-lift bg-white rounded-2xl p-5 border border-zinc-200/80 shadow-xs flex flex-col gap-3 hover:border-teal-200 transition-all"
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-sm font-bold text-zinc-900 leading-snug">
+                      {m.title}
+                    </h3>
+                    {m.description && (
+                      <p className="text-[11px] text-zinc-400 mt-1 leading-relaxed line-clamp-2">
+                        {m.description}
+                      </p>
                     )}
                   </div>
-                );
-              })}
+                  <span
+                    className={
+                      'rounded-full px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider ' +
+                      subjectBgClass(subject) +
+                      ' text-' +
+                      subject.color +
+                      '-600'
+                    }
+                  >
+                    {m.subject ?? m.category}
+                  </span>
+                </div>
+                <div className="flex items-center gap-4 text-[11px] text-zinc-500">
+                  <span className="flex items-center gap-1">
+                    <BookOpen className="h-3.5 w-3.5" />
+                    {m.questionCount} Questions
+                  </span>
+                  <span className="flex items-center gap-1">
+                    <Clock className="h-3.5 w-3.5" />
+                    {formatMinutes(m.totalSeconds)}
+                  </span>
+                </div>
+                {last && (
+                  <div className="rounded-lg border border-teal-100 bg-teal-50 px-3 py-2">
+                    <div className="flex items-center gap-2 text-[11px] text-teal-700">
+                      <Clock className="h-3 w-3" />
+                      <span>Last attempt: </span>
+                      <span className="font-semibold">{last.percentage}%</span>
+                      <span>• {formatRelativeTime(last.timestamp)}</span>
+                      <span>• {last.mode ?? 'Practice'}</span>
+                    </div>
+                  </div>
+                )}
+                <button
+                  onClick={() => handleStartMock(m.mockId)}
+                  className="mt-auto flex items-center justify-center gap-2 w-full px-4 py-2.5 bg-teal-700 hover:bg-teal-800 text-white rounded-xl text-xs font-semibold transition-all hover:shadow-md active:scale-[0.99]"
+                >
+                  <Play className="w-3.5 h-3.5" />
+                  <span>{last ? 'Attempt Again' : 'Start Mock'}</span>
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* Confirm restart modal (serious-mode warning) */}
+      {confirmMockId && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center">
+          <div
+            className="fixed inset-0 bg-zinc-900/60 backdrop-blur-sm"
+            onClick={() => setConfirmMockId(null)}
+          />
+          <div className="bg-white rounded-2xl p-6 shadow-xl max-w-md w-full border border-zinc-200">
+            <h3 className="text-sm font-bold text-zinc-900">Start a new attempt?</h3>
+            <p className="mt-1 text-xs text-zinc-500">
+              Your previous attempt will be kept as a separate record. Each user's
+              results are stored individually — nothing is overwritten.
+            </p>
+            <div className="mt-4 flex justify-end gap-2">
+              <button
+                onClick={() => setConfirmMockId(null)}
+                className="px-4 py-2 rounded-xl text-xs font-medium text-zinc-600 hover:bg-zinc-100"
+              >
+                Cancel
+              </button>
+              <button
+                onClick={confirmStart}
+                className="px-4 py-2 rounded-xl text-xs font-semibold bg-teal-700 text-white hover:bg-teal-800"
+              >
+                Start
+              </button>
             </div>
           </div>
-        ))
+        </div>
       )}
     </div>
   );
