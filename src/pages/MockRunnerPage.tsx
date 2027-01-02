@@ -44,6 +44,8 @@ export default function MockRunnerPage() {
 
   const [def, setDef] = useState<MockDefinition | null>(null);
   const [defLoading, setDefLoading] = useState(true);
+  const [started, setStarted] = useState(false);
+  const lastMode = localStorage.getItem(`lastMockMode_${mockId}`) as MockMode | null;
 
   useEffect(() => {
     let cancelled = false;
@@ -64,12 +66,20 @@ export default function MockRunnerPage() {
     };
   }, [mockId]);
 
+  // Auto-start when coming from "Attempt Again" using last mode saved in localStorage.
+  useEffect(() => {
+    if (!mockId || !def || !lastMode || started) return;
+    // If there's an existing practice draft, let the user choose to resume instead.
+    if (lastMode === 'practice' && loadDraft(uid, mockId)) return;
+    setMode(lastMode);
+    startFresh(lastMode);
+  }, [def, lastMode, started, mockId, uid]);
+
   const totalSeconds = def ? def.questions.length * def.secondsPerQuestion : 0;
 
   // --- attempt state -------------------------------------------------------
   const [mode, setMode] = useState<MockMode | null>(null);
   const [existingDraft, setExistingDraft] = useState<MockDraft | null>(null);
-  const [started, setStarted] = useState(false);
   const [paused, setPaused] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});

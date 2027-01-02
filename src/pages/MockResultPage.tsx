@@ -129,7 +129,12 @@ export default function MockResultPage() {
           <ArrowLeft className="w-3.5 h-3.5" /> Mock History
         </button>
         <button
-          onClick={() => navigate(`/mocks/${mockId}`)}
+          onClick={() => {
+            if (attempt.mode) {
+              localStorage.setItem(`lastMockMode_${mockId}`, attempt.mode);
+            }
+            navigate(`/mocks/${mockId}`);
+          }}
           className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-teal-200 bg-teal-50 text-teal-700 font-medium text-xs transition-colors hover:bg-teal-100 hover:text-teal-800"
         >
           <Play className="w-3 h-3" /> Attempt Again
