@@ -59,8 +59,6 @@ export default function MocksPage() {
   const [view, setView] = useState<'subjects' | 'subjectDetail'>('subjects');
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [search, setSearch] = useState('');
-
-  const [confirmMockId, setConfirmMockId] = useState<string | null>(null);
   const [sortKey, setSortKey] = useState<SortKey>('unattempted_first');
 
   useEffect(() => {
@@ -175,19 +173,7 @@ export default function MocksPage() {
   };
 
   const handleStartMock = (mockId: string) => {
-    const last = latestAttemptByMock.get(mockId);
-    if (last) {
-      setConfirmMockId(mockId);
-      return;
-    }
     navigate(`/mocks/${mockId}`);
-  };
-
-  const confirmStart = () => {
-    if (confirmMockId) {
-      navigate(`/mocks/${confirmMockId}`);
-      setConfirmMockId(null);
-    }
   };
 
   if (loading) {
@@ -524,36 +510,6 @@ export default function MocksPage() {
         </div>
       )}
 
-      {/* Confirm restart modal */}
-      {confirmMockId && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center">
-          <div
-            className="fixed inset-0 bg-zinc-900/60 backdrop-blur-sm"
-            onClick={() => setConfirmMockId(null)}
-          />
-          <div className="bg-white rounded-2xl p-6 shadow-xl max-w-md w-full border border-zinc-200">
-            <h3 className="text-sm font-bold text-zinc-900">Start a new attempt?</h3>
-            <p className="mt-1 text-xs text-zinc-500">
-              Your previous attempt will be kept as a separate record. Each user's
-              results are stored individually — nothing is overwritten.
-            </p>
-            <div className="mt-4 flex justify-end gap-2">
-              <button
-                onClick={() => setConfirmMockId(null)}
-                className="px-4 py-2 rounded-xl text-xs font-medium text-zinc-600 hover:bg-zinc-100"
-              >
-                Cancel
-              </button>
-              <button
-                onClick={confirmStart}
-                className="px-4 py-2 rounded-xl text-xs font-semibold bg-teal-700 text-white hover:bg-teal-800"
-              >
-                Start
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
