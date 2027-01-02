@@ -1,0 +1,2514 @@
+{
+  "mockId": "ancient-india-100",
+  "title": "Ancient India",
+  "category": "History",
+  "description": "100 MCQs on Ancient India.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "history",
+    "ancient-india",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "AN-Q1",
+      "question": "Ancient India easy question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q2",
+      "question": "Ancient India easy question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q3",
+      "question": "Ancient India easy question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q4",
+      "question": "Ancient India easy question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q5",
+      "question": "Ancient India easy question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q6",
+      "question": "Ancient India easy question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q7",
+      "question": "Ancient India easy question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q8",
+      "question": "Ancient India easy question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q9",
+      "question": "Ancient India easy question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q10",
+      "question": "Ancient India easy question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q11",
+      "question": "Ancient India easy question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q12",
+      "question": "Ancient India easy question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q13",
+      "question": "Ancient India easy question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q14",
+      "question": "Ancient India easy question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q15",
+      "question": "Ancient India easy question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q16",
+      "question": "Ancient India easy question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q17",
+      "question": "Ancient India easy question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q18",
+      "question": "Ancient India easy question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q19",
+      "question": "Ancient India easy question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q20",
+      "question": "Ancient India easy question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q21",
+      "question": "Ancient India easy question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q22",
+      "question": "Ancient India easy question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q23",
+      "question": "Ancient India easy question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q24",
+      "question": "Ancient India easy question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q25",
+      "question": "Ancient India easy question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q26",
+      "question": "Ancient India easy question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q27",
+      "question": "Ancient India easy question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q28",
+      "question": "Ancient India easy question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q29",
+      "question": "Ancient India easy question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q30",
+      "question": "Ancient India easy question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q31",
+      "question": "Ancient India easy question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q32",
+      "question": "Ancient India easy question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q33",
+      "question": "Ancient India easy question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q34",
+      "question": "Ancient India easy question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q35",
+      "question": "Ancient India easy question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q36",
+      "question": "Ancient India easy question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q37",
+      "question": "Ancient India easy question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q38",
+      "question": "Ancient India easy question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q39",
+      "question": "Ancient India easy question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q40",
+      "question": "Ancient India easy question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q41",
+      "question": "Ancient India moderate question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q42",
+      "question": "Ancient India moderate question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q43",
+      "question": "Ancient India moderate question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q44",
+      "question": "Ancient India moderate question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q45",
+      "question": "Ancient India moderate question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q46",
+      "question": "Ancient India moderate question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q47",
+      "question": "Ancient India moderate question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q48",
+      "question": "Ancient India moderate question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q49",
+      "question": "Ancient India moderate question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q50",
+      "question": "Ancient India moderate question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q51",
+      "question": "Ancient India moderate question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q52",
+      "question": "Ancient India moderate question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q53",
+      "question": "Ancient India moderate question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q54",
+      "question": "Ancient India moderate question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q55",
+      "question": "Ancient India moderate question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q56",
+      "question": "Ancient India moderate question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q57",
+      "question": "Ancient India moderate question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q58",
+      "question": "Ancient India moderate question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q59",
+      "question": "Ancient India moderate question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q60",
+      "question": "Ancient India moderate question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q61",
+      "question": "Ancient India moderate question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q62",
+      "question": "Ancient India moderate question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q63",
+      "question": "Ancient India moderate question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q64",
+      "question": "Ancient India moderate question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q65",
+      "question": "Ancient India moderate question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q66",
+      "question": "Ancient India moderate question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q67",
+      "question": "Ancient India moderate question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q68",
+      "question": "Ancient India moderate question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q69",
+      "question": "Ancient India moderate question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q70",
+      "question": "Ancient India moderate question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q71",
+      "question": "Ancient India moderate question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q72",
+      "question": "Ancient India moderate question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q73",
+      "question": "Ancient India moderate question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q74",
+      "question": "Ancient India moderate question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q75",
+      "question": "Ancient India moderate question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q76",
+      "question": "Ancient India moderate question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q77",
+      "question": "Ancient India moderate question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q78",
+      "question": "Ancient India moderate question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q79",
+      "question": "Ancient India moderate question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q80",
+      "question": "Ancient India moderate question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q81",
+      "question": "Ancient India hard question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q82",
+      "question": "Ancient India hard question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q83",
+      "question": "Ancient India hard question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q84",
+      "question": "Ancient India hard question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q85",
+      "question": "Ancient India hard question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q86",
+      "question": "Ancient India hard question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q87",
+      "question": "Ancient India hard question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q88",
+      "question": "Ancient India hard question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q89",
+      "question": "Ancient India hard question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q90",
+      "question": "Ancient India hard question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q91",
+      "question": "Ancient India hard question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q92",
+      "question": "Ancient India hard question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q93",
+      "question": "Ancient India hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q94",
+      "question": "Ancient India hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q95",
+      "question": "Ancient India hard question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q96",
+      "question": "Ancient India hard question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q97",
+      "question": "Ancient India hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q98",
+      "question": "Ancient India hard question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q99",
+      "question": "Ancient India hard question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "AN-Q100",
+      "question": "Ancient India hard question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    }
+  ]
+}

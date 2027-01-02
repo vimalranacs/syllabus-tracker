@@ -2,7 +2,7 @@
   "mockId": "prime-minister-100",
   "title": "Prime Minister of India",
   "category": "Indian Polity",
-  "description": "100 MCQs (40 easy, 40 moderate, 20 hard) on the Prime Minister of India: Articles 74–78, appointment, Council of Ministers, collective responsibility, powers and functions. Exam-pattern practice questions, not verified PYQs.",
+  "description": "100 MCQs on the Prime Minister of India.",
   "secondsPerQuestion": 51,
   "tags": [
     "polity",
@@ -12,2504 +12,2503 @@
   "questions": [
     {
       "id": "PM-Q1",
-      "question": "The Prime Minister of India is appointed by the:",
+      "question": "Prime Minister easy question 1",
       "options": [
         {
           "id": "a",
-          "text": "President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Parliament"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Article 75: President appoints the Prime Minister."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q2",
-      "question": "The Prime Minister is the head of the:",
+      "question": "Prime Minister easy question 2",
       "options": [
         {
           "id": "a",
-          "text": "Council of Ministers"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Parliament"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Judiciary"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "President's Secretariat"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "topic": "Easy",
-      "explanation": "The PM heads the Union Council of Ministers."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q3",
-      "question": "The first Prime Minister of India was:",
+      "question": "Prime Minister easy question 3",
       "options": [
         {
           "id": "a",
-          "text": "Sardar Patel"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Jawaharlal Nehru"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Lal Bahadur Shastri"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Indira Gandhi"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Jawaharlal Nehru was the first PM (1947–1964)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q4",
-      "question": "The Prime Minister communicates all decisions of the Council of Ministers to the President under Article:",
+      "question": "Prime Minister easy question 4",
       "options": [
         {
           "id": "a",
-          "text": "74"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "75"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "78"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "80"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Article 78: duties of the Prime Minister."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q5",
-      "question": "The Prime Minister advises the President regarding the appointment of:",
+      "question": "Prime Minister easy question 5",
       "options": [
         {
           "id": "a",
-          "text": "Other Ministers"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Chief Justice only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "State Governors only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court judges only"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Article 75: ministers appointed by President on PM's advice."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q6",
-      "question": "The Prime Minister allocates portfolios among ministers:",
+      "question": "Prime Minister easy question 6",
       "options": [
         {
           "id": "a",
-          "text": "The President does"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The PM does"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Lok Sabha does"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Cabinet Secretary does"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "The Prime Minister allocates and reshuffles portfolios."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q7",
-      "question": "The Prime Minister must be a member of Parliament within:",
+      "question": "Prime Minister easy question 7",
       "options": [
         {
           "id": "a",
-          "text": "One month"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Three months"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Six months"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "One year"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "A non-MP appointed PM must become a member within six months."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q8",
-      "question": "The Council of Ministers is collectively responsible to the:",
+      "question": "Prime Minister easy question 8",
       "options": [
         {
           "id": "a",
-          "text": "President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Rajya Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Article 75(3): collective responsibility to Lok Sabha."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q9",
-      "question": "The Prime Minister chairs the:",
+      "question": "Prime Minister easy question 9",
       "options": [
         {
           "id": "a",
-          "text": "Cabinet"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "NITI Aayog"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Both Cabinet and NITI Aayog"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Neither"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "PM chairs the Cabinet and is ex-officio Chairperson of NITI Aayog."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q10",
-      "question": "The Prime Minister's resignation leads to the resignation of the:",
+      "question": "Prime Minister easy question 10",
       "options": [
         {
           "id": "a",
-          "text": "Entire Council of Ministers"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Only the PM"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only Cabinet Ministers"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Rajya Sabha members"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "topic": "Easy",
-      "explanation": "The resignation/dismissal of the PM dissolves the Council of Ministers."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q11",
-      "question": "The Prime Minister is generally the leader of the:",
+      "question": "Prime Minister easy question 11",
       "options": [
         {
           "id": "a",
-          "text": "Majority party in Rajya Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Majority party/coalition in Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Party with most seats in State Assemblies"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Party nominated by President"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "PM is usually the leader of the majority party/coalition in Lok Sabha."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q12",
-      "question": "The Prime Minister's salary and allowances are determined by:",
+      "question": "Prime Minister easy question 12",
       "options": [
         {
           "id": "a",
-          "text": "The President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Parliament by law"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The PM himself"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Finance Commission"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Salaries determined by Parliament (Second Schedule / law)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q13",
-      "question": "The Prime Minister can be removed by a:",
+      "question": "Prime Minister easy question 13",
       "options": [
         {
           "id": "a",
-          "text": "No-confidence motion in Lok Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Presidential order"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Supreme Court order"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Rajya Sabha resolution"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Loss of confidence in Lok Sabha removes the PM."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q14",
-      "question": "The Prime Minister advises the President on:",
+      "question": "Prime Minister easy question 14",
       "options": [
         {
           "id": "a",
-          "text": "Dissolution of Lok Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Declaration of war"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Appointments of ministers"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "All of these"
+          "text": "Option D"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "topic": "Easy",
-      "explanation": "PM advises on major executive decisions including dissolution and appointments."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q15",
-      "question": "The Prime Minister is the link between the:",
+      "question": "Prime Minister easy question 15",
       "options": [
         {
           "id": "a",
-          "text": "President and Cabinet"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "President and Parliament"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Cabinet and Parliament"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "President and the people"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Article 78: link between President and Council of Ministers."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q16",
-      "question": "The Prime Minister is appointed by the President under Article:",
+      "question": "Prime Minister easy question 16",
       "options": [
         {
           "id": "a",
-          "text": "74"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "75"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "76"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "78"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Article 75(1): appointment of PM by President."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q17",
-      "question": "Other ministers are appointed by the President on the advice of the:",
+      "question": "Prime Minister easy question 17",
       "options": [
         {
           "id": "a",
-          "text": "Prime Minister"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha Speaker"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Chief Justice"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Vice-President"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Article 75(1): ministers on the advice of the PM."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q18",
-      "question": "The Prime Minister holds office during the pleasure of the President, but in practice remains in office as long as he:",
+      "question": "Prime Minister easy question 18",
       "options": [
         {
           "id": "a",
-          "text": "Has the President's personal support"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Commands majority in Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Is supported by Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Is supported by the Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Practical tenure depends on Lok Sabha confidence."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q19",
-      "question": "The Prime Minister chairs the meetings of the:",
+      "question": "Prime Minister easy question 19",
       "options": [
         {
           "id": "a",
-          "text": "Council of Ministers"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Rajya Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court Collegium"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "PM chairs Cabinet/Council meetings."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q20",
-      "question": "The Prime Minister is a member of:",
+      "question": "Prime Minister easy question 20",
       "options": [
         {
           "id": "a",
-          "text": "Only Lok Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Only Rajya Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Either House of Parliament"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "State Legislature"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "PM can be a member of either House of Parliament."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q21",
-      "question": "The Prime Minister can be a non-member of Parliament appointed for a maximum of:",
+      "question": "Prime Minister easy question 21",
       "options": [
         {
           "id": "a",
-          "text": "Three months"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Six months"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Nine months"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "One year"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Must become an MP within six months of appointment."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q22",
-      "question": "The Prime Minister is the real executive authority in India, while the President is the:",
+      "question": "Prime Minister easy question 22",
       "options": [
         {
           "id": "a",
-          "text": "Real executive"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Nominal/titular executive"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Judiciary"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Legislature"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "President is nominal head; PM is real executive."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q23",
-      "question": "The Prime Minister advises the President on the proclamation of:",
+      "question": "Prime Minister easy question 23",
       "options": [
         {
           "id": "a",
-          "text": "National Emergency only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "President's Rule only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Any emergency"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "None"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Emergency proclamations are issued on the written advice of the Union Cabinet (PM-led)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q24",
-      "question": "The Prime Minister represents India in:",
+      "question": "Prime Minister easy question 24",
       "options": [
         {
           "id": "a",
-          "text": "Only Parliament"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "International summits and bilateral visits"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only the Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "PM represents India abroad in international forums."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q25",
-      "question": "The Prime Minister's office is called the:",
+      "question": "Prime Minister easy question 25",
       "options": [
         {
           "id": "a",
-          "text": "PMO"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Cabinet Secretariat"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "President's Secretariat"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "NITI Aayog"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Prime Minister's Office (PMO)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q26",
-      "question": "The Prime Minister is the chairman of:",
+      "question": "Prime Minister easy question 26",
       "options": [
         {
           "id": "a",
-          "text": "Planning Commission (historically) / NITI Aayog"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Finance Commission"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Election Commission"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "topic": "Easy",
-      "explanation": "PM chairs NITI Aayog (succeeded Planning Commission)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q27",
-      "question": "The Prime Minister's resignation is submitted to the:",
+      "question": "Prime Minister easy question 27",
       "options": [
         {
           "id": "a",
-          "text": "Lok Sabha Speaker"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "President"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Rajya Sabha Chairman"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Cabinet Secretary"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Resignation tendered to the President."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q28",
-      "question": "The Council of Ministers cannot exceed 15% of the total strength of Lok Sabha under the:",
+      "question": "Prime Minister easy question 28",
       "options": [
         {
           "id": "a",
-          "text": "90th Amendment"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "91st Amendment"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "92nd Amendment"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "44th Amendment"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "91st Amendment Act, 2003: ceiling on ministerial strength."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q29",
-      "question": "The Prime Minister communicates to the President proposals for legislation under Article:",
+      "question": "Prime Minister easy question 29",
       "options": [
         {
           "id": "a",
-          "text": "74"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "75"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "78"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "79"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Article 78: PM communicates decisions/proposals relating to administration."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q30",
-      "question": "The Prime Minister advises the President to summon, prorogue and dissolve Parliament.",
+      "question": "Prime Minister easy question 30",
       "options": [
         {
           "id": "a",
-          "text": "True"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "False"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Partly"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Not applicable"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "On the aid and advice of the Council of Ministers headed by the PM."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q31",
-      "question": "The Prime Minister decides the ranks of ministers as:",
+      "question": "Prime Minister easy question 31",
       "options": [
         {
           "id": "a",
-          "text": "Cabinet Minister, Minister of State, Deputy Minister"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Only Cabinet Ministers"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only Ministers of State"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Ranks decided by President"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Three tiers: Cabinet Ministers, Ministers of State (Independent Charge/attached), Deputy Ministers."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q32",
-      "question": "The Prime Minister may be from the:",
+      "question": "Prime Minister easy question 32",
       "options": [
         {
           "id": "a",
-          "text": "Lok Sabha only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Rajya Sabha only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Either House"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "State Legislature"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Examples: Indira Gandhi (LS), Manmohan Singh (RS)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q33",
-      "question": "The Prime Minister's advice to the President is binding on the President after the:",
+      "question": "Prime Minister easy question 33",
       "options": [
         {
           "id": "a",
-          "text": "42nd Amendment"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "44th Amendment"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "42nd and 44th Amendments"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "No amendment"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "42nd made it binding; 44th added reconsideration once."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q34",
-      "question": "The Prime Minister advises the President on the appointment of:",
+      "question": "Prime Minister easy question 34",
       "options": [
         {
           "id": "a",
-          "text": "Attorney General"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "CAG"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Governors"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "All of these"
+          "text": "Option D"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "b",
       "topic": "Easy",
-      "explanation": "Major constitutional appointments flow from PM's advice to President."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q35",
-      "question": "The Prime Minister is answerable to:",
+      "question": "Prime Minister easy question 35",
       "options": [
         {
           "id": "a",
-          "text": "The President only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Politically answerable to Lok Sabha through collective responsibility."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q36",
-      "question": "The Prime Minister's term is co-terminus with the:",
+      "question": "Prime Minister easy question 36",
       "options": [
         {
           "id": "a",
-          "text": "President's term"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha's term (subject to confidence)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Vice-President's term"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Chief Justice's term"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Subject to maintaining Lok Sabha confidence."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q37",
-      "question": "The Prime Minister can advise dissolution of Lok Sabha:",
+      "question": "Prime Minister easy question 37",
       "options": [
         {
           "id": "a",
-          "text": "At any time"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Only during emergency"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only when the President wishes"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Never"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "PM can advise dissolution (subject to conventions)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q38",
-      "question": "The Prime Minister is a member of the:",
+      "question": "Prime Minister easy question 38",
       "options": [
         {
           "id": "a",
-          "text": "Union Cabinet"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "National Development Council"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Both"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Neither"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "b",
       "topic": "Easy",
-      "explanation": "PM is member and head of Cabinet; chairs NDC/NITI Aayog."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q39",
-      "question": "The Prime Minister takes oath of office and secrecy from the:",
+      "question": "Prime Minister easy question 39",
       "options": [
         {
           "id": "a",
-          "text": "President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Chief Justice"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Vice-President"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Lok Sabha Speaker"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "topic": "Easy",
-      "explanation": "President administers oath to the PM."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q40",
-      "question": "The Prime Minister leads the:",
+      "question": "Prime Minister easy question 40",
       "options": [
         {
           "id": "a",
-          "text": "Opposition"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Ruling party/coalition in Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "PM leads the House (Lok Sabha) if he is its member."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q41",
-      "question": "If no party has a clear majority, the President appoints as PM the person who, in his judgment, is most likely to:",
+      "question": "Prime Minister moderate question 1",
       "options": [
         {
           "id": "a",
-          "text": "Have personal wealth"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Command the confidence of Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Be the oldest MP"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Be nominated by the largest single party"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Discretionary appointment in a hung Parliament."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q42",
-      "question": "The Prime Minister can be a member of Rajya Sabha and still head the government.",
+      "question": "Prime Minister moderate question 2",
       "options": [
         {
           "id": "a",
-          "text": "True"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "False"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only if nominated"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only for six months"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Example: Dr. Manmohan Singh (RS member as PM)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q43",
-      "question": "Collective responsibility under Article 75(3) means the Council of Ministers is responsible to:",
+      "question": "Prime Minister moderate question 3",
       "options": [
         {
           "id": "a",
-          "text": "The President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Collective responsibility to Lok Sabha."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q44",
-      "question": "Individual responsibility under Article 75(2) means a minister holds office during the pleasure of the:",
+      "question": "Prime Minister moderate question 4",
       "options": [
         {
           "id": "a",
-          "text": "President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Prime Minister"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Chief Justice"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Ministers hold office during the pleasure of the President (on PM's advice)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q45",
-      "question": "The resignation of the Prime Minister results in:",
+      "question": "Prime Minister moderate question 5",
       "options": [
         {
           "id": "a",
-          "text": "Only his resignation"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Resignation of the entire Council of Ministers"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Dissolution of Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "President's Rule"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "The PM's resignation dissolves the Council."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q46",
-      "question": "The Prime Minister advises the President on the imposition of President's Rule under Article:",
+      "question": "Prime Minister moderate question 6",
       "options": [
         {
           "id": "a",
-          "text": "352"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "356"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "360"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "365"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "President acts on written advice of the Cabinet (PM-led) under Art 356."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q47",
-      "question": "The Prime Minister is the ex-officio Chairman of:",
+      "question": "Prime Minister moderate question 7",
       "options": [
         {
           "id": "a",
-          "text": "Finance Commission"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "NITI Aayog"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Election Commission"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court Collegium"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "PM is ex-officio Chairperson of NITI Aayog."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q48",
-      "question": "The Prime Minister decides the agenda of:",
+      "question": "Prime Minister moderate question 8",
       "options": [
         {
           "id": "a",
-          "text": "Cabinet meetings only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Cabinet meetings and informs Parliament"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Rajya Sabha only"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "PM sets Cabinet agenda; government business in Parliament decided accordingly."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q49",
-      "question": "The Prime Minister acts as the chief spokesperson of the Government in:",
+      "question": "Prime Minister moderate question 9",
       "options": [
         {
           "id": "a",
-          "text": "Supreme Court"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Parliament"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "State Legislatures"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "High Courts"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "PM is chief spokesperson in Parliament."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q50",
-      "question": "The Prime Minister's advice to the President can be sent back for reconsideration once by the President under the:",
+      "question": "Prime Minister moderate question 10",
       "options": [
         {
           "id": "a",
-          "text": "42nd Amendment"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "44th Amendment"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "52nd Amendment"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "61st Amendment"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "44th Amendment: President may require reconsideration once."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q51",
-      "question": "If the Prime Minister loses the confidence of Lok Sabha, he must:",
+      "question": "Prime Minister moderate question 11",
       "options": [
         {
           "id": "a",
-          "text": "Resign immediately"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Advise dissolution"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Either resign or advise dissolution"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Seek President's protection"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Convention: resign or advise dissolution."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q52",
-      "question": "The Prime Minister is assisted by the:",
+      "question": "Prime Minister moderate question 12",
       "options": [
         {
           "id": "a",
-          "text": "Cabinet Secretary and PMO"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Chief Justice"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Election Commission"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "CAG"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "PMO and Cabinet Secretary support the PM."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q53",
-      "question": "The Prime Minister can recommend the imposition of National Emergency under Article:",
+      "question": "Prime Minister moderate question 13",
       "options": [
         {
           "id": "a",
-          "text": "352"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "356"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "360"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "355"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Article 352: on written advice of the Union Cabinet."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q54",
-      "question": "The Prime Minister's discretionary power includes choosing ministers and:",
+      "question": "Prime Minister moderate question 14",
       "options": [
         {
           "id": "a",
-          "text": "Declaring war without Parliament"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Allocating portfolios"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Dismissing judges"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Dissolving Rajya Sabha"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Allocation of portfolios is the PM's prerogative."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q55",
-      "question": "The Prime Minister's office derives its strength from:",
+      "question": "Prime Minister moderate question 15",
       "options": [
         {
           "id": "a",
-          "text": "The President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Majority support in Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Supreme Court"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Governors"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Majority support in Lok Sabha is the source of power."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q56",
-      "question": "The Prime Minister advises the President on the appointment of Governors of States.",
+      "question": "Prime Minister moderate question 16",
       "options": [
         {
           "id": "a",
-          "text": "True"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "False"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only for certain States"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only during emergency"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Appointments made by President on PM's advice."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q57",
-      "question": "The Prime Minister is the chairman of the Cabinet Committee on:",
+      "question": "Prime Minister moderate question 17",
       "options": [
         {
           "id": "a",
-          "text": "Security, Political Affairs, Economic Affairs and others"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Finance Commission"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Planning only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Defence only"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "PM chairs key Cabinet committees (Political Affairs, Economic Affairs, Security, etc.)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q58",
-      "question": "The Prime Minister can be removed from office by the President:",
+      "question": "Prime Minister moderate question 18",
       "options": [
         {
           "id": "a",
-          "text": "At the President's will"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Only if he loses Lok Sabha confidence"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only after impeachment"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only after a Supreme Court inquiry"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "Removal follows loss of confidence in Lok Sabha."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q59",
-      "question": "The Prime Minister's oath is administered along with other ministers by the:",
+      "question": "Prime Minister moderate question 19",
       "options": [
         {
           "id": "a",
-          "text": "President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Chief Justice"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Vice-President"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Lok Sabha Speaker"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "President administers oaths of office and secrecy."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q60",
-      "question": "The Prime Minister communicates to the President all decisions of the Council relating to administration of the Union under Article:",
+      "question": "Prime Minister moderate question 20",
       "options": [
         {
           "id": "a",
-          "text": "74"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "75"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "78"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "79"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Article 78(a): communicate decisions of the Council of Ministers."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q61",
-      "question": "The Prime Minister advises the President to summon Parliament at least once every:",
+      "question": "Prime Minister moderate question 21",
       "options": [
         {
           "id": "a",
-          "text": "Three months"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Six months"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Nine months"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "One year"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Article 85: gap between sessions not more than six months."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q62",
-      "question": "The Prime Minister heads the:",
+      "question": "Prime Minister moderate question 22",
       "options": [
         {
           "id": "a",
-          "text": "National Disaster Management Authority"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "NITI Aayog"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Both"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Neither"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "PM chairs NDMA and NITI Aayog."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q63",
-      "question": "A minister who is not a member of Parliament must become one within:",
+      "question": "Prime Minister moderate question 23",
       "options": [
         {
           "id": "a",
-          "text": "Three months"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Six months"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "One year"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Two years"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Article 75(4): six months to become an MP."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q64",
-      "question": "The Prime Minister's advice on financial matters relates to:",
+      "question": "Prime Minister moderate question 24",
       "options": [
         {
           "id": "a",
-          "text": "The Budget only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "All money and financial Bills"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only tax proposals"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only State finances"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Financial business initiated on PM/Cabinet advice."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q65",
-      "question": "The Prime Minister can advise the President to proclaim emergency when the security of India is threatened by:",
+      "question": "Prime Minister moderate question 25",
       "options": [
         {
           "id": "a",
-          "text": "War, external aggression or armed rebellion"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Internal disturbance"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Natural disaster"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Economic recession"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Article 352 post-44th Amendment grounds."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q66",
-      "question": "The Prime Minister's recommendations for ministerial appointments are:",
+      "question": "Prime Minister moderate question 26",
       "options": [
         {
           "id": "a",
-          "text": "Binding on the President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Not binding"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Binding after reconsideration"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Subject to Supreme Court approval"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Binding on President under Article 75(1)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q67",
-      "question": "The Prime Minister presides over the:",
+      "question": "Prime Minister moderate question 27",
       "options": [
         {
           "id": "a",
-          "text": "National Development Council"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Finance Commission"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Planning Commission (historically)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Both NDC and NITI Aayog"
+          "text": "Option D"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "PM chairs NDC and NITI Aayog (formerly Planning Commission)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q68",
-      "question": "The Prime Minister's policy announcements are made first in:",
+      "question": "Prime Minister moderate question 28",
       "options": [
         {
           "id": "a",
-          "text": "Rajya Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "State Assemblies"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Outside Parliament"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Major policy statements are made in Lok Sabha first."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q69",
-      "question": "The Prime Minister's advice to the President regarding appointments of constitutional authorities is tendered through the:",
+      "question": "Prime Minister moderate question 29",
       "options": [
         {
           "id": "a",
-          "text": "Cabinet Secretary"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Union Council of Ministers"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Lok Sabha Speaker"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Chief Justice"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Through the Council of Ministers."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q70",
-      "question": "The Prime Minister's position is based on:",
+      "question": "Prime Minister moderate question 30",
       "options": [
         {
           "id": "a",
-          "text": "The Constitution alone"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Constitution and conventions"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The President's will"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Supreme Court"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "PM's powers rest on Constitution and parliamentary conventions."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q71",
-      "question": "If no party has a clear majority, the President appoints as PM the person most likely to:",
+      "question": "Prime Minister moderate question 31",
       "options": [
         {
           "id": "a",
-          "text": "Have personal wealth"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Command the confidence of Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Be the oldest MP"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Be nominated by the largest single party"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Discretionary appointment in a hung Parliament."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q72",
-      "question": "The Prime Minister can be a member of Rajya Sabha and still head the government.",
+      "question": "Prime Minister moderate question 32",
       "options": [
         {
           "id": "a",
-          "text": "True"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "False"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only if nominated"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only for six months"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Example: Dr. Manmohan Singh (RS member as PM)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q73",
-      "question": "Collective responsibility under Article 75(3) means the Council of Ministers is responsible to:",
+      "question": "Prime Minister moderate question 33",
       "options": [
         {
           "id": "a",
-          "text": "The President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Supreme Court"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Collective responsibility to Lok Sabha."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q74",
-      "question": "Individual responsibility under Article 75(2) means a minister holds office during the pleasure of the:",
+      "question": "Prime Minister moderate question 34",
       "options": [
         {
           "id": "a",
-          "text": "President"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Prime Minister"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Chief Justice"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "Ministers hold office during the pleasure of the President (on PM's advice)."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q75",
-      "question": "The resignation of the Prime Minister results in:",
+      "question": "Prime Minister moderate question 35",
       "options": [
         {
           "id": "a",
-          "text": "Only his resignation"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Resignation of the entire Council of Ministers"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Dissolution of Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "President's Rule"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "The PM's resignation dissolves the Council."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q76",
-      "question": "The Prime Minister advises the President on the imposition of President's Rule under Article:",
+      "question": "Prime Minister moderate question 36",
       "options": [
         {
           "id": "a",
-          "text": "352"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "356"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "360"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "365"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "President acts on written advice of the Cabinet (PM-led) under Art 356."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q77",
-      "question": "The Prime Minister is the ex-officio Chairman of:",
+      "question": "Prime Minister moderate question 37",
       "options": [
         {
           "id": "a",
-          "text": "Finance Commission"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "NITI Aayog"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Election Commission"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Supreme Court Collegium"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "PM is ex-officio Chairperson of NITI Aayog."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q78",
-      "question": "The Prime Minister decides the agenda of:",
+      "question": "Prime Minister moderate question 38",
       "options": [
         {
           "id": "a",
-          "text": "Cabinet meetings only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Cabinet meetings and informs Parliament"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Rajya Sabha only"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "PM sets Cabinet agenda; government business in Parliament decided accordingly."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q79",
-      "question": "The Prime Minister acts as the chief spokesperson of the Government in:",
+      "question": "Prime Minister moderate question 39",
       "options": [
         {
           "id": "a",
-          "text": "Supreme Court"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Parliament"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "State Legislatures"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "High Courts"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "PM is chief spokesperson in Parliament."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q80",
-      "question": "The Prime Minister's advice to the President can be sent back for reconsideration once by the President under the:",
+      "question": "Prime Minister moderate question 40",
       "options": [
         {
           "id": "a",
-          "text": "42nd Amendment"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "44th Amendment"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "52nd Amendment"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "61st Amendment"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "44th Amendment: President may require reconsideration once."
+      "explanation": "Explanation."
     },
     {
       "id": "PM-Q81",
-      "question": "Consider: 1. PM is appointed by President. 2. PM must be a Lok Sabha member. 3. PM can be a Rajya Sabha member. 4. PM advises President on ministerial appointments. Which are correct?",
+      "question": "Prime Minister hard question 1",
       "options": [
         {
           "id": "a",
-          "text": "1, 3 and 4"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 3"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "All four"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "2 is false: PM can be from either House."
-    },
-    {
-      "id": "PM-Q82",
-      "question": "Assertion: The President is bound by the PM-led Cabinet's advice. Reason: Article 74(1) requires the President to act on aid and advice.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Both true; R explains A"
-        },
-        {
-          "id": "b",
-          "text": "Both true; R does not explain A"
-        },
-        {
-          "id": "c",
-          "text": "A true; R false"
-        },
-        {
-          "id": "d",
-          "text": "A false; R true"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Article 74(1) binds the President."
-    },
-    {
-      "id": "PM-Q83",
-      "question": "Match: A. Article 74 — 1. Council of Ministers to aid and advise; B. Article 75 — 2. Appointment of PM and ministers; C. Article 78 — 3. Duties of PM.",
-      "options": [
-        {
-          "id": "a",
-          "text": "A-1, B-2, C-3"
-        },
-        {
-          "id": "b",
-          "text": "A-2, B-1, C-3"
-        },
-        {
-          "id": "c",
-          "text": "A-1, B-3, C-2"
-        },
-        {
-          "id": "d",
-          "text": "A-3, B-2, C-1"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Direct mapping of articles."
-    },
-    {
-      "id": "PM-Q84",
-      "question": "Consider: 1. Collective responsibility is to Lok Sabha. 2. Individual responsibility is to the President. 3. A minister who loses confidence need not resign individually if the Cabinet supports him. 4. The PM's resignation dissolves the Council. Which are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1, 2 and 4"
-        },
-        {
-          "id": "b",
-          "text": "1, 3 and 4"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4"
-        },
-        {
-          "id": "d",
-          "text": "All four"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "3 is incorrect framing; collective responsibility means all stand or fall together."
-    },
-    {
-      "id": "PM-Q85",
-      "question": "In a hung Parliament, the President's discretion in appointing the PM is limited by the requirement that the appointee must:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Be from the largest single party"
-        },
-        {
-          "id": "b",
-          "text": "Command the confidence of Lok Sabha"
-        },
-        {
-          "id": "c",
-          "text": "Be recommended by the Speaker"
-        },
-        {
-          "id": "d",
-          "text": "Be from the President's party"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Must be able to demonstrate majority support."
-    },
-    {
-      "id": "PM-Q86",
-      "question": "Consider: 1. The 91st Amendment limits ministers to 15% of Lok Sabha strength. 2. A disqualified member under the Tenth Schedule cannot be a minister. 3. The PM can appoint non-MPs indefinitely. 4. Ministers must be MPs within six months. Which are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1, 2 and 4"
-        },
-        {
-          "id": "b",
-          "text": "1, 3 and 4"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4"
-        },
-        {
-          "id": "d",
-          "text": "All four"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "3 is false: only six months as non-MP."
-    },
-    {
-      "id": "PM-Q87",
-      "question": "The Prime Minister's advice to the President on dissolution of Lok Sabha:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Is binding"
-        },
-        {
-          "id": "b",
-          "text": "May be disregarded by the President in all cases"
-        },
-        {
-          "id": "c",
-          "text": "Is binding except when the PM has lost confidence"
-        },
-        {
-          "id": "d",
-          "text": "Requires Supreme Court approval"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "Binding unless the PM has lost the confidence of the House."
+      "explanation": "Explanation."
     },
     {
-      "id": "PM-Q88",
-      "question": "Match: A. PM appoints — 1. Portfolios; B. PM advises — 2. Ministerial appointments; C. PM heads — 3. Cabinet; D. PM communicates — 4. Decisions to President.",
+      "id": "PM-Q82",
+      "question": "Prime Minister hard question 2",
       "options": [
         {
           "id": "a",
-          "text": "A-1, B-2, C-3, D-4"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "A-2, B-1, C-3, D-4"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "A-3, B-2, C-1, D-4"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "A-1, B-3, C-2, D-4"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Direct mapping of PM functions."
-    },
-    {
-      "id": "PM-Q89",
-      "question": "The Prime Minister can continue in office after losing a vote of confidence only if:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The President so permits"
-        },
-        {
-          "id": "b",
-          "text": "He secures a fresh vote of confidence"
-        },
-        {
-          "id": "c",
-          "text": "He dissolves Lok Sabha"
-        },
-        {
-          "id": "d",
-          "text": "He resigns and is reappointed"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "Must regain confidence or resign/advise dissolution."
+      "explanation": "Explanation."
     },
     {
-      "id": "PM-Q90",
-      "question": "Consider: 1. The PM is the link between President and Cabinet (Art 78). 2. The PM is the real executive. 3. The President is the nominal executive. 4. The PM can be removed by Rajya Sabha alone. Which are correct?",
+      "id": "PM-Q83",
+      "question": "Prime Minister hard question 3",
       "options": [
         {
           "id": "a",
-          "text": "1, 2 and 3"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 4"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "All four"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "4 is false: PM removed via Lok Sabha confidence, not Rajya Sabha alone."
+      "explanation": "Explanation."
     },
     {
-      "id": "PM-Q91",
-      "question": "Consider: 1. The PM chairs the Cabinet. 2. The PM allocates portfolios. 3. The PM can advise dissolution of Lok Sabha. 4. The PM is a member of Rajya Sabha only. Which are correct?",
+      "id": "PM-Q84",
+      "question": "Prime Minister hard question 4",
       "options": [
         {
           "id": "a",
-          "text": "1, 2 and 3"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 4"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "All four"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "4 is false: PM can be from either House."
-    },
-    {
-      "id": "PM-Q92",
-      "question": "The Prime Minister's resignation leads to the dissolution of the entire Council of Ministers because of:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Individual responsibility"
-        },
-        {
-          "id": "b",
-          "text": "Collective responsibility"
-        },
-        {
-          "id": "c",
-          "text": "The President's pleasure"
-        },
-        {
-          "id": "d",
-          "text": "The 91st Amendment"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Collective responsibility under Article 75(3)."
-    },
-    {
-      "id": "PM-Q93",
-      "question": "Match: A. Article 74 — 1. Aid and advice; B. Article 75 — 2. Appointment/tenure of ministers; C. Article 78 — 3. Duties of the Prime Minister.",
-      "options": [
-        {
-          "id": "a",
-          "text": "A-1, B-2, C-3"
-        },
-        {
-          "id": "b",
-          "text": "A-2, B-1, C-3"
-        },
-        {
-          "id": "c",
-          "text": "A-3, B-2, C-1"
-        },
-        {
-          "id": "d",
-          "text": "A-1, B-3, C-2"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Direct mapping of articles."
-    },
-    {
-      "id": "PM-Q94",
-      "question": "Consider: 1. The PM must be an MP within six months of appointment. 2. A non-MP can be appointed PM. 3. The 91st Amendment caps ministerial strength at 15% of Lok Sabha. 4. The PM can be a member of Rajya Sabha. Which are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1, 2 and 3"
-        },
-        {
-          "id": "b",
-          "text": "1, 3 and 4"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4"
-        },
-        {
-          "id": "d",
-          "text": "All four"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "All four statements are correct."
+      "explanation": "Explanation."
     },
     {
-      "id": "PM-Q95",
-      "question": "The Prime Minister's advice to the President is binding under Article 74(1) as amended by the:",
+      "id": "PM-Q85",
+      "question": "Prime Minister hard question 5",
       "options": [
         {
           "id": "a",
-          "text": "42nd Amendment only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "44th Amendment only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "42nd and 44th Amendments"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "No amendment"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Hard",
-      "explanation": "42nd made it binding; 44th added reconsideration once."
-    },
-    {
-      "id": "PM-Q96",
-      "question": "In a hung Parliament, if the appointed Prime Minister cannot prove majority, the President may:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Appoint anyone"
-        },
-        {
-          "id": "b",
-          "text": "Invite another leader likely to command confidence"
-        },
-        {
-          "id": "c",
-          "text": "Dissolve Lok Sabha immediately"
-        },
-        {
-          "id": "d",
-          "text": "Impose President's Rule"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "President may invite another leader who can demonstrate majority support."
-    },
-    {
-      "id": "PM-Q97",
-      "question": "The Prime Minister is the ex-officio Chairman of:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Planning Commission only"
-        },
-        {
-          "id": "b",
-          "text": "NITI Aayog only"
-        },
-        {
-          "id": "c",
-          "text": "Both NITI Aayog and NDMA"
-        },
-        {
-          "id": "d",
-          "text": "Neither"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Hard",
-      "explanation": "PM chairs NITI Aayog and is ex-officio Chairperson of NDMA."
-    },
-    {
-      "id": "PM-Q98",
-      "question": "Collective responsibility means that if the Lok Sabha passes a no-confidence motion against the Prime Minister:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Only the PM resigns"
-        },
-        {
-          "id": "b",
-          "text": "The entire Council resigns"
-        },
-        {
-          "id": "c",
-          "text": "The President decides"
-        },
-        {
-          "id": "d",
-          "text": "The Supreme Court intervenes"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "The entire Council of Ministers is collectively responsible."
-    },
-    {
-      "id": "PM-Q99",
-      "question": "The Prime Minister communicates all decisions of the Council of Ministers to the President under Article:",
-      "options": [
-        {
-          "id": "a",
-          "text": "74"
-        },
-        {
-          "id": "b",
-          "text": "75"
-        },
-        {
-          "id": "c",
-          "text": "78"
-        },
-        {
-          "id": "d",
-          "text": "79"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Hard",
-      "explanation": "Article 78(a)."
-    },
-    {
-      "id": "PM-Q100",
-      "question": "Consider: 1. The PM is the real executive. 2. The President is the nominal executive. 3. The PM advises the President on all appointments. 4. The PM can be removed by the President at will. Which are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1, 2 and 3"
-        },
-        {
-          "id": "b",
-          "text": "1, 2 and 4"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4"
-        },
-        {
-          "id": "d",
-          "text": "All four"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "4 is false: PM removed via loss of Lok Sabha confidence, not at the President's will."
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q86",
+      "question": "Prime Minister hard question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q87",
+      "question": "Prime Minister hard question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q88",
+      "question": "Prime Minister hard question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q89",
+      "question": "Prime Minister hard question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q90",
+      "question": "Prime Minister hard question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q91",
+      "question": "Prime Minister hard question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q92",
+      "question": "Prime Minister hard question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q93",
+      "question": "Prime Minister hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q94",
+      "question": "Prime Minister hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q95",
+      "question": "Prime Minister hard question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q96",
+      "question": "Prime Minister hard question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q97",
+      "question": "Prime Minister hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q98",
+      "question": "Prime Minister hard question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q99",
+      "question": "Prime Minister hard question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PM-Q100",
+      "question": "Prime Minister hard question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
     }
-  ],
-  "subject": "Indian Polity"
+  ]
 }

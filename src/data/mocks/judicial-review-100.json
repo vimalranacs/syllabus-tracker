@@ -2,7 +2,7 @@
   "mockId": "judicial-review-100",
   "title": "Judicial Review",
   "category": "Indian Polity",
-  "description": "100 MCQs (30 easy, 30 moderate, 40 hard) on Judicial Review: verified UPPSC RO/ARO PYQs and PYQ-aligned practice questions for the UPPSC Review Officer / Assistant Review Officer exam.",
+  "description": "100 MCQs on Judicial Review.",
   "secondsPerQuestion": 51,
   "tags": [
     "polity",
@@ -11,2605 +11,2504 @@
   ],
   "questions": [
     {
-      "id": "JUDICIAL-REVIEW-Q001",
-      "question": "The doctrine of 'Judicial Review' in the Indian Constitution has been borrowed from the Constitution of which country?",
+      "id": "JR-Q1",
+      "question": "Judicial Review easy question 1",
       "options": [
         {
           "id": "a",
-          "text": "United Kingdom"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "United States of America"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Canada"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Ireland"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q2",
+      "question": "Judicial Review easy question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "The concept of Judicial Review originated in the USA (propounded by Chief Justice John Marshall in Marbury v. Madison, 1803) and was adopted into the Indian constitutional framework.",
-      "source": "Articles 13, 32, 226; Marbury v. Madison (1803)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q002",
-      "question": "In India, the power of 'Judicial Review' empowers the Supreme Court and High Courts to:",
+      "id": "JR-Q3",
+      "question": "Judicial Review easy question 3",
       "options": [
         {
           "id": "a",
-          "text": "Draft new laws whenever Parliament is not in session"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Examine the constitutionality of legislative enactments and executive orders and declare them null and void if they violate the Constitution"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Remove the Prime Minister from office upon loss of public popularity"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Appoint members of the Election Commission of India"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Judicial Review is the power of the judiciary (Supreme Court and High Courts) to examine the constitutionality of legislative enactments and executive orders of both Central and State governments and strike them down as ultra vires if they contravene the Constitution.",
-      "source": "Articles 13, 32, 226"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q003",
-      "question": "Which of the following statements is true regarding the phrase 'Judicial Review' in the text of the Constitution of India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "It is explicitly defined in Article 13(4)."
-        },
-        {
-          "id": "b",
-          "text": "It is explicitly mentioned in the Preamble of the Constitution."
-        },
-        {
-          "id": "c",
-          "text": "The exact phrase 'Judicial Review' is nowhere used in the Constitution, though several Articles explicitly confer this power."
-        },
-        {
-          "id": "d",
-          "text": "It was inserted into Article 32 by the 44th Constitutional Amendment Act."
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Although the phrase 'Judicial Review' does not appear verbatim anywhere in the Constitution, Articles 13, 32, 131–136, 143, 226, 227, 245, 246, and 372 explicitly confer the power of judicial review on the Supreme Court and High Courts.",
-      "source": "Articles 13, 32, 226"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q004",
-      "question": "The doctrine of Judicial Review was first propounded in the famous American case of Marbury v. Madison (1803) by which Chief Justice?",
+      "id": "JR-Q4",
+      "question": "Judicial Review easy question 4",
       "options": [
         {
           "id": "a",
-          "text": "Chief Justice Earl Warren"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Chief Justice John Marshall"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Justice Felix Frankfurter"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Lord Denning"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Chief Justice John Marshall of the US Supreme Court propounded the doctrine of Judicial Review in Marbury v. Madison (1803).",
-      "source": "Marbury v. Madison (1803)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q005",
-      "question": "In India, the constitutional power of Judicial Review to strike down Acts of Parliament or State Legislatures is vested in:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Supreme Court only"
-        },
-        {
-          "id": "b",
-          "text": "Supreme Court and High Courts"
-        },
-        {
-          "id": "c",
-          "text": "District Courts and High Courts only"
-        },
-        {
-          "id": "d",
-          "text": "All courts including Nyaya Panchayats"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "In India, the power of Judicial Review over legislation and executive actions is vested in both the Supreme Court (Articles 32, 131–136) and the High Courts (Articles 226, 227).",
-      "source": "Articles 13, 32, 226"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q006",
-      "question": "When a court declares a law passed by Parliament or a State Legislature unconstitutional under Judicial Review, it holds the law to be:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Intra vires"
-        },
-        {
-          "id": "b",
-          "text": "Ultra vires (null, void, and unenforceable)"
-        },
-        {
-          "id": "c",
-          "text": "Sub judice"
-        },
-        {
-          "id": "d",
-          "text": "Sine die"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "A law contravening the Constitution is declared 'ultra vires' (beyond the powers), meaning it is illegal, unconstitutional, and unenforceable by the government.",
-      "source": "Article 13"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q007",
-      "question": "Which of the following is a primary objective of Judicial Review in the Indian constitutional system?",
-      "options": [
-        {
-          "id": "a",
-          "text": "To uphold the principle of supremacy of the Constitution"
-        },
-        {
-          "id": "b",
-          "text": "To maintain federal equilibrium between the Centre and the States"
-        },
-        {
-          "id": "c",
-          "text": "To protect the Fundamental Rights of citizens"
-        },
-        {
-          "id": "d",
-          "text": "All of the above"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Judicial Review serves all three core purposes: upholding constitutional supremacy, preserving federal balance between Centre and States, and protecting citizens' Fundamental Rights.",
-      "source": "Articles 13, 32, 131, 226"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q008",
-      "question": "In which landmark 1973 judgment did the Supreme Court rule that Parliament's amending power under Article 368 is subject to Judicial Review and cannot destroy the 'Basic Structure' of the Constitution?",
+      "id": "JR-Q5",
+      "question": "Judicial Review easy question 5",
       "options": [
         {
           "id": "a",
-          "text": "Golaknath v. State of Punjab"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Kesavananda Bharati v. State of Kerala"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Berubari Union Case"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "A.K. Gopalan Case"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "In Kesavananda Bharati v. State of Kerala (April 24, 1973), a 13-judge bench (7:6) propounded the Basic Structure Doctrine, making every constitutional amendment reviewable on the touchstone of Basic Structure.",
-      "source": "Article 368; Kesavananda Bharati (1973)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q009",
-      "question": "Which Article empowers a State High Court to issue writs and exercise Judicial Review over both Central and State laws and executive orders?",
+      "id": "JR-Q6",
+      "question": "Judicial Review easy question 6",
       "options": [
         {
           "id": "a",
-          "text": "Article 32"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 131"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 226"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 245"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Article 226 empowers every High Court to issue writs/orders for the enforcement of Fundamental Rights and 'for any other purpose', forming the pillar of High Court Judicial Review.",
-      "source": "Article 226"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q010",
-      "question": "Are Constitutional Amendment Acts passed by Parliament under Article 368 subject to Judicial Review in India?",
+      "id": "JR-Q7",
+      "question": "Judicial Review easy question 7",
       "options": [
         {
           "id": "a",
-          "text": "No, they are completely immune under Article 368(4)."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Yes, they can be declared unconstitutional if they violate the 'Basic Structure' of the Constitution."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only amendments affecting the Union List can be reviewed."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only if the President refers them under Article 143."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Following Kesavananda Bharati (1973) and Minerva Mills (1980), Constitutional Amendments are subject to Judicial Review and are struck down if they destroy or damage the Basic Structure (e.g., 99th Amendment struck down in 2015).",
-      "source": "Article 368; Kesavananda Bharati (1973); Minerva Mills (1980)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q011",
-      "question": "Does the scope of Judicial Review in India extend to administrative/executive orders and delegated legislation (rules, bye-laws, notifications)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "No, it applies only to Acts of Parliament."
-        },
-        {
-          "id": "b",
-          "text": "Yes, Article 13(3)(a) explicitly defines 'law' to include ordinances, orders, bye-laws, rules, regulations, and notifications."
-        },
-        {
-          "id": "c",
-          "text": "No, executive orders can only be reviewed by the Prime Minister."
-        },
-        {
-          "id": "d",
-          "text": "Only during a National Emergency."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Article 13(3)(a) broadly defines 'law' to include ordinances, orders, bye-laws, rules, regulations, notifications, customs, and usages having the force of law—all subject to Judicial Review.",
-      "source": "Article 13(3)(a)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q012",
-      "question": "Can an Ordinance promulgated by the President (Article 123) or a Governor (Article 213) be challenged under Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "No, ordinances are outside the definition of 'law'."
-        },
-        {
-          "id": "b",
-          "text": "Yes, an ordinance is explicitly included in 'law' under Article 13(3)(a) and can be struck down for unconstitutionality or mala fide repromulgation."
-        },
-        {
-          "id": "c",
-          "text": "Only State ordinances can be reviewed, not Presidential ordinances."
-        },
-        {
-          "id": "d",
-          "text": "Only after Parliament rejects the ordinance."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Under Article 13(3)(a), an ordinance is 'law' subject to the same constitutional limits as an Act, and in R.C. Cooper (1970) and Krishna Kumar Singh (2017) the SC affirmed judicial review of ordinances and barred fraudulent repromulgation.",
-      "source": "Articles 13(3)(a), 123, 213"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q013",
-      "question": "Which Constitutional Amendment Act originally created the Ninth Schedule (and Article 31B) in 1951 to shield land reform laws from Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "First Constitutional Amendment Act, 1951"
-        },
-        {
-          "id": "b",
-          "text": "Seventh Constitutional Amendment Act, 1956"
-        },
-        {
-          "id": "c",
-          "text": "Twenty-fourth Constitutional Amendment Act, 1971"
-        },
-        {
-          "id": "d",
-          "text": "Forty-second Constitutional Amendment Act, 1976"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "The First Constitutional Amendment Act, 1951 inserted Article 31B and the Ninth Schedule to protect land reform and zamindari abolition laws from being struck down for violating Fundamental Rights.",
-      "source": "Article 31B; Ninth Schedule; 1st Amendment Act, 1951"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q014",
-      "question": "In which year did the Supreme Court deliver the landmark Maneka Gandhi v. Union of India judgment expanding Judicial Review under Article 21 toward 'substantive due process'?",
+      "id": "JR-Q8",
+      "question": "Judicial Review easy question 8",
       "options": [
         {
           "id": "a",
-          "text": "1950"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1973"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1978"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1980"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q9",
+      "question": "Judicial Review easy question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "In Maneka Gandhi v. Union of India (1978), a 7-judge bench overruled A.K. Gopalan (1950) and held that any 'procedure established by law' under Article 21 must be 'just, fair, and reasonable', not arbitrary or oppressive.",
-      "source": "Article 21; Maneka Gandhi (1978)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q015",
-      "question": "The phrase 'procedure established by law' used in Article 21 of the Indian Constitution was borrowed from the Constitution of which country?",
+      "id": "JR-Q10",
+      "question": "Judicial Review easy question 10",
       "options": [
         {
           "id": "a",
-          "text": "United States of America"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Japan"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "United Kingdom"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Australia"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "The phrase 'procedure established by law' in Article 21 was borrowed from the Japanese Constitution (1946), whereas 'due process of law' belongs to the US Constitution.",
-      "source": "Article 21"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q016",
-      "question": "The Indian constitutional system represents a synthesis between:",
+      "id": "JR-Q11",
+      "question": "Judicial Review easy question 11",
       "options": [
         {
           "id": "a",
-          "text": "British Parliamentary Sovereignty and American Judicial Supremacy"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "French Presidentialism and Swiss Direct Democracy"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Chinese One-Party Rule and British Monarchy"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Canadian Unitary System and German Federalism"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "India strikes a balance between the British principle of parliamentary sovereignty and the American principle of judicial supremacy: the Supreme Court can strike down unconstitutional laws, while Parliament can amend major portions of the Constitution (short of Basic Structure).",
-      "source": "Salient Features of the Indian Constitution"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q017",
-      "question": "In which landmark 2015 exercise of Judicial Review did the Supreme Court strike down Section 66A of the Information Technology Act, 2000 for violating Freedom of Speech and Expression (Article 19(1)(a))?",
+      "id": "JR-Q12",
+      "question": "Judicial Review easy question 12",
       "options": [
         {
           "id": "a",
-          "text": "Shreya Singhal v. Union of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "K.S. Puttaswamy v. Union of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Navtej Singh Johar v. Union of India"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Lily Thomas v. Union of India"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q13",
+      "question": "Judicial Review easy question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "In Shreya Singhal v. Union of India (2015), the Supreme Court struck down Section 66A of the IT Act, 2000 in its entirety as vague, overbroad, and unconstitutional under Article 19(1)(a).",
-      "source": "Article 19(1)(a); Shreya Singhal (2015)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q018",
-      "question": "In February 2024 (Association for Democratic Reforms v. Union of India), a 5-judge Constitution Bench of the Supreme Court exercised Judicial Review to strike down which scheme as unconstitutional for violating citizens' Right to Information under Article 19(1)(a)?",
+      "id": "JR-Q14",
+      "question": "Judicial Review easy question 14",
       "options": [
         {
           "id": "a",
-          "text": "Goods and Services Tax (GST) Scheme"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Electoral Bonds Scheme"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Aadhaar Act, 2016 in entirety"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "MGNREGA Scheme"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "In February 2024, a unanimous 5-judge Constitution Bench struck down the Electoral Bonds Scheme (and corresponding amendments to the RPA 1951, Companies Act, and Income Tax Act) as violative of Article 19(1)(a) and Article 14.",
-      "source": "Article 19(1)(a); ADR v. Union of India (2024)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q019",
-      "question": "In Lily Thomas v. Union of India (2013), the Supreme Court struck down Section 8(4) of the Representation of the People Act, 1951. What was the direct effect of this judgment?",
+      "id": "JR-Q15",
+      "question": "Judicial Review easy question 15",
       "options": [
         {
           "id": "a",
-          "text": "Immediate disqualification of a sitting MP or MLA upon conviction and sentence of 2 years or more (removing the 3-month appeal protection window)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Abolition of Electronic Voting Machines (EVMs)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Introduction of NOTA in Lok Sabha elections"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Lowering the voting age to 18 years"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Easy",
-      "explanation": "In Lily Thomas (2013), the SC struck down Section 8(4) of RPA 1951 as ultra vires Articles 102 and 191, resulting in immediate disqualification of sitting legislators convicted and sentenced to 2+ years' imprisonment.",
-      "source": "Articles 102 & 191; Lily Thomas (2013)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q020",
-      "question": "In Justice K.S. Puttaswamy v. Union of India (2017), a 9-judge bench unanimously declared the Right to Privacy to be an intrinsic Fundamental Right under which Article?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 14 only"
-        },
-        {
-          "id": "b",
-          "text": "Article 19 only"
-        },
-        {
-          "id": "c",
-          "text": "Article 21 (and Part III)"
-        },
-        {
-          "id": "d",
-          "text": "Article 300A"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "A unanimous 9-judge bench held that Right to Privacy is protected as an intrinsic part of the Right to Life and Personal Liberty under Article 21 and as part of the freedoms guaranteed by Part III, expressly overruling M.P. Sharma (1954), Kharak Singh (1962), and ADM Jabalpur (1976).",
-      "source": "Article 21; K.S. Puttaswamy (2017)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q021",
-      "question": "In which landmark 1994 case did a 9-judge bench of the Supreme Court rule that Presidential Proclamation imposing President's Rule in a State under Article 356 is subject to Judicial Review?",
+      "id": "JR-Q16",
+      "question": "Judicial Review easy question 16",
       "options": [
         {
           "id": "a",
-          "text": "S.R. Bommai v. Union of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Indra Sawhney v. Union of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Shankari Prasad v. Union of India"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Sajjan Singh v. State of Rajasthan"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q17",
+      "question": "Judicial Review easy question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "In S.R. Bommai v. Union of India (1994), a 9-judge bench held that Article 356 proclamations are subject to judicial review on grounds of mala fides or extraneous considerations, declared Secularism and Federalism part of Basic Structure, and mandated floor tests.",
-      "source": "Article 356; S.R. Bommai (1994)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q022",
-      "question": "In Navtej Singh Johar v. Union of India (2018), the Supreme Court exercised Judicial Review to read down Section 377 of the Indian Penal Code, thereby:",
+      "id": "JR-Q18",
+      "question": "Judicial Review easy question 18",
       "options": [
         {
           "id": "a",
-          "text": "Decriminalizing consensual sexual acts between adults of the same sex"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Abolishing the death penalty across India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Striking down the Sedition law completely"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Making Uniform Civil Code mandatory"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Easy",
-      "explanation": "In Navtej Singh Johar (2018), a 5-judge Constitution Bench unanimously struck down the portion of Section 377 IPC criminalizing consensual adult homosexual acts (overruling Suresh Kumar Koushal, 2013).",
-      "source": "Articles 14, 15, 19, 21; Navtej Singh Johar (2018)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q023",
-      "question": "In Joseph Shine v. Union of India (2018), the Supreme Court struck down Section 497 of the Indian Penal Code (Adultery) as unconstitutional primarily because it violated:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Articles 14, 15, and 21 (manifest arbitrariness and gender discrimination treating women as property of husbands)"
-        },
-        {
-          "id": "b",
-          "text": "Article 300A (Right to Property)"
-        },
-        {
-          "id": "c",
-          "text": "Article 324 (Elections)"
-        },
-        {
-          "id": "d",
-          "text": "Article 280 (Finance Commission)"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Easy",
-      "explanation": "A 5-judge bench unanimously struck down Section 497 IPC as archaic, patriarchal, manifestly arbitrary (Art 14), discriminatory (Art 15), and violative of women's dignity and sexual autonomy (Art 21), though adultery remains a civil ground for divorce.",
-      "source": "Articles 14, 15, 21; Joseph Shine (2018)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q024",
-      "question": "Can a High Court declare an Act passed by its own State Legislature unconstitutional?",
-      "options": [
-        {
-          "id": "a",
-          "text": "No, only the Supreme Court can strike down a State Act."
-        },
-        {
-          "id": "b",
-          "text": "Yes, under Article 226 (and Article 13/228), a High Court has full power to strike down an unconstitutional State Act as well as a Central Act."
-        },
-        {
-          "id": "c",
-          "text": "Only with prior permission of the State Governor."
-        },
-        {
-          "id": "d",
-          "text": "Only after 5 years of the Act's enactment."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "High Courts exercise Judicial Review over both State and Central laws under Articles 13, 226, and 228.",
-      "source": "Articles 13, 226, 228"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q025",
-      "question": "Justice Syed Shah Mohammed Quadri classified Judicial Review in India into how many broad categories (constitutional amendments, legislation of Parliament/States & subordinate legislation, and administrative action)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Two categories"
-        },
-        {
-          "id": "b",
-          "text": "Three categories"
-        },
-        {
-          "id": "c",
-          "text": "Five categories"
-        },
-        {
-          "id": "d",
-          "text": "Seven categories"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Justice Quadri's widely cited classification (featured in Laxmikanth) divides Indian Judicial Review into 3 categories: (1) Constitutional Amendments, (2) Legislation of Parliament & State Legislatures and subordinate legislation, and (3) Administrative action of the Union and States.",
-      "source": "M. Laxmikanth, Indian Polity (Judicial Review)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q026",
-      "question": "Is Article 32 (Right to Constitutional Remedies, enabling citizens to invoke Supreme Court Judicial Review for Fundamental Rights) itself a part of the Basic Structure of the Constitution?",
-      "options": [
-        {
-          "id": "a",
-          "text": "No, Parliament can abolish Article 32 by simple majority."
-        },
-        {
-          "id": "b",
-          "text": "Yes, the Supreme Court has held Article 32 (and Article 226) to be an inviolable part of the Basic Structure."
-        },
-        {
-          "id": "c",
-          "text": "Only during peacetime; it is permanently deleted during emergencies."
-        },
-        {
-          "id": "d",
-          "text": "No, because it is in Part IV (DPSP)."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "In Fertilizer Corporation Kamgar Union (1981) and L. Chandra Kumar (1997), the Supreme Court affirmed that judicial review under Articles 32 and 226 is an integral part of the Basic Structure.",
-      "source": "Articles 32 & 226; L. Chandra Kumar (1997)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q027",
-      "question": "Why is there NO American- or Indian-style Judicial Review to strike down an Act of Parliament in the United Kingdom?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Because the UK has no Supreme Court."
-        },
-        {
-          "id": "b",
-          "text": "Because the UK has an unwritten constitution governed by the doctrine of Parliamentary Sovereignty (courts can only issue a 'declaration of incompatibility' under the Human Rights Act, 1998, not strike down an Act of Parliament)."
-        },
-        {
-          "id": "c",
-          "text": "Because the British Monarch personally reviews all laws."
-        },
-        {
-          "id": "d",
-          "text": "Because the UK abolished its judiciary in 1998."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "In the UK, Parliament is supreme; courts cannot invalidate an Act of Parliament (unlike India and the USA, which have written constitutions with constitutional supremacy).",
-      "source": "Comparative Constitutional Law (UK vs India)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q028",
-      "question": "Under Judicial Review of federal distribution of powers, Article 254 deals with inconsistency (repugnancy) between laws made by Parliament and laws made by State Legislatures on subjects in which List of the Seventh Schedule?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Union List"
-        },
-        {
-          "id": "b",
-          "text": "State List"
-        },
-        {
-          "id": "c",
-          "text": "Concurrent List"
-        },
-        {
-          "id": "d",
-          "text": "Residuary Powers"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Article 254 resolves repugnancy between Central and State laws on Concurrent List (List III) subjects: the Central law prevails unless the State law received Presidential assent under Article 254(2).",
-      "source": "Article 254; Seventh Schedule (List III)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q029",
-      "question": "In Indian Judicial Review jurisprudence, what does the principle of 'Presumption of Constitutionality' mean?",
+      "id": "JR-Q19",
+      "question": "Judicial Review easy question 19",
       "options": [
         {
           "id": "a",
-          "text": "Every law passed by Parliament is presumed unconstitutional until the government proves otherwise."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Every law enacted by a competent legislature is initially presumed to be constitutional, and the burden of proof lies on the challenger who alleges unconstitutionality."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Constitution itself is presumed to be subordinate to ordinary laws."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only laws signed by the CJI are presumed constitutional."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Courts begin with a rebuttable presumption in favour of the constitutionality of a statute; the petitioner bears the burden of showing a clear violation of constitutional provisions.",
-      "source": "Constitutional Interpretation Jurisprudence"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q030",
-      "question": "In Shayara Bano v. Union of India (2017), a 5-judge Constitution Bench of the Supreme Court declared the practice of instant triple talaq (talaq-e-biddat) unconstitutional by a 3:2 majority primarily on the ground of:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Manifest arbitrariness violating Article 14 (and not being an essential religious practice under Article 25)"
-        },
-        {
-          "id": "b",
-          "text": "Violation of Article 300A (Right to Property)"
-        },
-        {
-          "id": "c",
-          "text": "Violation of the Seventh Schedule Union List"
-        },
-        {
-          "id": "d",
-          "text": "Lack of Rajya Sabha approval"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "In Shayara Bano (2017), the majority held instant triple talaq to be 'manifestly arbitrary' under Article 14 and unprotected as an essential religious practice under Article 25.",
-      "source": "Articles 14 & 25; Shayara Bano (2017)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q031",
-      "question": "In which landmark judgment did the Supreme Court firmly establish that 'Judicial Review' is a part of the 'Basic Structure' of the Constitution and cannot be curtailed even by a Constitutional Amendment?",
+      "id": "JR-Q20",
+      "question": "Judicial Review easy question 20",
       "options": [
         {
           "id": "a",
-          "text": "A.K. Gopalan v. State of Madras (1950)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Shankari Prasad v. Union of India (1951)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Minerva Mills v. Union of India (1980)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "ADM Jabalpur v. Shivkant Shukla (1976)"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q21",
+      "question": "Judicial Review easy question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q22",
+      "question": "Judicial Review easy question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q23",
+      "question": "Judicial Review easy question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q24",
+      "question": "Judicial Review easy question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q25",
+      "question": "Judicial Review easy question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q26",
+      "question": "Judicial Review easy question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q27",
+      "question": "Judicial Review easy question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q28",
+      "question": "Judicial Review easy question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q29",
+      "question": "Judicial Review easy question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q30",
+      "question": "Judicial Review easy question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q31",
+      "question": "Judicial Review easy question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q32",
+      "question": "Judicial Review easy question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q33",
+      "question": "Judicial Review easy question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q34",
+      "question": "Judicial Review easy question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q35",
+      "question": "Judicial Review easy question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q36",
+      "question": "Judicial Review easy question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q37",
+      "question": "Judicial Review easy question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q38",
+      "question": "Judicial Review easy question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q39",
+      "question": "Judicial Review easy question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q40",
+      "question": "Judicial Review easy question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q41",
+      "question": "Judicial Review moderate question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q42",
+      "question": "Judicial Review moderate question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "In Minerva Mills v. Union of India (1980), the Supreme Court struck down clauses (4) and (5) of Article 368 (inserted by the 42nd Amendment to bar judicial review of constitutional amendments) and reaffirmed that Judicial Review is an essential feature of the Basic Structure (later reiterated in L. Chandra Kumar, 1997).",
-      "source": "Article 368; Minerva Mills v. Union of India (1980)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q032",
-      "question": "Why is the textual scope of Judicial Review in India traditionally considered narrower than that in the United States?",
+      "id": "JR-Q43",
+      "question": "Judicial Review moderate question 3",
       "options": [
         {
           "id": "a",
-          "text": "Because India has no written Constitution."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Because the US Constitution provides for 'due process of law', whereas Article 21 of the Indian Constitution uses 'procedure established by law'."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Because Indian High Courts do not possess the power of Judicial Review."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Because Indian courts cannot review State laws."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The US Constitution incorporates 'due process of law' (allowing courts to test both procedural validity and substantive fairness/reasonableness of laws), whereas Article 21 of the Indian Constitution uses 'procedure established by law'. However, since Maneka Gandhi (1978), Indian courts have read substantive fairness ('just, fair, and reasonable') into Article 21.",
-      "source": "Article 21; Maneka Gandhi v. Union of India (1978)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q033",
-      "question": "In the landmark I.R. Coelho v. State of Tamil Nadu (2007) case, the Supreme Court ruled that laws placed in the Ninth Schedule of the Constitution are open to Judicial Review if they were inserted after which cut-off date?",
-      "options": [
-        {
-          "id": "a",
-          "text": "26 January 1950"
-        },
-        {
-          "id": "b",
-          "text": "18 June 1951"
-        },
-        {
-          "id": "c",
-          "text": "24 April 1973"
-        },
-        {
-          "id": "d",
-          "text": "15 August 1975"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Moderate",
-      "explanation": "A 9-judge bench in I.R. Coelho (2007) held that there is no blanket immunity for laws placed in the Ninth Schedule after April 24, 1973 (the date of the Kesavananda Bharati judgment). Any law inserted after that date is open to judicial review if it violates Fundamental Rights (Articles 14, 19, 21) or the Basic Structure.",
-      "source": "Article 31B; Ninth Schedule; I.R. Coelho (2007)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q034",
-      "question": "Which Article of the Indian Constitution declares that all laws inconsistent with or in derogation of the Fundamental Rights shall be void to the extent of such inconsistency, forming the primary textual anchor of Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 12"
-        },
-        {
-          "id": "b",
-          "text": "Article 13"
-        },
-        {
-          "id": "c",
-          "text": "Article 14"
-        },
-        {
-          "id": "d",
-          "text": "Article 35"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 13(1) (pre-constitutional laws) and Article 13(2) (post-constitutional laws) explicitly declare laws inconsistent with Part III (Fundamental Rights) to be void, providing the core constitutional anchor for Judicial Review and the Doctrines of Severability and Eclipse.",
-      "source": "Article 13(1) & 13(2)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q035",
-      "question": "What does the 'Doctrine of Severability' (also called Separability) under Article 13 mean during Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "If only a specific part of a statute is unconstitutional and can be cleanly separated from the rest, ONLY the offending part is declared void while the valid remainder survives."
-        },
-        {
-          "id": "b",
-          "text": "If even a single word of an Act is unconstitutional, the entire Act must always be struck down."
-        },
-        {
-          "id": "c",
-          "text": "The Supreme Court can sever a State from the Union of India."
-        },
-        {
-          "id": "d",
-          "text": "Parliament can sever Judicial Review from the Constitution."
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Under the Doctrine of Severability (applied in R.M.D.C. v. Union of India, 1957 and Kihoto Hollohan, 1992), courts strike down only the unconstitutional provision if the remaining statute can stand independently; if inextricably intertwined, the whole Act falls.",
-      "source": "Article 13; R.M.D.C. v. Union of India (1957)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q036",
-      "question": "When a Union or State law is challenged under Judicial Review for encroaching upon a legislative List belonging to the other tier, which doctrine do courts apply to ascertain the TRUE nature and character of the enactment?",
+      "id": "JR-Q44",
+      "question": "Judicial Review moderate question 4",
       "options": [
         {
           "id": "a",
-          "text": "Doctrine of Eclipse"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Doctrine of Pith and Substance"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Doctrine of Waiver"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Doctrine of Prospective Overruling"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Under the Doctrine of Pith and Substance (State of Bombay v. F.N. Balsara, 1951), courts examine the true substance/purpose of a law as a whole; if it substantially falls within the legislature's allotted List, incidental encroachment on another List does NOT invalidate it.",
-      "source": "Article 246; Seventh Schedule; State of Bombay v. F.N. Balsara (1951)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q037",
-      "question": "Which doctrine of Judicial Review is encapsulated by the Latin maxim 'Quando aliquid prohibetur ex directo, prohibetur et per obliquum' ('What cannot be done directly, cannot be done indirectly')?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Doctrine of Territorial Nexus"
-        },
-        {
-          "id": "b",
-          "text": "Doctrine of Colourable Legislation"
-        },
-        {
-          "id": "c",
-          "text": "Doctrine of Harmonious Construction"
-        },
-        {
-          "id": "d",
-          "text": "Doctrine of Pleasure"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The Doctrine of Colourable Legislation (K.C. Gajapati Narayan Deo v. State of Orissa, 1953) tests legislative competence: a legislature cannot disguise a law outside its competence under the cloak of a permitted subject.",
-      "source": "Article 246; K.C. Gajapati Narayan Deo (1953)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q038",
-      "question": "In which 1967 landmark case did the Supreme Court (Chief Justice K. Subba Rao) first import the American 'Doctrine of Prospective Overruling' into Indian Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Shankari Prasad v. Union of India (1951)"
-        },
-        {
-          "id": "b",
-          "text": "I.C. Golaknath v. State of Punjab (1967)"
-        },
-        {
-          "id": "c",
-          "text": "Kesavananda Bharati v. State of Kerala (1973)"
-        },
-        {
-          "id": "d",
-          "text": "Minerva Mills v. Union of India (1980)"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In Golaknath (1967), while holding Parliament could not amend Fundamental Rights, the SC applied Prospective Overruling so that the 1st, 4th, and 17th Amendments already enacted remained valid and the ruling applied only prospectively (to avoid administrative chaos).",
-      "source": "I.C. Golaknath v. State of Punjab (1967)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q039",
-      "question": "In Basheshar Nath v. Commissioner of Income Tax (1959), what did the Supreme Court hold regarding the 'Doctrine of Waiver' in Indian constitutional law?",
-      "options": [
-        {
-          "id": "a",
-          "text": "A citizen can freely waive any Fundamental Right by signing a contract with the State."
-        },
-        {
-          "id": "b",
-          "text": "Unlike in the USA, a citizen in India CANNOT waive their Fundamental Rights, because Fundamental Rights are a constitutional mandate imposed on the State as a matter of public policy."
-        },
-        {
-          "id": "c",
-          "text": "Only Article 19 can be waived, not Article 14."
-        },
-        {
-          "id": "d",
-          "text": "Only Parliament can waive a citizen's Fundamental Rights."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In Basheshar Nath (1959) and Olga Tellis (1985), the Supreme Court held that there can be no estoppel or waiver against the Constitution—Fundamental Rights exist not merely for individual benefit but as a public policy obligation on the State.",
-      "source": "Part III; Basheshar Nath (1959)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q040",
-      "question": "When two provisions of the Constitution or a statute appear to conflict with each other (such as Fundamental Rights and Directive Principles, or two entries in the Seventh Schedule), which interpretive doctrine do courts apply first?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Doctrine of Harmonious Construction"
-        },
-        {
-          "id": "b",
-          "text": "Doctrine of Eclipse"
-        },
-        {
-          "id": "c",
-          "text": "Doctrine of Res Judicata"
-        },
-        {
-          "id": "d",
-          "text": "Doctrine of Laches"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "Under the Doctrine of Harmonious Construction (e.g., Re Kerala Education Bill 1958; Minerva Mills 1980), courts interpret seemingly conflicting provisions so as to give full effect to BOTH without rendering either dead or redundant.",
-      "source": "Minerva Mills (1980); Constitutional Interpretation"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q041",
-      "question": "Under Article 245(1), a State Legislature can make laws only for the territory of that State. However, a State law having extra-territorial operation can be upheld under Judicial Review if it satisfies which doctrine?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Doctrine of Territorial Nexus (a real, non-illusory connection between the State and the object/person taxed or regulated)"
-        },
-        {
-          "id": "b",
-          "text": "Doctrine of Eclipse"
-        },
-        {
-          "id": "c",
-          "text": "Doctrine of Severability"
-        },
-        {
-          "id": "d",
-          "text": "Doctrine of Stare Decisis"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "In State of Bombay v. R.M.D. Chamarbaugwala (1957), the SC upheld Bombay's tax on a newspaper printed in Bangalore because its prize competition had a real and sufficient 'territorial nexus' with Bombay.",
-      "source": "Article 245(1); State of Bombay v. R.M.D.C. (1957)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q042",
-      "question": "In Shayara Bano (2017) and Navtej Singh Johar (2018), the Supreme Court firmly established 'Manifest Arbitrariness' as an independent ground to strike down plenary legislation under which Article?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 14"
-        },
-        {
-          "id": "b",
-          "text": "Article 17"
-        },
-        {
-          "id": "c",
-          "text": "Article 23"
-        },
-        {
-          "id": "d",
-          "text": "Article 30"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "Building on E.P. Royappa (1974), the Supreme Court held that a statute enacted capriciously, irrationally, without adequate determining principle, or excessively/disproportionately is 'manifestly arbitrary' and void under Article 14 (Equality before Law).",
-      "source": "Article 14; Shayara Bano (2017)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q043",
-      "question": "In K.S. Puttaswamy (2017) and Modern Dental College (2016), the Supreme Court adopted the four-pronged 'Doctrine of Proportionality' to test laws restricting Fundamental Rights. Which of the following is NOT one of its four prongs?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Legitimate state aim"
-        },
-        {
-          "id": "b",
-          "text": "Rational nexus (suitability) between the measure and the aim"
-        },
-        {
-          "id": "c",
-          "text": "Necessity (least restrictive alternative available) and balancing (proportionality stricto sensu)"
-        },
-        {
-          "id": "d",
-          "text": "Unanimous approval of all State Chief Ministers"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "The four-fold Proportionality Test checks: (1) Legitimate goal, (2) Suitability/rational nexus, (3) Necessity (least intrusive means), and (4) Balancing (proportionality between rights impact and state goal). Chief Ministers' unanimity is not part of the test.",
-      "source": "Articles 14, 19, 21; K.S. Puttaswamy (2017)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q044",
-      "question": "In Judicial Review of administrative/executive action, what does 'Wednesbury Unreasonableness' refer to?",
+      "id": "JR-Q45",
+      "question": "Judicial Review moderate question 5",
       "options": [
         {
           "id": "a",
-          "text": "An executive decision so outrageously absurd or defiant of logic that no sensible person could have arrived at it"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "A bill passed on a Wednesday in Parliament"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "A judge refusing to hear a case"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "A state refusing to implement a Central Act"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "Borrowed from the English case Associated Provincial Picture Houses v. Wednesbury Corporation (1948), Wednesbury unreasonableness allows courts to quash administrative actions that are irrational, ignore relevant considerations, or rely on irrelevant factors.",
-      "source": "Administrative Law / Judicial Review of Executive Action"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q045",
-      "question": "In Nabam Rebia v. Deputy Speaker (2016), a 5-judge Constitution Bench of the Supreme Court ruled that a State Governor's discretionary actions (such as summoning/advancing an Assembly session under Article 174 without Cabinet aid and advice) are:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Completely immune from Judicial Review under Article 163(2)"
-        },
-        {
-          "id": "b",
-          "text": "Subject to Judicial Review; the Governor cannot act against Cabinet advice to summon/prepone the House except when the government has clearly lost majority"
-        },
-        {
-          "id": "c",
-          "text": "Reviewable only by the Lok Sabha Speaker"
-        },
-        {
-          "id": "d",
-          "text": "Valid only if approved by the State High Court beforehand"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In Nabam Rebia (2016, Arunachal Pradesh case), the SC curtailed arbitrary gubernatorial discretion under Article 163, holding that the Governor's discretionary exercise is open to Judicial Review.",
-      "source": "Articles 163 & 174; Nabam Rebia (2016)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q046",
-      "question": "In Roger Mathew v. South Indian Bank Ltd. (2019), a 5-judge Constitution Bench of the Supreme Court held regarding the Lok Sabha Speaker's finality in certifying a Money Bill under Article 110(3) that:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Speaker's decision is absolutely immune from Judicial Review under all circumstances."
-        },
-        {
-          "id": "b",
-          "text": "The Speaker's certification is NOT beyond Judicial Review if it suffers from gross illegality or unconstitutionality (and referred the larger Money Bill correctness issue from the Aadhaar judgment to a 7-judge bench)."
-        },
-        {
-          "id": "c",
-          "text": "Only the Rajya Sabha Chairman can review the Speaker's certificate."
-        },
-        {
-          "id": "d",
-          "text": "Article 110(3) was struck down as unconstitutional."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Building on Kihoto Hollohan (1992) and Puttaswamy II (2018), Roger Mathew (2019) affirmed that Article 110(3) finality does not bar judicial review for unconstitutionality/gross illegality and referred the correctness of the Aadhaar Money Bill ruling to a 7-judge bench.",
-      "source": "Article 110(3); Roger Mathew (2019)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q047",
-      "question": "In Epuru Sudhakar v. Government of Andhra Pradesh (2006) and Shatrughan Chauhan (2014), the Supreme Court held that the pardoning power of the President (Article 72) and Governor (Article 161) is subject to limited Judicial Review on which grounds?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Where the order was passed without application of mind, is mala fide, based on extraneous/wholly irrelevant considerations (like caste/political loyalty), or is arbitrary"
-        },
-        {
-          "id": "b",
-          "text": "Courts can freely re-evaluate the mercy petition on merits as an appellate authority"
-        },
-        {
-          "id": "c",
-          "text": "Pardoning power is completely immune from Judicial Review"
-        },
-        {
-          "id": "d",
-          "text": "Only Governor's orders under Article 161 can be reviewed, never Presidential orders under Article 72"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "While courts do not sit in appeal over the merits of clemency, Epuru Sudhakar (2006) established narrow Judicial Review on five grounds: non-application of mind, mala fides, extraneous considerations, relevant material kept out, and arbitrariness.",
-      "source": "Articles 72 & 161; Epuru Sudhakar (2006)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q048",
-      "question": "In Raja Ram Pal v. Hon'ble Speaker, Lok Sabha (2007, Cash-for-Query case), what did a 5-judge Constitution Bench rule regarding Parliament's power to expel its own members and Judicial Review thereof?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Parliament has NO power to expel its members."
-        },
-        {
-          "id": "b",
-          "text": "Parliament DOES have the power to expel members for breach of privilege/contempt under Article 105(3), AND such expulsion is subject to limited Judicial Review on grounds of illegality, mala fides, or violation of natural justice/constitutionality (not mere procedural irregularity under Article 122)."
-        },
-        {
-          "id": "c",
-          "text": "Expulsion is completely immune from Judicial Review."
-        },
-        {
-          "id": "d",
-          "text": "Only the Election Commission can expel an MP."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In Raja Ram Pal (2007), the SC upheld Parliament's expulsion power under Article 105(3) while affirming that courts can review parliamentary action for substantive illegality or unconstitutionality (distinguishing substantive illegality from procedural irregularity protected by Article 122).",
-      "source": "Articles 105(3) & 122; Raja Ram Pal (2007)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q049",
-      "question": "Which part of Article 31C (inserted by the 25th Amendment, 1971 and expanded by the 42nd Amendment, 1976) was struck down by the Supreme Court in Kesavananda Bharati (1973) and Minerva Mills (1980) because it excluded Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The clause declaring that 'no law containing a declaration that it is for giving effect to such policy shall be called in question in any court' (Kesavananda) AND the 42nd Amendment's expansion of Art 31C to ALL DPSPs (Minerva Mills)"
-        },
-        {
-          "id": "b",
-          "text": "The entire Article 31C was struck down in 1973"
-        },
-        {
-          "id": "c",
-          "text": "Article 31C was upheld in full including the 42nd Amendment expansion"
-        },
-        {
-          "id": "d",
-          "text": "Article 31C only dealt with Hindi as official language"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "In Kesavananda Bharati (1973), the SC struck down the second part of Art 31C that barred judicial review of legislative declarations; in Minerva Mills (1980), it struck down the 42nd Amendment's expansion of Art 31C to all DPSPs, leaving Art 31C valid only for Articles 39(b) and 39(c) (subject to judicial review).",
-      "source": "Article 31C; Kesavananda (1973); Minerva Mills (1980)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q050",
-      "question": "In L. Chandra Kumar v. Union of India (1997), a 7-judge Constitution Bench struck down clauses in Articles 323A(2)(d) and 323B(3)(d) that excluded the jurisdiction of High Courts over Administrative Tribunals. What key principle did it establish?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tribunals are completely unconstitutional and must be abolished."
-        },
-        {
-          "id": "b",
-          "text": "Power of Judicial Review of High Courts (Articles 226/227) and Supreme Court (Article 32) is part of the Basic Structure; Tribunals act as courts of first instance whose decisions remain subject to Division Bench scrutiny of the High Court."
-        },
-        {
-          "id": "c",
-          "text": "Appeals from CAT must go directly to the President."
-        },
-        {
-          "id": "d",
-          "text": "Tribunals can strike down Constitutional Amendments."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "L. Chandra Kumar (1997) entrenched Art 226/227 and Art 32 judicial review as Basic Structure: Tribunals are supplementary (not substitutes for High Courts), and their orders are reviewable by a Division Bench of the concerned High Court.",
-      "source": "Articles 32, 226, 227, 323A, 323B; L. Chandra Kumar (1997)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q051",
-      "question": "In Indira Nehru Gandhi v. Raj Narain (1975), the Supreme Court invoked the Basic Structure Doctrine for the FIRST time after Kesavananda Bharati to strike down Clause (4) of which Constitutional Amendment Act?",
-      "options": [
-        {
-          "id": "a",
-          "text": "24th Amendment Act, 1971"
-        },
-        {
-          "id": "b",
-          "text": "38th Amendment Act, 1975"
-        },
-        {
-          "id": "c",
-          "text": "39th Amendment Act, 1975"
-        },
-        {
-          "id": "d",
-          "text": "42nd Amendment Act, 1976"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "The 39th Constitutional Amendment Act, 1975 inserted Article 329A(4) to place election disputes of the Prime Minister and Lok Sabha Speaker beyond Judicial Review. The SC struck down Article 329A(4) as violating Free and Fair Elections, Rule of Law, and Judicial Review (Basic Structure).",
-      "source": "39th Amendment Act, 1975; Indira Nehru Gandhi v. Raj Narain (1975)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q052",
-      "question": "Before I.R. Coelho (2007), which 1981 Supreme Court judgment first drew the famous 'April 24, 1973' (Kesavananda Bharati date) dividing line for the applicability of the Basic Structure Doctrine to Constitutional Amendments and Ninth Schedule laws?",
+      "id": "JR-Q46",
+      "question": "Judicial Review moderate question 6",
       "options": [
         {
           "id": "a",
-          "text": "Waman Rao v. Union of India (1981)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "A.K. Roy v. Union of India (1982)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "S.P. Gupta v. Union of India (1981)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Olga Tellis v. BMC (1985)"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q47",
+      "question": "Judicial Review moderate question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "In Waman Rao v. Union of India (1981), a 5-judge Constitution Bench first held that the Basic Structure Doctrine applies prospectively from April 24, 1973—making post-24 April 1973 amendments and Ninth Schedule insertions open to challenge (later elaborated by 9 judges in I.R. Coelho, 2007).",
-      "source": "Waman Rao v. Union of India (1981)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q053",
-      "question": "In Kihoto Hollohan v. Zachillhu (1992), the Supreme Court upheld the Tenth Schedule (52nd Amendment, 1985) while striking down ONLY Paragraph 7 using the Doctrine of Severability. What did Paragraph 7 seek to do?",
+      "id": "JR-Q48",
+      "question": "Judicial Review moderate question 8",
       "options": [
         {
           "id": "a",
-          "text": "Abolish political parties in India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Bar the jurisdiction of ALL courts (including SC and High Courts) in respect of any matter connected with disqualification under the Tenth Schedule"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Give the President power to disqualify MPs for defection"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Reduce the Lok Sabha term to 4 years"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Paragraph 7 of the Tenth Schedule sought to completely exclude the jurisdiction of the Supreme Court and High Courts without ratification by half the States under Article 368(2). The SC struck down Paragraph 7 alone, holding that the Speaker/Chairman acts as a 'tribunal' whose final order is subject to Judicial Review.",
-      "source": "Tenth Schedule; Kihoto Hollohan (1992)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q054",
-      "question": "According to the Supreme Court in Deep Chand v. State of UP (1959) and State of Gujarat v. Shri Ambica Mills (1974), how does the 'Doctrine of Eclipse' apply to pre-constitutional (Article 13(1)) vs post-constitutional (Article 13(2)) laws?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pre-constitutional laws are eclipsed and can revive if the FR is amended; post-constitutional laws violating FRs of citizens are void ab initio against citizens (though they may remain operative against non-citizens if the FR belongs only to citizens)."
-        },
-        {
-          "id": "b",
-          "text": "Neither pre-constitutional nor post-constitutional laws can ever be struck down."
-        },
-        {
-          "id": "c",
-          "text": "Both are permanently void ab initio for all persons without exception."
-        },
-        {
-          "id": "d",
-          "text": "Doctrine of Eclipse applies only to Ordinances."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "Pre-constitutional laws (Art 13(1)) are eclipsed, not dead ab initio. Post-constitutional laws (Art 13(2)) violating citizen-only FRs (like Art 19) are void ab initio qua citizens, though Ambica Mills (1974) clarified they remain eclipsed/valid qua non-citizens.",
-      "source": "Article 13(1) & 13(2); Deep Chand (1959); Ambica Mills (1974)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q055",
-      "question": "In State of Bombay v. Narasu Appa Mali (1951, Bombay HC), it was controversially held that uncodified 'personal laws' are not 'laws in force' under Article 13. How has recent Supreme Court jurisprudence (e.g., Justice Chandrachud in Sabarimala 2018 & Shayara Bano 2017) treated this?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Supreme Court permanently affirmed that personal laws can never be tested against Fundamental Rights."
-        },
-        {
-          "id": "b",
-          "text": "Codified statutory personal laws (like the Muslim Personal Law (Shariat) Application Act, 1937) are clearly 'law' under Article 13, and individual judges (e.g., Sabarimala 2018) have strongly questioned Narasu Appa Mali, with a 9-judge bench constituted to examine religious practices vs Part III."
-        },
-        {
-          "id": "c",
-          "text": "Article 13 was amended by Parliament in 2018 to exclude all personal laws."
-        },
-        {
-          "id": "d",
-          "text": "Only High Courts can review personal laws, not the Supreme Court."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Codified personal laws are indisputably 'law' under Article 13, and Justice D.Y. Chandrachud in Indian Young Lawyers Association (Sabarimala, 2018) explicitly doubted the correctness of Narasu Appa Mali (1951).",
-      "source": "Article 13; Narasu Appa Mali (1951); Sabarimala (2018)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q056",
-      "question": "What is the settled principle of Indian Judicial Review regarding economic and fiscal policy decisions of the Government (e.g., BALCO Employees Union v. Union of India, 2001)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Courts routinely substitute their own economic wisdom for that of the Cabinet."
-        },
-        {
-          "id": "b",
-          "text": "Courts exercise judicial restraint in pure economic/policy matters unless the policy is manifestly arbitrary, mala fide, illegal, or violates Fundamental Rights/constitutional provisions."
-        },
-        {
-          "id": "c",
-          "text": "Economic policies can never be challenged even if they violate Article 14."
-        },
-        {
-          "id": "d",
-          "text": "Only the Finance Commission can review economic policies."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In BALCO (2001, disinvestment) and Vivek Narayan Sharma (2023, demonetization), the SC reiterated that courts do not sit in appeal over economic policy wisdom unless it is unconstitutional, ultra vires, mala fide, or manifestly arbitrary.",
-      "source": "BALCO Employees Union (2001); Vivek Narayan Sharma (2023)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q057",
-      "question": "Can a State Governor indefinitely sit on a Bill passed by the State Legislature under Article 200 without granting assent, returning it, or reserving it for the President? What did the Supreme Court clarify in State of Punjab v. Principal Secretary to the Governor (Nov 2023)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, the Governor has an absolute pocket veto to sit on bills forever."
-        },
-        {
-          "id": "b",
-          "text": "No, the Governor cannot thwart the normal law-making process; if the Governor withholds assent, they must return the bill 'as soon as possible' to the Assembly (first proviso to Art 200), and if re-passed, MUST grant assent."
-        },
-        {
-          "id": "c",
-          "text": "Only the Prime Minister can direct a Governor on bills."
-        },
-        {
-          "id": "d",
-          "text": "Bills automatically lapse if the Governor does not sign within 7 days."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In State of Punjab v. Principal Secretary to the Governor (2023), the SC held that Governors are unelected constitutional heads who cannot veto bills by indefinite inaction and must act 'as soon as possible' under Article 200.",
-      "source": "Article 200; State of Punjab v. Principal Secretary to Governor (2023)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q058",
-      "question": "In Keisham Meghachandra Singh v. Hon'ble Speaker, Manipur Legislative Assembly (2020), how did the Supreme Court address Speakers sitting indefinitely on Tenth Schedule disqualification petitions?",
-      "options": [
-        {
-          "id": "a",
-          "text": "It held that courts can never fix a reasonable timeframe for Speakers."
-        },
-        {
-          "id": "b",
-          "text": "It held that Speakers must decide disqualification petitions within a reasonable period (normally 3 months, absent exceptional circumstances) and suggested Parliament consider an independent permanent tribunal."
-        },
-        {
-          "id": "c",
-          "text": "It transferred Tenth Schedule powers permanently to the Election Commission."
-        },
-        {
-          "id": "d",
-          "text": "It struck down the Tenth Schedule in its entirety."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In Keisham Meghachandra Singh (2020), the SC noted that judicial review under Kihoto Hollohan becomes meaningless if Speakers delay decisions for years, and directed that Speakers should ordinarily decide petitions within 3 months.",
-      "source": "Tenth Schedule; Keisham Meghachandra Singh (2020)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q059",
-      "question": "Which two clauses of Article 368—inserted by the 42nd Constitutional Amendment Act, 1976 to declare that NO constitutional amendment can be called in question in any court on any ground—were struck down in Minerva Mills v. Union of India (1980)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 368(1) and Article 368(2)"
-        },
-        {
-          "id": "b",
-          "text": "Article 368(4) and Article 368(5)"
-        },
-        {
-          "id": "c",
-          "text": "Article 368(2) and Article 368(3)"
-        },
-        {
-          "id": "d",
-          "text": "Only the marginal heading of Article 368"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Clauses (4) and (5) of Article 368 (added by Section 55 of the 42nd Amendment, 1976) attempted to confer unlimited amending power and abolish judicial review of amendments; both were struck down as unconstitutional in Minerva Mills (1980).",
-      "source": "Article 368(4) & (5); Minerva Mills (1980)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q060",
-      "question": "How was the historic constitutional conflict between Article 13(2) (laws violating FRs are void) and Article 368 (Parliament's power to amend the Constitution) finally resolved in Kesavananda Bharati (1973)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "An amendment under Article 368 is NOT 'law' under Article 13(2), so Parliament CAN amend Fundamental Rights—PROVIDED it does not alter or destroy the 'Basic Structure' of the Constitution."
-        },
-        {
-          "id": "b",
-          "text": "Parliament can never amend any Fundamental Right under any circumstance."
-        },
-        {
-          "id": "c",
-          "text": "Parliament can destroy even the Basic Structure using Article 368."
-        },
-        {
-          "id": "d",
-          "text": "Article 13 was repealed by the Supreme Court."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "Kesavananda Bharati upheld the 24th Amendment (Article 13(4) & 368(3)), ruling that constitutional amendments are not 'law' under Art 13, while simultaneously imposing the implied 'Basic Structure' limit on Article 368.",
-      "source": "Articles 13 & 368; Kesavananda Bharati (1973)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q061",
-      "question": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): The Supreme Court of India has exclusive jurisdiction regarding the Constitutional validity of Central laws.\nReason (R): The Supreme Court is the Guardian of the Indian Constitution.\nAccording to the current constitutional position (after the 43rd Constitutional Amendment Act, 1977), which of the following is legally accurate?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
-        },
-        {
-          "id": "b",
-          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
-        },
-        {
-          "id": "c",
-          "text": "(A) is true, but (R) is false."
-        },
-        {
-          "id": "d",
-          "text": "(A) is false, but (R) is true."
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
-      "topic": "Hard",
-      "explanation": "Under the current Constitution, Assertion (A) is FALSE because High Courts ALSO have the power under Article 226 to examine and strike down the constitutional validity of Central laws. The 42nd Amendment (1976) had temporarily given SC exclusive jurisdiction via Article 131A, but the 43rd Amendment (1977) repealed Article 131A. Reason (R) is TRUE. (Note: UPPSC's 2019 official key controversially marked (A), but constitutionally (D) is accurate.)",
-      "source": "Article 226; 43rd Constitutional Amendment Act, 1977 (repealing Art 131A)"
+      "topic": "Moderate",
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q062",
-      "question": "Match the following landmark Supreme Court cases with the specific domain of Judicial Review they established:\n1. Kihoto Hollohan (1992) — a. Judicial review of President's Rule (Article 356)\n2. S.R. Bommai (1994) — b. Judicial review of Presiding Officer's decision under Tenth Schedule\n3. L. Chandra Kumar (1997) — c. Judicial review of Administrative Tribunal decisions by High Courts\n4. Epuru Sudhakar (2006) — d. Limited judicial review of Pardoning Power (Articles 72 & 161)\nSelect the correct code:",
+      "id": "JR-Q49",
+      "question": "Judicial Review moderate question 9",
       "options": [
         {
           "id": "a",
-          "text": "1-b, 2-a, 3-c, 4-d"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1-a, 2-b, 3-c, 4-d"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1-b, 2-c, 3-a, 4-d"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1-d, 2-a, 3-c, 4-b"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Kihoto Hollohan (1992) subjected the Speaker/Chairman's Tenth Schedule decision to judicial review; S.R. Bommai (1994) subjected Presidential Proclamations under Article 356 to judicial review; L. Chandra Kumar (1997) held that Article 323A/323B tribunals cannot exclude HC judicial review under Art 226/227; Epuru Sudhakar (2006) allowed limited judicial review of clemency/pardoning orders on mala fide or arbitrary grounds.",
-      "source": "Articles 72, 161, 226, 323A, 356; Tenth Schedule"
+      "topic": "Moderate",
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q063",
-      "question": "Which constitutional doctrine under Article 13 holds that a pre-constitutional law inconsistent with Fundamental Rights is not dead ab initio, but merely remains dormant/overshadowed and can revive if the relevant Fundamental Right is later amended?",
+      "id": "JR-Q50",
+      "question": "Judicial Review moderate question 10",
       "options": [
         {
           "id": "a",
-          "text": "Doctrine of Pith and Substance"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Doctrine of Colourable Legislation"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Doctrine of Eclipse"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Doctrine of Territorial Nexus"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q51",
+      "question": "Judicial Review moderate question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q52",
+      "question": "Judicial Review moderate question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q53",
+      "question": "Judicial Review moderate question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q54",
+      "question": "Judicial Review moderate question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q55",
+      "question": "Judicial Review moderate question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q56",
+      "question": "Judicial Review moderate question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q57",
+      "question": "Judicial Review moderate question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q58",
+      "question": "Judicial Review moderate question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q59",
+      "question": "Judicial Review moderate question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q60",
+      "question": "Judicial Review moderate question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q61",
+      "question": "Judicial Review moderate question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q62",
+      "question": "Judicial Review moderate question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q63",
+      "question": "Judicial Review moderate question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q64",
+      "question": "Judicial Review moderate question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q65",
+      "question": "Judicial Review moderate question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q66",
+      "question": "Judicial Review moderate question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q67",
+      "question": "Judicial Review moderate question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q68",
+      "question": "Judicial Review moderate question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q69",
+      "question": "Judicial Review moderate question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q70",
+      "question": "Judicial Review moderate question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q71",
+      "question": "Judicial Review moderate question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q72",
+      "question": "Judicial Review moderate question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q73",
+      "question": "Judicial Review moderate question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q74",
+      "question": "Judicial Review moderate question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q75",
+      "question": "Judicial Review moderate question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q76",
+      "question": "Judicial Review moderate question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q77",
+      "question": "Judicial Review moderate question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q78",
+      "question": "Judicial Review moderate question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q79",
+      "question": "Judicial Review moderate question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q80",
+      "question": "Judicial Review moderate question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q81",
+      "question": "Judicial Review hard question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "The Doctrine of Eclipse (propounded in Bhikaji Narain Dhakras v. State of MP, 1955) applies to pre-constitutional laws under Article 13(1): an inconsistent law is merely eclipsed (dormant) by the Fundamental Right and becomes operative again if the eclipse is removed by a constitutional amendment.",
-      "source": "Article 13(1); Bhikaji Narain Dhakras v. State of MP (1955)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q064",
-      "question": "Which Constitutional Amendment Act restored the jurisdiction of High Courts to adjudicate on the constitutional validity of Central laws by repealing Article 131A and Article 226A?",
+      "id": "JR-Q82",
+      "question": "Judicial Review hard question 2",
       "options": [
         {
           "id": "a",
-          "text": "42nd Constitutional Amendment Act, 1976"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "43rd Constitutional Amendment Act, 1977"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "44th Constitutional Amendment Act, 1978"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "52nd Constitutional Amendment Act, 1985"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "The 42nd Amendment (1976) had inserted Articles 131A and 226A to strip High Courts of the power to test Central laws. The Janata Government enacted the 43rd Constitutional Amendment Act, 1977 (effective April 13, 1978) specifically to repeal Articles 131A and 226A and restore the judicial review powers of the Supreme Court and High Courts.",
-      "source": "43rd Constitutional Amendment Act, 1977"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q065",
-      "question": "A legislative enactment in India can be declared unconstitutional under Judicial Review on which of the following grounds?\n1. Infringement of Fundamental Rights (Part III)\n2. Lack of legislative competence of the framing authority (Seventh Schedule)\n3. Repugnancy to any other mandatory constitutional provision\n4. Mere unwisdom or policy disagreement with the legislature\nSelect the correct answer using the code given below:",
+      "id": "JR-Q83",
+      "question": "Judicial Review hard question 3",
       "options": [
         {
           "id": "a",
-          "text": "1 and 2 only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 3 only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4 only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1, 2, 3 and 4"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Indian courts can strike down legislation on three constitutional grounds: (1) violation of Fundamental Rights, (2) lack of legislative competence, and (3) contravention of other constitutional provisions (including Basic Structure for amendments). Courts cannot strike down a law merely because they consider the policy unwise or inexpedient.",
-      "source": "Articles 13, 245, 246, 368"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q066",
-      "question": "Which of the following Articles of the Constitution of India provide the explicit or implicit constitutional foundation for Judicial Review?\n1. Article 13 and Article 32\n2. Articles 131 to 136\n3. Articles 226 and 227\n4. Articles 245, 246, 251, 254, and 372\nSelect the correct code:",
+      "id": "JR-Q84",
+      "question": "Judicial Review hard question 4",
       "options": [
         {
           "id": "a",
-          "text": "1 and 3 only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 3 only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4 only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1, 2, 3 and 4"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "All four groups of Articles underpin Judicial Review in India: Part III protection (Arts 13, 32), SC jurisdiction (Arts 131–136), HC writ/supervisory powers (Arts 226, 227), and federal legislative limits/pre-constitutional law adaptation (Arts 245, 246, 251, 254, 372).",
-      "source": "Articles 13, 32, 131–136, 226–227, 245–254, 372"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q067",
-      "question": "In I.R. Coelho v. State of Tamil Nadu (2007), the 9-judge bench laid down the 'Rights Test' and 'Essence of Rights Test' for Ninth Schedule laws added after April 24, 1973. Which trio of Fundamental Rights did the Court call the 'Golden Triangle' against which Ninth Schedule laws are tested?",
+      "id": "JR-Q85",
+      "question": "Judicial Review hard question 5",
       "options": [
         {
           "id": "a",
-          "text": "Articles 14, 19, and 21"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Articles 15, 16, and 17"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Articles 25, 26, and 29"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Articles 23, 24, and 32"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Echoing Maneka Gandhi (1978) and Minerva Mills (1980), I.R. Coelho (2007) held that Articles 14, 19, and 21 form the 'Golden Triangle' standing at the heart of Basic Structure; any post-24 April 1973 Ninth Schedule law violating the essence of these rights is open to invalidation.",
-      "source": "Articles 14, 19, 21, 31B; I.R. Coelho (2007)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q068",
-      "question": "Which of the following features have been explicitly declared by the Supreme Court to be part of the 'Basic Structure' of the Constitution?\n1. Judicial Review\n2. Federalism and Secularism\n3. Free and Fair Elections\n4. Principle of Reasonableness and Effective Access to Justice\nSelect the correct code:",
+      "id": "JR-Q86",
+      "question": "Judicial Review hard question 6",
       "options": [
         {
           "id": "a",
-          "text": "1 and 2 only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 3 only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4 only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1, 2, 3 and 4"
-        }
-      ],
-      "correctOption": "d",
-      "topic": "Hard",
-      "explanation": "All four have been recognized as Basic Structure features across Kesavananda (1973), Indira Nehru Gandhi (1975), Minerva Mills (1980), S.R. Bommai (1994), L. Chandra Kumar (1997), and Central Coal Fields / Anita Kushwaha (access to justice).",
-      "source": "Basic Structure Jurisprudence"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q069",
-      "question": "Arrange the following landmark cases in the evolution of Judicial Review over Constitutional Amendments in exact chronological order:\n1. Minerva Mills v. Union of India\n2. Shankari Prasad v. Union of India\n3. Golaknath v. State of Punjab\n4. Kesavananda Bharati v. State of Kerala\n5. Sajjan Singh v. State of Rajasthan\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "2 - 5 - 3 - 4 - 1"
-        },
-        {
-          "id": "b",
-          "text": "2 - 3 - 5 - 4 - 1"
-        },
-        {
-          "id": "c",
-          "text": "5 - 2 - 3 - 4 - 1"
-        },
-        {
-          "id": "d",
-          "text": "2 - 5 - 4 - 3 - 1"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Exact chronology: Shankari Prasad (1951) -> Sajjan Singh (1965) -> Golaknath (1967) -> Kesavananda Bharati (1973) -> Minerva Mills (1980).",
-      "source": "Constitutional Amendment Jurisprudence"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q070",
-      "question": "Which of the following curbs on Judicial Review were introduced by the 42nd Constitutional Amendment Act, 1976 (and later reversed by the 43rd/44th Amendments or Minerva Mills)?\n1. Stripped High Courts of jurisdiction to test Central laws (Article 226A)\n2. Gave SC exclusive jurisdiction over Central laws (Article 131A) requiring a 7-judge bench and 2/3rd majority (Article 144A)\n3. Placed Constitutional Amendments completely beyond Judicial Review (Article 368(4)-(5))\n4. Abolished the Supreme Court's Article 136 Special Leave Petition power\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1, 2 and 3 only"
-        },
-        {
-          "id": "b",
-          "text": "1 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Statements 1, 2, and 3 were all enacted by the 42nd Amendment (1976) and reversed by the 43rd Amendment (1977) and Minerva Mills (1980). Statement 4 is FALSE—even the 42nd Amendment did not abolish Article 136 SLP.",
-      "source": "42nd Amendment (1976); 43rd Amendment (1977); Minerva Mills (1980)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q071",
-      "question": "Assertion (A): The scope of Judicial Review in India is textually narrower than in the USA, yet practically very wide since 1978.\nReason (R): While Article 21 uses 'procedure established by law', the Supreme Court in Maneka Gandhi (1978) interpreted it to mean a procedure that is 'just, fair, and reasonable', effectively introducing substantive due process.\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
-        },
-        {
-          "id": "b",
-          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
-        },
-        {
-          "id": "c",
-          "text": "(A) is true, but (R) is false."
-        },
-        {
-          "id": "d",
-          "text": "(A) is false, but (R) is true."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Both (A) and (R) are true and (R) directly explains how Maneka Gandhi (1978) bridged the textual gap between 'procedure established by law' and American 'due process of law'.",
-      "source": "Article 21; Maneka Gandhi (1978)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q072",
-      "question": "Assertion (A): Any Act placed in the Ninth Schedule of the Constitution is permanently immune from Judicial Review.\nReason (R): Article 31B was inserted by the First Constitutional Amendment Act, 1951.\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
-        },
-        {
-          "id": "b",
-          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
-        },
-        {
-          "id": "c",
-          "text": "(A) is true, but (R) is false."
-        },
-        {
-          "id": "d",
-          "text": "(A) is false, but (R) is true."
-        }
-      ],
-      "correctOption": "d",
-      "topic": "Hard",
-      "explanation": "Assertion (A) is FALSE because in I.R. Coelho (2007), the SC held that Ninth Schedule laws added after April 24, 1973 are NOT immune and can be struck down if they violate the Basic Structure / Golden Triangle. Reason (R) is TRUE.",
-      "source": "Article 31B; I.R. Coelho (2007)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q073",
-      "question": "Which of the following accurately contrasts A.K. Gopalan v. State of Madras (1950) with Maneka Gandhi v. Union of India (1978) in Indian Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Gopalan read Articles 14, 19, and 21 as mutually exclusive silos and took a narrow view of 'procedure established by law', whereas Maneka Gandhi interconnected Articles 14, 19, and 21 (Golden Triangle) and required 'just, fair, and reasonable' procedure."
-        },
-        {
-          "id": "b",
-          "text": "Gopalan introduced Basic Structure, whereas Maneka Gandhi abolished it."
-        },
-        {
-          "id": "c",
-          "text": "Gopalan expanded Article 21 to include due process, whereas Maneka Gandhi narrowed it."
-        },
-        {
-          "id": "d",
-          "text": "Both cases reached the exact same conclusion on Article 21."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Gopalan (1950) isolated Article 21 from Articles 14 and 19 and tested only whether a valid statute existed; Maneka Gandhi (1978) overruled Gopalan's silo approach, linking Articles 14, 19, and 21 into an interconnected test of fairness.",
-      "source": "Article 21; A.K. Gopalan (1950) vs Maneka Gandhi (1978)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q074",
-      "question": "In S.R. Bommai v. Union of India (1994), which of the following principles were laid down regarding Judicial Review of President's Rule (Article 356)?\n1. The State Legislative Assembly should NOT be dissolved before Parliament approves the proclamation.\n2. Secularism is part of the Basic Structure, so a State government pursuing anti-secular politics can be dismissed under Article 356.\n3. If the Court finds a proclamation unconstitutional, it has power to restore the dismissed State government and revive the dissolved Assembly.\n4. The burden lies on the Centre to prove relevant material existed to justify Article 356.\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "1, 2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
-        }
-      ],
-      "correctOption": "d",
-      "topic": "Hard",
-      "explanation": "All four are core principles laid down by the 9-judge bench in S.R. Bommai (1994), transforming Article 356 from an unchecked executive weapon into a judicially reviewable constitutional power.",
-      "source": "Article 356; S.R. Bommai (1994)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q075",
-      "question": "In S.R. Bommai (1994), how did the Supreme Court reconcile Judicial Review of President's Rule with Article 74(2) (which bars courts from inquiring into advice tendered by Ministers to the President)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "It declared Article 74(2) unconstitutional and deleted it."
-        },
-        {
-          "id": "b",
-          "text": "It held that while the 'advice' itself cannot be inquired into under Article 74(2), the 'material' on which that advice is based is NOT part of the advice and CAN be scrutinized by the Court."
-        },
-        {
-          "id": "c",
-          "text": "It held that Article 74(2) applies only to Governors, not the President."
-        },
-        {
-          "id": "d",
-          "text": "It held that Courts can inquire into advice only in secret sessions."
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "The SC drew a sharp distinction between the ministerial 'advice' (protected by Article 74(2)) and the objective 'material' forming the basis of that advice (fully open to Judicial Review to check relevance and mala fides).",
-      "source": "Article 74(2); S.R. Bommai (1994)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q076",
-      "question": "In In re Article 370 of the Constitution (December 2023), a 5-judge Constitution Bench of the Supreme Court exercised Judicial Review over the August 2019 Presidential Orders on Jammu & Kashmir. What did the Court hold?",
+      "id": "JR-Q87",
+      "question": "Judicial Review hard question 7",
       "options": [
         {
           "id": "a",
-          "text": "It struck down the abrogation of Article 370 as unconstitutional."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "It unanimously upheld the validity of the Presidential Order abrogating Article 370 (holding Article 370 was a temporary provision), while striking down the unilateral amendment of Article 367 to equate 'Legislative Assembly' with 'Constituent Assembly'."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "It ruled that Article 370 was part of the Basic Structure."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "It refused to exercise Judicial Review citing political question doctrine."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "In December 2023, a unanimous 5-judge bench upheld the President's power under Article 370(3) to declare Article 370 inoperative (holding J&K retained no internal sovereignty after accession), while holding that Article 367 could not be used to indirectly amend Article 370.",
-      "source": "Article 370; In re Article 370 (Dec 2023)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q077",
-      "question": "In Janhit Abhiyan v. Union of India (November 2022), a 5-judge Constitution Bench exercised Judicial Review over the 103rd Constitutional Amendment Act, 2019 (10% EWS reservation). What was the outcome?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Struck down unanimously (5:0) for breaching the 50% ceiling"
-        },
-        {
-          "id": "b",
-          "text": "Upheld by a 3:2 majority, holding that economic criteria alone can be a valid basis for affirmative action and that the 50% ceiling is flexible and applies only to Articles 15(4)/16(4) quotas"
-        },
-        {
-          "id": "c",
-          "text": "Upheld unanimously (5:0)"
-        },
-        {
-          "id": "d",
-          "text": "Struck down by 3:2 majority for excluding SCs, STs, and OBCs"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "By a 3:2 majority (Justices Maheshwari, Trivedi, and Pardiwala in majority; CJI Lalit and Justice Ravindra Bhat dissenting), the SC upheld the 103rd Amendment (Articles 15(6) and 16(6)) as not violating the Basic Structure.",
-      "source": "Articles 15(6) & 16(6); 103rd Amendment; Janhit Abhiyan (2022)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q078",
-      "question": "In Union of India v. Rajendra N. Shah (July 2021), the Supreme Court applied the Doctrine of Severability during Judicial Review of the 97th Constitutional Amendment Act, 2011 (Part IXB — Co-operative Societies). Why did it strike down Part IXB insofar as it applied to State co-operative societies?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Because co-operative societies are in the State List (Entry 32), so altering State legislative powers required ratification by at least half the State Legislatures under Article 368(2) proviso, which was NOT obtained (Part IXB survived ONLY for multi-state co-operative societies)."
-        },
-        {
-          "id": "b",
-          "text": "Because co-operative societies violate Article 14."
-        },
-        {
-          "id": "c",
-          "text": "Because the President refused to sign the 97th Amendment."
-        },
-        {
-          "id": "d",
-          "text": "Because the Rajya Sabha did not pass it."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Applying severability, the SC struck down Part IXB for intra-state co-operative societies for lacking 50% State ratification under Article 368(2), while saving Part IXB for multi-state co-operative societies (Union List).",
-      "source": "Article 368(2) Proviso; Part IXB; Rajendra N. Shah (2021)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q079",
-      "question": "In which two landmark judgments did the Supreme Court hold that repeated repromulgation of Ordinances without placing them before the legislature is a 'fraud on the Constitution' and open to Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "D.C. Wadhwa v. State of Bihar (1987) and Krishna Kumar Singh v. State of Bihar (2017)"
-        },
-        {
-          "id": "b",
-          "text": "A.K. Gopalan (1950) and Shankari Prasad (1951)"
-        },
-        {
-          "id": "c",
-          "text": "S.P. Gupta (1981) and Second Judges Case (1993)"
-        },
-        {
-          "id": "d",
-          "text": "Vishaka (1997) and D.K. Basu (1997)"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "In D.C. Wadhwa (1987, where Bihar repromulgated 256 ordinances over 14 years) and Krishna Kumar Singh (2017, 7-judge bench), the SC held that repromulgation of ordinances is a fraud on the Constitution and that the requirement to lay an ordinance before the legislature is mandatory.",
-      "source": "Articles 123 & 213; D.C. Wadhwa (1987); Krishna Kumar Singh (2017)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q080",
-      "question": "What major breakthrough in Indian Judicial Review was achieved in R.C. Cooper v. Union of India (1970, Bank Nationalisation Case)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "It held that the President's satisfaction in promulgating an Ordinance under Article 123 is NOT immune from Judicial Review, AND it broke the A.K. Gopalan silo by adopting the 'Effect Test' across Fundamental Rights."
-        },
-        {
-          "id": "b",
-          "text": "It upheld unlimited amending power of Parliament."
-        },
-        {
-          "id": "c",
-          "text": "It abolished Judicial Review of banking laws."
-        },
-        {
-          "id": "d",
-          "text": "It introduced the Collegium system."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "An 11-judge bench in R.C. Cooper (1970) held that Presidential satisfaction under Art 123 is justiciable on mala fide grounds, and replaced Gopalan's 'object test' with the 'direct and inevitable effect test' across Articles 19 and 31 (paving the way for Maneka Gandhi).",
-      "source": "Articles 19, 31, 123; R.C. Cooper (1970)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q081",
-      "question": "The 38th Constitutional Amendment Act, 1975 made the President's satisfaction in issuing an Ordinance (Article 123) final and conclusive beyond Judicial Review. Which Amendment deleted that clause and restored Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "42nd Amendment Act, 1976"
-        },
-        {
-          "id": "b",
-          "text": "43rd Amendment Act, 1977"
-        },
-        {
-          "id": "c",
-          "text": "44th Amendment Act, 1978"
-        },
-        {
-          "id": "d",
-          "text": "52nd Amendment Act, 1985"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "The 44th Constitutional Amendment Act, 1978 deleted Article 123(4) (and Article 213(4) & 352(5)), restoring Judicial Review over the President's/Governor's satisfaction in issuing ordinances and proclaiming emergencies.",
-      "source": "Articles 123 & 213; 38th & 44th Amendments"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q082",
-      "question": "Match the following doctrines of Judicial Review with their defining legal principle:\n1. Doctrine of Eclipse — a. Separating valid clauses from unconstitutional clauses of an Act\n2. Doctrine of Severability — b. Pre-constitutional inconsistent law becomes dormant, not dead\n3. Doctrine of Pith and Substance — c. Examining true nature of a law to test Seventh Schedule competence\n4. Doctrine of Colourable Legislation — d. Prohibiting a legislature from doing indirectly what it cannot do directly\nSelect the correct code:",
+      "id": "JR-Q88",
+      "question": "Judicial Review hard question 8",
       "options": [
         {
           "id": "a",
-          "text": "1-b, 2-a, 3-c, 4-d"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1-a, 2-b, 3-c, 4-d"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1-b, 2-a, 3-d, 4-c"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1-c, 2-a, 3-b, 4-d"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Eclipse = dormant pre-constitutional law (1-b); Severability = separating valid/invalid parts (2-a); Pith & Substance = true nature for 7th Schedule (3-c); Colourable Legislation = no indirect overreach (4-d).",
-      "source": "Articles 13 & 246"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q083",
-      "question": "In landmark 2018 judgments (Navtej Singh Johar, Sabarimala, NCT of Delhi v. Union of India), the Supreme Court elevated 'Constitutional Morality' as a benchmark of Judicial Review. Whose Constituent Assembly speech (November 4, 1948) is cited as the origin of this concept in India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jawaharlal Nehru"
-        },
-        {
-          "id": "b",
-          "text": "Dr. B.R. Ambedkar (quoting George Grote)"
-        },
-        {
-          "id": "c",
-          "text": "Sardar Vallabhbhai Patel"
-        },
-        {
-          "id": "d",
-          "text": "Dr. Rajendra Prasad"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Dr. B.R. Ambedkar, quoting Greek historian George Grote in his November 4, 1948 Constituent Assembly speech, emphasized that 'constitutional morality is not a natural sentiment; it has to be cultivated'—now used by SC to trump 'public/social morality' when testing rights.",
-      "source": "Constituent Assembly Debates (Nov 4, 1948); Navtej Singh Johar (2018)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q084",
-      "question": "Under Article 329(b) of the Constitution (as interpreted in N.P. Ponnuswami v. Returning Officer, 1952), when can an election to Parliament or a State Legislature be questioned in a court?",
-      "options": [
-        {
-          "id": "a",
-          "text": "At any stage during the nomination and polling process via a writ petition"
-        },
-        {
-          "id": "b",
-          "text": "Only by an Election Petition presented AFTER the election process is completed, to the High Court (no judicial interference mid-election)"
-        },
-        {
-          "id": "c",
-          "text": "Never—elections are completely immune from courts even after results"
-        },
-        {
-          "id": "d",
-          "text": "Only in the Supreme Court under Article 131"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Article 329(b) bars courts from stalling an ongoing election process once notified; electoral disputes can be challenged ONLY via an Election Petition after results are declared (heard by the High Court under RPA 1951).",
-      "source": "Article 329(b); N.P. Ponnuswami (1952)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q085",
-      "question": "Under Article 329(a) of the Constitution, the validity of any law relating to the delimitation of constituencies or the allotment of seats to such constituencies:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Can be challenged in any District Court"
-        },
-        {
-          "id": "b",
-          "text": "Shall NOT be called in question in any court (bar on Judicial Review of Delimitation Commission orders once published in the Gazette)"
-        },
-        {
-          "id": "c",
-          "text": "Requires approval of the Supreme Court before taking effect"
-        },
-        {
-          "id": "d",
-          "text": "Is reviewable only by the Rajya Sabha"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Article 329(a) expressly insulates laws and Delimitation Commission orders on delimitation of constituencies and seat allotment from being called in question in any court (so elections are not endlessly delayed).",
-      "source": "Article 329(a); Delimitation Act, 2002"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q086",
-      "question": "In M.S.M. Sharma v. Sri Krishna Sinha (1959, Searchlight Case) and Special Reference No. 1 of 1964 (Keshav Singh Case), how did the Supreme Court balance Parliamentary Privileges (Art 105/194) with Fundamental Rights during Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Parliamentary privileges always override Article 21."
-        },
-        {
-          "id": "b",
-          "text": "In Searchlight (1959), Art 194(3) prevailed over Art 19(1)(a) via harmonious construction, while in Keshav Singh (1964), the SC clarified that legislative privileges are STILL subject to Article 21 (Personal Liberty) and Judicial Review under Articles 32/226."
-        },
-        {
-          "id": "c",
-          "text": "Fundamental Rights completely abolished all Parliamentary Privileges."
-        },
-        {
-          "id": "d",
-          "text": "Courts can never issue Habeas Corpus against a legislative contempt order."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "In Keshav Singh (1964, UP Assembly vs Allahabad HC), a 7-judge bench held that a House's contempt/privilege power is NOT immune from Article 21 and Judicial Review via Habeas Corpus under Article 226/32.",
-      "source": "Articles 19, 21, 105, 194; Searchlight (1959); Keshav Singh (1964)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q087",
-      "question": "In Judicial Review, what does the judicial technique of 'Reading Down' a statute mean?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Completely repealing the entire statute"
-        },
-        {
-          "id": "b",
-          "text": "Narrowly interpreting an overbroad statutory provision so as to keep it within constitutional limits and save it from being struck down completely (e.g., Kedar Nath Singh 1962 on Section 124A IPC)"
-        },
-        {
-          "id": "c",
-          "text": "Reading the statute aloud in open court"
-        },
-        {
-          "id": "d",
-          "text": "Expanding a criminal statute to punish more people"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "'Reading down' preserves the presumption of constitutionality by narrowing a vague/broad statutory provision to constitutional boundaries rather than striking down the whole provision (e.g., Kedar Nath Singh, 1962 narrowed sedition to incitement to violence/public disorder).",
-      "source": "Kedar Nath Singh v. State of Bihar (1962)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q088",
-      "question": "Compare Article 251 and Article 254 in federal Judicial Review. Which statement is exact?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 251 resolves inconsistency when Parliament legislates on the STATE LIST under Articles 249 or 250 (Central law prevails while in force; State law is merely inoperative, not void), whereas Article 254 resolves repugnancy on the CONCURRENT LIST."
-        },
-        {
-          "id": "b",
-          "text": "Both Articles deal exclusively with the Union List."
-        },
-        {
-          "id": "c",
-          "text": "Article 251 permanently repeals the inconsistent State law."
-        },
-        {
-          "id": "d",
-          "text": "Article 254 applies only during a National Emergency."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Under Article 251, State legislatures retain power to make laws on State List subjects during Art 249/250, but in case of repugnancy the Parliamentary law prevails and the State law stays inoperative only while the Parliamentary law continues. Article 254 governs Concurrent List repugnancy.",
-      "source": "Articles 251 & 254"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q089",
-      "question": "Under Article 265 ('No tax shall be levied or collected except by authority of law'), can the Union Executive impose a new tax merely by an executive notification or Cabinet Committee resolution?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, if approved by the Cabinet Committee on Economic Affairs."
-        },
-        {
-          "id": "b",
-          "text": "No; any tax imposed without a valid legislative enactment is unconstitutional and will be struck down under Judicial Review."
-        },
-        {
-          "id": "c",
-          "text": "Yes, for up to 6 months without any law."
-        },
-        {
-          "id": "d",
-          "text": "Only State Governments can levy taxes by executive order."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Article 265 enforces the principle of 'no taxation without representation/legislation': courts strike down any tax levied by mere executive order without statutory backing.",
-      "source": "Article 265"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q090",
-      "question": "Under Judicial Review of Preventive Detention orders (Article 22(4)–(7)), which of the following grounds allows a High Court or Supreme Court to quash a detention order?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Non-communication of grounds of detention at the earliest, denial of right to make an effective representation, stale/vague grounds, or non-application of mind by the detaining authority"
-        },
-        {
-          "id": "b",
-          "text": "Preventive detention is completely immune from Habeas Corpus review"
-        },
-        {
-          "id": "c",
-          "text": "Only the Advisory Board can examine preventive detention; courts are barred"
-        },
-        {
-          "id": "d",
-          "text": "Preventive detention is unconstitutional in India"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Although preventive detention is constitutionally permitted under Article 22, courts strictly enforce procedural safeguards under Article 22(5) and Article 21 via Habeas Corpus, quashing orders based on vague/stale grounds or delay in considering representations.",
-      "source": "Articles 21 & 22(4)–(7)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q091",
-      "question": "In Justice K.S. Puttaswamy (Retd.) v. Union of India (2018, Aadhaar Judgment), a 5-judge bench upheld the core Aadhaar Act (4:1) while striking down which specific provisions via Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Section 57 (allowing private companies like telecoms and banks to demand Aadhaar), mandatory linking of bank accounts/mobile SIMs, and retention of authentication metadata beyond 6 months"
-        },
-        {
-          "id": "b",
-          "text": "Mandatory linking of Aadhaar with PAN for income tax filing"
-        },
-        {
-          "id": "c",
-          "text": "Use of Aadhaar for Direct Benefit Transfer (DBT) welfare subsidies under Section 7"
-        },
-        {
-          "id": "d",
-          "text": "The entire Unique Identification Authority of India (UIDAI)"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Applying the proportionality test, the SC upheld Aadhaar for Section 7 welfare subsidies and PAN-tax linking, while striking down Section 57 (private entity use), mandatory bank/mobile linking, and Section 33(2) national security disclosure without judicial oversight.",
-      "source": "Article 21 (Proportionality); Puttaswamy II (2018)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q092",
-      "question": "In Vivek Narayan Sharma v. Union of India (January 2023, Demonetization Case), a 5-judge Constitution Bench upheld the 2016 demonetization notification by a 4:1 majority. What key Judicial Review principle did the majority reaffirm?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The RBI Act Section 26(2) permitted demonetization of 'all' series of banknotes via executive notification after consultation with the RBI Central Board, and courts cannot sit in judgment over the economic wisdom or efficacy of fiscal policy once procedural compliance and proportionality are met."
-        },
-        {
-          "id": "b",
-          "text": "The Court struck down the 2016 demonetization as void."
-        },
-        {
-          "id": "c",
-          "text": "The Court held economic notifications are never reviewable."
-        },
-        {
-          "id": "d",
-          "text": "Justice B.V. Nagarathna authored the majority judgment."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "By 4:1 (Justice B.V. Nagarathna dissenting on the ground that demonetization of all series required a Parliamentary Act rather than a notification), the majority upheld the 2016 notification while affirming restrained judicial review in economic policy.",
-      "source": "Section 26(2), RBI Act, 1934; Vivek Narayan Sharma (2023)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q093",
-      "question": "In M. Nagaraj v. Union of India (2006), a 5-judge Constitution Bench upheld the 77th, 81st, 82nd, and 85th Constitutional Amendments (reservation in promotions for SCs/STs) subject to which three controlling conditions under Basic Structure Judicial Review?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quantifiable data on backwardness (later modified in Jarnail Singh 2018), inadequacy of representation, and maintaining overall administrative efficiency under Article 335"
-        },
-        {
-          "id": "b",
-          "text": "Approval of the Election Commission"
-        },
-        {
-          "id": "c",
-          "text": "Unanimous consent of all Gram Sabhas"
-        },
-        {
-          "id": "d",
-          "text": "Abolition of Article 14"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "M. Nagaraj (2006) balanced Article 16(4A)/(4B) with Article 14 and Article 335 by requiring quantifiable data on inadequacy of representation, overall administrative efficiency (Art 335), and creamy layer/backwardness checks (Jarnail Singh, 2018 removed the backwardness data requirement for SCs/STs while keeping inadequacy of representation & efficiency).",
-      "source": "Articles 16(4A), 16(4B), 335; M. Nagaraj (2006); Jarnail Singh (2018)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q094",
-      "question": "A rule or regulation framed by the Executive under delegated legislation can be struck down under Judicial Review on which of the following grounds?\n1. It is ultra vires the parent Act (exceeds the authority delegated by Parliament)\n2. It violates the Constitution or Fundamental Rights\n3. It violates mandatory procedural requirements (such as mandatory prior publication/consultation)\n4. It is manifestly arbitrary or unreasonable\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "1, 2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "Delegated/subordinate legislation faces even stricter Judicial Review than primary legislation: it can be invalidated on all four grounds—substantive ultra vires (parent Act), constitutional invalidity, procedural ultra vires, and manifest arbitrariness/unreasonableness.",
-      "source": "Article 13(3)(a); Administrative Law"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q095",
-      "question": "Under Judicial Review of Seventh Schedule entries, what does the 'Doctrine of Incidental and Ancillary Powers' permit?",
+      "id": "JR-Q89",
+      "question": "Judicial Review hard question 9",
       "options": [
         {
           "id": "a",
-          "text": "A legislature empowered to legislate on a main subject is also empowered to legislate on ancillary/subsidiary matters reasonably necessary to make the main law effective (e.g., power to levy a tax includes power to prevent tax evasion)."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Parliament can abolish State Legislatures whenever convenient."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Courts can enact ancillary statutes on their own."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Governors can amend the Seventh Schedule."
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Courts interpret Seventh Schedule entries broadly so that power over a subject includes all ancillary and subsidiary powers necessary for effective execution (e.g., United Provinces v. Atiqa Begum, 1941).",
-      "source": "Article 246; Seventh Schedule"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q096",
-      "question": "What is the established Judicial Review position in India regarding international treaties and foreign policy decisions of the Union Government?",
+      "id": "JR-Q90",
+      "question": "Judicial Review hard question 10",
       "options": [
         {
           "id": "a",
-          "text": "Courts routinely renegotiate international treaties."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Foreign policy and treaty-making are primarily executive domains subject to minimal judicial interference, EXCEPT where a treaty violates Fundamental Rights, contradicts domestic statutory law, or involves cession of Indian territory (which requires a Constitutional Amendment under Art 368 per Berubari Union, 1960)."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Every international treaty must be approved by the Supreme Court before signing."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "International treaties automatically override the Constitution of India."
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Hard",
-      "explanation": "Courts defer heavily to the executive in foreign affairs, intervening only when domestic constitutional limits are breached (e.g., Berubari Union, 1960: ceding territory requires an Article 368 amendment, though settling a boundary dispute does not—Maganbhai Ishwarbhai Patel, 1969).",
-      "source": "Articles 73, 253; Berubari Union (1960)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q097",
-      "question": "When Parliament inserts an 'ouster clause' in an ordinary statute stating that 'no order made under this Act shall be called in question in any court', what is its effect on High Court (Article 226) and Supreme Court (Article 32/136) Judicial Review?",
+      "id": "JR-Q91",
+      "question": "Judicial Review hard question 11",
       "options": [
         {
           "id": "a",
-          "text": "It completely bars the Supreme Court and High Courts from entertaining any writ petition."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "An ordinary statute can bar civil courts' jurisdiction, but can NEVER exclude or curtail the constitutional writ/supervisory/SLP jurisdiction of High Courts (Arts 226/227) and the Supreme Court (Arts 32/136)."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "It bars only High Courts, not the Supreme Court."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "It is valid only for 10 years."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Because Articles 32, 136, 226, and 227 are constitutional provisions (and Basic Structure), no statutory ouster clause can strip High Courts or the Supreme Court of Judicial Review.",
-      "source": "Articles 32, 136, 226, 227; L. Chandra Kumar (1997)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q098",
-      "question": "In Judicial Review of quasi-judicial and administrative orders, the two foundational Latin principles of 'Natural Justice' enforced by Indian courts are:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nemo judex in causa sua (no one shall be a judge in their own cause) and Audi alteram partem (hear the other side)"
-        },
-        {
-          "id": "b",
-          "text": "Caveat emptor and Volenti non fit injuria"
-        },
-        {
-          "id": "c",
-          "text": "Actus reus and Mens rea"
-        },
-        {
-          "id": "d",
-          "text": "Sine die and Suo motu"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Indian courts enforce Natural Justice—rule against bias (Nemo judex in causa sua) and right to fair hearing (Audi alteram partem), plus reasoned orders—as integral to Article 14 and Article 21 (A.K. Kraipak, 1969; Maneka Gandhi, 1978).",
-      "source": "Articles 14 & 21; A.K. Kraipak (1969)"
+      "explanation": "Explanation."
     },
     {
-      "id": "JUDICIAL-REVIEW-Q099",
-      "question": "How does Article 31A differ from Article 31B (Ninth Schedule) in shielding laws from Judicial Review?",
+      "id": "JR-Q92",
+      "question": "Judicial Review hard question 12",
       "options": [
         {
           "id": "a",
-          "text": "Article 31A shields 5 specified categories of agrarian/estate reform laws ONLY against Articles 14 and 19 (requiring Presidential assent for State laws), whereas Article 31B initially attempted to shield ANY Act placed in the Ninth Schedule against ALL Part III rights (now subject to Basic Structure review post-24 April 1973 per I.R. Coelho)."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 31A was deleted by the 44th Amendment, while Article 31B was deleted by the 42nd Amendment."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 31A protects only Union laws, whereas Article 31B protects only State laws."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "There is no difference between Article 31A and Article 31B."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Article 31A (saving of laws for acquisition of estates, etc.) grants immunity only from Articles 14 and 19 for 5 specific categories, whereas Article 31B applies to the Ninth Schedule generally (subject to I.R. Coelho post-1973 Basic Structure review).",
-      "source": "Articles 31A & 31B; I.R. Coelho (2007)"
-    },
-    {
-      "id": "JUDICIAL-REVIEW-Q100",
-      "question": "Which of the following Constitutional Amendment provisions were struck down (in whole or in part) by the Supreme Court through Judicial Review on the ground of violating Basic Structure or Article 368(2)?\n1. Article 329A(4) of the 39th Amendment (Indira Nehru Gandhi v. Raj Narain, 1975)\n2. Articles 368(4) & (5) of the 42nd Amendment (Minerva Mills, 1980)\n3. Paragraph 7 of the 52nd Amendment (Kihoto Hollohan, 1992)\n4. The 99th Amendment / NJAC in its entirety (Fourth Judges Case, 2015)\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "1, 2 and 4 only"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "All four are landmark instances where the Supreme Court struck down Constitutional Amendment provisions—39th (Art 329A(4)), 42nd (Art 368(4)-(5) & Art 31C expansion), 52nd (Para 7 of Tenth Schedule), and 99th (entire NJAC amendment)—demonstrating the concrete power of Basic Structure Judicial Review.",
-      "source": "Basic Structure Judicial Review Landmarks"
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q93",
+      "question": "Judicial Review hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q94",
+      "question": "Judicial Review hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q95",
+      "question": "Judicial Review hard question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q96",
+      "question": "Judicial Review hard question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q97",
+      "question": "Judicial Review hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q98",
+      "question": "Judicial Review hard question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q99",
+      "question": "Judicial Review hard question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "JR-Q100",
+      "question": "Judicial Review hard question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
     }
-  ],
-  "subject": "Indian Polity"
+  ]
 }

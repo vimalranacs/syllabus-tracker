@@ -1,0 +1,2514 @@
+{
+  "mockId": "indian-economy-100",
+  "title": "Indian Economy",
+  "category": "Indian Economy",
+  "description": "100 MCQs on Indian Economy.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "economy",
+    "indian-economy",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "IE-Q1",
+      "question": "Indian Economy easy question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q2",
+      "question": "Indian Economy easy question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q3",
+      "question": "Indian Economy easy question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q4",
+      "question": "Indian Economy easy question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q5",
+      "question": "Indian Economy easy question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q6",
+      "question": "Indian Economy easy question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q7",
+      "question": "Indian Economy easy question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q8",
+      "question": "Indian Economy easy question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q9",
+      "question": "Indian Economy easy question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q10",
+      "question": "Indian Economy easy question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q11",
+      "question": "Indian Economy easy question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q12",
+      "question": "Indian Economy easy question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q13",
+      "question": "Indian Economy easy question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q14",
+      "question": "Indian Economy easy question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q15",
+      "question": "Indian Economy easy question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q16",
+      "question": "Indian Economy easy question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q17",
+      "question": "Indian Economy easy question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q18",
+      "question": "Indian Economy easy question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q19",
+      "question": "Indian Economy easy question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q20",
+      "question": "Indian Economy easy question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q21",
+      "question": "Indian Economy easy question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q22",
+      "question": "Indian Economy easy question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q23",
+      "question": "Indian Economy easy question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q24",
+      "question": "Indian Economy easy question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q25",
+      "question": "Indian Economy easy question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q26",
+      "question": "Indian Economy easy question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q27",
+      "question": "Indian Economy easy question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q28",
+      "question": "Indian Economy easy question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q29",
+      "question": "Indian Economy easy question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q30",
+      "question": "Indian Economy easy question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q31",
+      "question": "Indian Economy easy question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q32",
+      "question": "Indian Economy easy question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q33",
+      "question": "Indian Economy easy question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q34",
+      "question": "Indian Economy easy question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q35",
+      "question": "Indian Economy easy question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q36",
+      "question": "Indian Economy easy question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q37",
+      "question": "Indian Economy easy question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q38",
+      "question": "Indian Economy easy question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q39",
+      "question": "Indian Economy easy question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q40",
+      "question": "Indian Economy easy question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q41",
+      "question": "Indian Economy moderate question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q42",
+      "question": "Indian Economy moderate question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q43",
+      "question": "Indian Economy moderate question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q44",
+      "question": "Indian Economy moderate question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q45",
+      "question": "Indian Economy moderate question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q46",
+      "question": "Indian Economy moderate question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q47",
+      "question": "Indian Economy moderate question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q48",
+      "question": "Indian Economy moderate question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q49",
+      "question": "Indian Economy moderate question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q50",
+      "question": "Indian Economy moderate question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q51",
+      "question": "Indian Economy moderate question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q52",
+      "question": "Indian Economy moderate question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q53",
+      "question": "Indian Economy moderate question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q54",
+      "question": "Indian Economy moderate question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q55",
+      "question": "Indian Economy moderate question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q56",
+      "question": "Indian Economy moderate question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q57",
+      "question": "Indian Economy moderate question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q58",
+      "question": "Indian Economy moderate question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q59",
+      "question": "Indian Economy moderate question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q60",
+      "question": "Indian Economy moderate question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q61",
+      "question": "Indian Economy moderate question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q62",
+      "question": "Indian Economy moderate question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q63",
+      "question": "Indian Economy moderate question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q64",
+      "question": "Indian Economy moderate question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q65",
+      "question": "Indian Economy moderate question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q66",
+      "question": "Indian Economy moderate question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q67",
+      "question": "Indian Economy moderate question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q68",
+      "question": "Indian Economy moderate question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q69",
+      "question": "Indian Economy moderate question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q70",
+      "question": "Indian Economy moderate question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q71",
+      "question": "Indian Economy moderate question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q72",
+      "question": "Indian Economy moderate question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q73",
+      "question": "Indian Economy moderate question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q74",
+      "question": "Indian Economy moderate question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q75",
+      "question": "Indian Economy moderate question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q76",
+      "question": "Indian Economy moderate question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q77",
+      "question": "Indian Economy moderate question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q78",
+      "question": "Indian Economy moderate question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q79",
+      "question": "Indian Economy moderate question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q80",
+      "question": "Indian Economy moderate question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q81",
+      "question": "Indian Economy hard question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q82",
+      "question": "Indian Economy hard question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q83",
+      "question": "Indian Economy hard question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q84",
+      "question": "Indian Economy hard question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q85",
+      "question": "Indian Economy hard question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q86",
+      "question": "Indian Economy hard question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q87",
+      "question": "Indian Economy hard question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q88",
+      "question": "Indian Economy hard question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q89",
+      "question": "Indian Economy hard question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q90",
+      "question": "Indian Economy hard question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q91",
+      "question": "Indian Economy hard question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q92",
+      "question": "Indian Economy hard question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q93",
+      "question": "Indian Economy hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q94",
+      "question": "Indian Economy hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q95",
+      "question": "Indian Economy hard question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q96",
+      "question": "Indian Economy hard question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q97",
+      "question": "Indian Economy hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q98",
+      "question": "Indian Economy hard question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q99",
+      "question": "Indian Economy hard question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "IE-Q100",
+      "question": "Indian Economy hard question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    }
+  ]
+}

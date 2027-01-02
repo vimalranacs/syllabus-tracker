@@ -1,0 +1,2514 @@
+{
+  "mockId": "basic-economics-100",
+  "title": "Basic Economics",
+  "category": "Indian Economy",
+  "description": "100 MCQs on Basic Economics.",
+  "secondsPerQuestion": 51,
+  "tags": [
+    "economy",
+    "basic-economics",
+    "prelims"
+  ],
+  "questions": [
+    {
+      "id": "BE-Q1",
+      "question": "Basic Economics easy question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q2",
+      "question": "Basic Economics easy question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q3",
+      "question": "Basic Economics easy question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q4",
+      "question": "Basic Economics easy question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q5",
+      "question": "Basic Economics easy question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q6",
+      "question": "Basic Economics easy question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q7",
+      "question": "Basic Economics easy question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q8",
+      "question": "Basic Economics easy question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q9",
+      "question": "Basic Economics easy question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q10",
+      "question": "Basic Economics easy question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q11",
+      "question": "Basic Economics easy question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q12",
+      "question": "Basic Economics easy question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q13",
+      "question": "Basic Economics easy question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q14",
+      "question": "Basic Economics easy question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q15",
+      "question": "Basic Economics easy question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q16",
+      "question": "Basic Economics easy question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q17",
+      "question": "Basic Economics easy question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q18",
+      "question": "Basic Economics easy question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q19",
+      "question": "Basic Economics easy question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q20",
+      "question": "Basic Economics easy question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q21",
+      "question": "Basic Economics easy question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q22",
+      "question": "Basic Economics easy question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q23",
+      "question": "Basic Economics easy question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q24",
+      "question": "Basic Economics easy question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q25",
+      "question": "Basic Economics easy question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q26",
+      "question": "Basic Economics easy question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q27",
+      "question": "Basic Economics easy question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q28",
+      "question": "Basic Economics easy question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q29",
+      "question": "Basic Economics easy question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q30",
+      "question": "Basic Economics easy question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q31",
+      "question": "Basic Economics easy question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q32",
+      "question": "Basic Economics easy question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q33",
+      "question": "Basic Economics easy question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q34",
+      "question": "Basic Economics easy question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q35",
+      "question": "Basic Economics easy question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q36",
+      "question": "Basic Economics easy question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q37",
+      "question": "Basic Economics easy question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q38",
+      "question": "Basic Economics easy question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q39",
+      "question": "Basic Economics easy question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q40",
+      "question": "Basic Economics easy question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q41",
+      "question": "Basic Economics moderate question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q42",
+      "question": "Basic Economics moderate question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q43",
+      "question": "Basic Economics moderate question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q44",
+      "question": "Basic Economics moderate question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q45",
+      "question": "Basic Economics moderate question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q46",
+      "question": "Basic Economics moderate question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q47",
+      "question": "Basic Economics moderate question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q48",
+      "question": "Basic Economics moderate question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q49",
+      "question": "Basic Economics moderate question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q50",
+      "question": "Basic Economics moderate question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q51",
+      "question": "Basic Economics moderate question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q52",
+      "question": "Basic Economics moderate question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q53",
+      "question": "Basic Economics moderate question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q54",
+      "question": "Basic Economics moderate question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q55",
+      "question": "Basic Economics moderate question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q56",
+      "question": "Basic Economics moderate question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q57",
+      "question": "Basic Economics moderate question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q58",
+      "question": "Basic Economics moderate question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q59",
+      "question": "Basic Economics moderate question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q60",
+      "question": "Basic Economics moderate question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q61",
+      "question": "Basic Economics moderate question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q62",
+      "question": "Basic Economics moderate question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q63",
+      "question": "Basic Economics moderate question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q64",
+      "question": "Basic Economics moderate question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q65",
+      "question": "Basic Economics moderate question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q66",
+      "question": "Basic Economics moderate question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q67",
+      "question": "Basic Economics moderate question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q68",
+      "question": "Basic Economics moderate question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q69",
+      "question": "Basic Economics moderate question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q70",
+      "question": "Basic Economics moderate question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q71",
+      "question": "Basic Economics moderate question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q72",
+      "question": "Basic Economics moderate question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q73",
+      "question": "Basic Economics moderate question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q74",
+      "question": "Basic Economics moderate question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q75",
+      "question": "Basic Economics moderate question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q76",
+      "question": "Basic Economics moderate question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q77",
+      "question": "Basic Economics moderate question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q78",
+      "question": "Basic Economics moderate question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q79",
+      "question": "Basic Economics moderate question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q80",
+      "question": "Basic Economics moderate question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q81",
+      "question": "Basic Economics hard question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q82",
+      "question": "Basic Economics hard question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q83",
+      "question": "Basic Economics hard question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q84",
+      "question": "Basic Economics hard question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q85",
+      "question": "Basic Economics hard question 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q86",
+      "question": "Basic Economics hard question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q87",
+      "question": "Basic Economics hard question 7",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q88",
+      "question": "Basic Economics hard question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q89",
+      "question": "Basic Economics hard question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q90",
+      "question": "Basic Economics hard question 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q91",
+      "question": "Basic Economics hard question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q92",
+      "question": "Basic Economics hard question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q93",
+      "question": "Basic Economics hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q94",
+      "question": "Basic Economics hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q95",
+      "question": "Basic Economics hard question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q96",
+      "question": "Basic Economics hard question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q97",
+      "question": "Basic Economics hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q98",
+      "question": "Basic Economics hard question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q99",
+      "question": "Basic Economics hard question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "BE-Q100",
+      "question": "Basic Economics hard question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    }
+  ]
+}

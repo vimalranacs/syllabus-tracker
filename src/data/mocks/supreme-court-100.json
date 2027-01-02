@@ -2,7 +2,7 @@
   "mockId": "supreme-court-100",
   "title": "Supreme Court of India",
   "category": "Indian Polity",
-  "description": "100 MCQs (30 easy, 30 moderate, 40 hard) on Supreme Court of India: verified UPPSC RO/ARO PYQs and PYQ-aligned practice questions for the UPPSC Review Officer / Assistant Review Officer exam.",
+  "description": "100 MCQs on the Supreme Court of India.",
   "secondsPerQuestion": 51,
   "tags": [
     "polity",
@@ -11,2605 +11,2504 @@
   ],
   "questions": [
     {
-      "id": "SUPREME-COURT-Q001",
-      "question": "Which of the following pairs of Constitutional Articles and their provisions regarding the Supreme Court of India is NOT correctly matched?",
+      "id": "SC-Q1",
+      "question": "Supreme Court easy question 1",
       "options": [
         {
           "id": "a",
-          "text": "Article 124 — Supreme Court to be a Court of Record"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 131 — Original Jurisdiction of the Supreme Court"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 137 — Review of judgments or orders by the Supreme Court"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 143 — Power of President to consult Supreme Court"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Article 124 deals with the Establishment and Constitution of the Supreme Court. It is Article 129 that declares the Supreme Court to be a Court of Record with power to punish for contempt of itself.",
-      "source": "Articles 124, 129, 131, 137, 143"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q002",
-      "question": "What is the retirement age of a Judge of the Supreme Court of India?",
+      "id": "SC-Q2",
+      "question": "Supreme Court easy question 2",
       "options": [
         {
           "id": "a",
-          "text": "60 years"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "62 years"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "65 years"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "70 years"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "Under Article 124(2) of the Constitution of India, every Judge of the Supreme Court holds office until attaining the age of 65 years.",
-      "source": "Article 124(2)"
-    },
-    {
-      "id": "SUPREME-COURT-Q003",
-      "question": "Who has the constitutional power to increase the number of judges in the Supreme Court of India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The President of India"
-        },
-        {
-          "id": "b",
-          "text": "The Parliament of India"
-        },
-        {
-          "id": "c",
-          "text": "The Chief Justice of India"
-        },
-        {
-          "id": "d",
-          "text": "The Union Law Commission"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "Under Article 124(1), the Parliament of India has the power by law to prescribe a larger number of judges for the Supreme Court. Parliament raised the sanctioned strength to 34 (1 CJI + 33 judges) via the Supreme Court (Number of Judges) Amendment Act, 2019.",
-      "source": "Article 124(1); Supreme Court (Number of Judges) Amendment Act, 2019"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q004",
-      "question": "Which Article of the Indian Constitution empowers the Supreme Court to pass any decree or order necessary for doing 'complete justice' in any cause or matter pending before it?",
+      "id": "SC-Q3",
+      "question": "Supreme Court easy question 3",
       "options": [
         {
           "id": "a",
-          "text": "Article 136"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 141"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 142"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 144"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Article 142(1) grants the Supreme Court extraordinary plenary power to pass such decree or make such order as is necessary for doing 'complete justice' in any cause or matter pending before it, enforceable throughout India.",
-      "source": "Article 142(1)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q005",
-      "question": "On which date was the Supreme Court of India formally inaugurated?",
+      "id": "SC-Q4",
+      "question": "Supreme Court easy question 4",
       "options": [
         {
           "id": "a",
-          "text": "15 August 1947"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "26 November 1949"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "26 January 1950"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "28 January 1950"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Easy",
-      "explanation": "The Supreme Court of India was formally inaugurated on January 28, 1950—two days after the Constitution came into force—succeeding the Federal Court of India established under the Government of India Act, 1935.",
-      "source": "Part V, Chapter IV (Articles 124–147)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q006",
-      "question": "Who is regarded as the ultimate interpreter and Guardian of the Constitution of India?",
+      "id": "SC-Q5",
+      "question": "Supreme Court easy question 5",
       "options": [
         {
           "id": "a",
-          "text": "The President of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Parliament of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Supreme Court of India"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Attorney General of India"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q6",
+      "question": "Supreme Court easy question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "The Supreme Court of India is the final interpreter and Guardian of the Constitution as well as the guarantor of the Fundamental Rights of citizens (under Article 32).",
-      "source": "Articles 32, 131–136, 141"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q007",
-      "question": "Articles 124 to 147 in Part V of the Constitution of India deal with which institution?",
+      "id": "SC-Q7",
+      "question": "Supreme Court easy question 7",
       "options": [
         {
           "id": "a",
-          "text": "Parliament of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Supreme Court of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "High Courts in the States"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Comptroller and Auditor General of India"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Part V, Chapter IV (Articles 124 to 147) deals with the organization, independence, jurisdiction, powers, and procedures of the Supreme Court of India.",
-      "source": "Part V, Chapter IV (Articles 124–147)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q008",
-      "question": "What is the current sanctioned strength of the Supreme Court of India (including the Chief Justice of India) as fixed by the 2019 Amendment Act?",
+      "id": "SC-Q8",
+      "question": "Supreme Court easy question 8",
       "options": [
         {
           "id": "a",
-          "text": "26 judges"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "31 judges"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "34 judges (1 CJI + 33 other judges)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "38 judges"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "The Supreme Court (Number of Judges) Amendment Act, 2019 increased the sanctioned strength from 31 to 34 (1 Chief Justice of India + 33 other judges).",
-      "source": "Article 124(1); Supreme Court (Number of Judges) Amendment Act, 2019"
-    },
-    {
-      "id": "SUPREME-COURT-Q009",
-      "question": "Originally in 1950, the Constitution of India fixed the strength of the Supreme Court at how many judges (including the Chief Justice)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "5 judges"
-        },
-        {
-          "id": "b",
-          "text": "8 judges (1 CJI + 7 other judges)"
-        },
-        {
-          "id": "c",
-          "text": "11 judges"
-        },
-        {
-          "id": "d",
-          "text": "14 judges"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Originally, Article 124(1) fixed the Supreme Court's strength at 8 judges (1 Chief Justice + 7 other judges), leaving Parliament free to increase it by law.",
-      "source": "Article 124(1) (Original Text)"
-    },
-    {
-      "id": "SUPREME-COURT-Q010",
-      "question": "Who was the first Chief Justice of India (CJI)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice M. Patanjali Sastri"
-        },
-        {
-          "id": "b",
-          "text": "Justice Harilal J. Kania"
-        },
-        {
-          "id": "c",
-          "text": "Justice Mehr Chand Mahajan"
-        },
-        {
-          "id": "d",
-          "text": "Justice B.K. Mukherjea"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Justice Harilal J. (H.J.) Kania served as the first Chief Justice of India from January 26, 1950 until his death in November 1951.",
-      "source": "Supreme Court of India History"
-    },
-    {
-      "id": "SUPREME-COURT-Q011",
-      "question": "Who was the first woman to be appointed as a Judge of the Supreme Court of India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice Leila Seth"
-        },
-        {
-          "id": "b",
-          "text": "Justice Anna Chandy"
-        },
-        {
-          "id": "c",
-          "text": "Justice M. Fathima Beevi"
-        },
-        {
-          "id": "d",
-          "text": "Justice Sujata Manohar"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "Justice M. Fathima Beevi became the first woman Judge of the Supreme Court of India in October 1989.",
-      "source": "Supreme Court of India History"
-    },
-    {
-      "id": "SUPREME-COURT-Q012",
-      "question": "Who formally appoints the Chief Justice of India and other Judges of the Supreme Court?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Prime Minister of India"
-        },
-        {
-          "id": "b",
-          "text": "The President of India"
-        },
-        {
-          "id": "c",
-          "text": "The Union Law Minister"
-        },
-        {
-          "id": "d",
-          "text": "The Parliament of India"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Under Article 124(2), every Judge of the Supreme Court is appointed by the President by warrant under his hand and seal (acting on the Collegium's recommendation).",
-      "source": "Article 124(2)"
-    },
-    {
-      "id": "SUPREME-COURT-Q013",
-      "question": "Before entering upon office, a Judge of the Supreme Court makes and subscribes an oath or affirmation before:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Chief Justice of India only"
-        },
-        {
-          "id": "b",
-          "text": "The President of India (or some person appointed in that behalf by the President)"
-        },
-        {
-          "id": "c",
-          "text": "The Speaker of the Lok Sabha"
-        },
-        {
-          "id": "d",
-          "text": "The Prime Minister of India"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Under Article 124(6), an SC Judge takes oath before the President, or some person appointed in that behalf by the President (usually the CJI for puisne judges), in the form set out in the Third Schedule.",
-      "source": "Article 124(6); Third Schedule"
-    },
-    {
-      "id": "SUPREME-COURT-Q014",
-      "question": "To whom does a Judge of the Supreme Court address their letter of resignation?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Chief Justice of India"
-        },
-        {
-          "id": "b",
-          "text": "The President of India"
-        },
-        {
-          "id": "c",
-          "text": "The Prime Minister of India"
-        },
-        {
-          "id": "d",
-          "text": "The Union Law Minister"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Under proviso (a) to Article 124(2), a Judge of the Supreme Court may resign office by writing under their hand addressed to the President.",
-      "source": "Article 124(2), Proviso (a)"
-    },
-    {
-      "id": "SUPREME-COURT-Q015",
-      "question": "The salaries, allowances, and pensions of the Judges of the Supreme Court are charged on:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Contingency Fund of India"
-        },
-        {
-          "id": "b",
-          "text": "The Consolidated Fund of India"
-        },
-        {
-          "id": "c",
-          "text": "The Public Account of India"
-        },
-        {
-          "id": "d",
-          "text": "The Consolidated Fund of the States"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Under Article 112(3)(d)(i) and Article 146(3), the salaries, allowances, and pensions of SC Judges and administrative expenses of the SC are charged on the Consolidated Fund of India (non-votable by Parliament).",
-      "source": "Articles 112(3) & 125"
-    },
-    {
-      "id": "SUPREME-COURT-Q016",
-      "question": "The Supreme Court of India succeeded which colonial-era court established under the Government of India Act, 1935?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Privy Council of Calcutta"
-        },
-        {
-          "id": "b",
-          "text": "Federal Court of India"
-        },
-        {
-          "id": "c",
-          "text": "Sadar Diwani Adalat"
-        },
-        {
-          "id": "d",
-          "text": "Supreme Court of Fort William"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "The Supreme Court of India (1950) succeeded the Federal Court of India (1937), established under the Government of India Act, 1935, and also replaced the British Privy Council as the highest court of appeal.",
-      "source": "GoI Act, 1935; Article 374"
-    },
-    {
-      "id": "SUPREME-COURT-Q017",
-      "question": "Under which Article can a citizen move the Supreme Court directly for the enforcement of Fundamental Rights?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 13"
-        },
-        {
-          "id": "b",
-          "text": "Article 32"
-        },
-        {
-          "id": "c",
-          "text": "Article 131"
-        },
-        {
-          "id": "d",
-          "text": "Article 226"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Article 32 (Right to Constitutional Remedies, called the 'heart and soul of the Constitution' by Dr. B.R. Ambedkar) empowers citizens to move the Supreme Court directly for writs enforcing Fundamental Rights.",
-      "source": "Article 32"
-    },
-    {
-      "id": "SUPREME-COURT-Q018",
-      "question": "Which of the following is NOT one of the five prerogative writs listed under Article 32 of the Indian Constitution?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Habeas Corpus"
-        },
-        {
-          "id": "b",
-          "text": "Mandamus"
-        },
-        {
-          "id": "c",
-          "text": "Certiorari"
-        },
-        {
-          "id": "d",
-          "text": "Subpoena"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Easy",
-      "explanation": "The five constitutional writs under Articles 32 and 226 are Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo Warranto. 'Subpoena' is an ordinary court summons to produce a witness/document, not a constitutional writ.",
-      "source": "Article 32(2)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q019",
-      "question": "Under Article 71 of the Constitution, all doubts and disputes arising out of or in connection with the election of a President or Vice-President are inquired into and decided exclusively by:",
+      "id": "SC-Q9",
+      "question": "Supreme Court easy question 9",
       "options": [
         {
           "id": "a",
-          "text": "The Election Commission of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Supreme Court of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Delhi High Court"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "A Joint Parliamentary Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Article 71(1) vests exclusive and final jurisdiction over disputes relating to the election of the President and Vice-President in the Supreme Court of India.",
-      "source": "Article 71(1)"
-    },
-    {
-      "id": "SUPREME-COURT-Q020",
-      "question": "Under which Article can the President appoint a Judge of the Supreme Court as an Acting Chief Justice of India when the office of CJI is vacant or the CJI is unable to perform duties?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 125"
-        },
-        {
-          "id": "b",
-          "text": "Article 126"
-        },
-        {
-          "id": "c",
-          "text": "Article 127"
-        },
-        {
-          "id": "d",
-          "text": "Article 128"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Article 126 empowers the President to appoint any Judge of the Supreme Court as Acting Chief Justice of India during a vacancy or temporary inability of the CJI.",
-      "source": "Article 126"
-    },
-    {
-      "id": "SUPREME-COURT-Q021",
-      "question": "Unlike the United States (which has a dual system of federal and state courts), the Indian Constitution has established:",
-      "options": [
-        {
-          "id": "a",
-          "text": "A dual judiciary with separate Union and State Supreme Courts"
-        },
-        {
-          "id": "b",
-          "text": "A single integrated judicial system with the Supreme Court at the apex, High Courts below it, and subordinate courts underneath"
-        },
-        {
-          "id": "c",
-          "text": "Three separate Supreme Courts for civil, criminal, and constitutional law"
-        },
-        {
-          "id": "d",
-          "text": "No subordinate courts below High Courts"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "India has a single integrated judicial system (adopted from the GoI Act, 1935) where the same hierarchy of courts enforces both Central and State laws, with the Supreme Court at the top.",
-      "source": "Part V & Part VI of the Constitution"
-    },
-    {
-      "id": "SUPREME-COURT-Q022",
-      "question": "As a 'Court of Record' under Article 129, the Supreme Court possesses which two essential powers?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Power to dissolve Parliament and power to pass ordinances"
-        },
-        {
-          "id": "b",
-          "text": "Its judgments/proceedings are recorded for perpetual memory and testimony, AND it has the power to punish for contempt of itself"
-        },
-        {
-          "id": "c",
-          "text": "Power to appoint State Governors and conduct elections"
-        },
-        {
-          "id": "d",
-          "text": "Power to levy income tax and audit Union accounts"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "A Court of Record under Article 129 has (1) evidentiary perpetual record of its judgments/acts, and (2) power to punish for contempt of itself (and as held in 1991, contempt of High Courts and subordinate courts too).",
-      "source": "Article 129; Contempt of Courts Act, 1971"
-    },
-    {
-      "id": "SUPREME-COURT-Q023",
-      "question": "Which Article states that 'The law declared by the Supreme Court shall be binding on all courts within the territory of India'?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 136"
-        },
-        {
-          "id": "b",
-          "text": "Article 137"
-        },
-        {
-          "id": "c",
-          "text": "Article 141"
-        },
-        {
-          "id": "d",
-          "text": "Article 144"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "Article 141 establishes the doctrine of binding precedent (stare decisis) across India: every law declared by the Supreme Court binds all lower courts.",
-      "source": "Article 141"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q024",
-      "question": "Which Article of the Constitution directs that 'All authorities, civil and judicial, in the territory of India shall act in aid of the Supreme Court'?",
+      "id": "SC-Q10",
+      "question": "Supreme Court easy question 10",
       "options": [
         {
           "id": "a",
-          "text": "Article 140"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 141"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 142"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 144"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q11",
+      "question": "Supreme Court easy question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q12",
+      "question": "Supreme Court easy question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Article 144 mandates all civil and judicial authorities throughout India to act in aid of the Supreme Court to ensure effective enforcement of its orders.",
-      "source": "Article 144"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q025",
-      "question": "Under Article 125(2), the salaries, allowances, and privileges of Supreme Court Judges cannot be varied to their disadvantage after appointment EXCEPT during:",
+      "id": "SC-Q13",
+      "question": "Supreme Court easy question 13",
       "options": [
         {
           "id": "a",
-          "text": "A National Emergency (Article 352)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "President's Rule in a State (Article 356)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "A Financial Emergency (Article 360)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Dissolution of the Lok Sabha"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q14",
+      "question": "Supreme Court easy question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q15",
+      "question": "Supreme Court easy question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "To protect judicial independence, SC judges' salaries/allowances cannot be reduced to their disadvantage except during a Financial Emergency under Article 360(4)(b).",
-      "source": "Articles 125(2) & 360(4)(b)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q026",
-      "question": "Which of the following qualifications exists for appointment as a Judge of the Supreme Court (Article 124(3)), but does NOT exist for appointment as a Judge of a High Court (Article 217(2))?",
+      "id": "SC-Q16",
+      "question": "Supreme Court easy question 16",
       "options": [
         {
           "id": "a",
-          "text": "Citizen of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "10 years as an Advocate of a High Court"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Being a 'distinguished jurist' in the opinion of the President"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Minimum age of 35 years"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q17",
+      "question": "Supreme Court easy question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q18",
+      "question": "Supreme Court easy question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "The 'distinguished jurist' qualification under Article 124(3)(c) is unique to the Supreme Court; High Court qualifications under Article 217(2) include 10 years of judicial office or 10 years as HC advocate, NOT 'distinguished jurist'. (Notably, no one has yet been appointed to SC under this category.)",
-      "source": "Article 124(3) vs Article 217(2)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q027",
-      "question": "Under Article 348(1) of the Constitution, until Parliament by law otherwise provides, all proceedings in the Supreme Court of India shall be in:",
+      "id": "SC-Q19",
+      "question": "Supreme Court easy question 19",
       "options": [
         {
           "id": "a",
-          "text": "Hindi only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "English only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Both Hindi and English equally"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Any language in the Eighth Schedule"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q20",
+      "question": "Supreme Court easy question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q21",
+      "question": "Supreme Court easy question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q22",
+      "question": "Supreme Court easy question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "Article 348(1)(a) mandates that all proceedings in the Supreme Court and in every High Court shall be in the English language until Parliament by law provides otherwise (while Governors may authorize Hindi/regional language in HCs with Presidential consent under Art 348(2), no such exception exists for SC).",
-      "source": "Article 348(1)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q028",
-      "question": "Under Article 124(4), a Judge of the Supreme Court can be removed from office by the President after a parliamentary address ONLY on which constitutional grounds?",
+      "id": "SC-Q23",
+      "question": "Supreme Court easy question 23",
       "options": [
         {
           "id": "a",
-          "text": "Violation of the Constitution"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Proved misbehaviour or incapacity"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Loss of confidence of the Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Political disagreement with the Union Cabinet"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q24",
+      "question": "Supreme Court easy question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q25",
+      "question": "Supreme Court easy question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q26",
+      "question": "Supreme Court easy question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "Article 124(4) limits the grounds for removal of an SC (and HC) judge strictly to 'proved misbehaviour or incapacity'.",
-      "source": "Article 124(4)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q029",
-      "question": "Who is empowered under Article 138 of the Constitution to enlarge the jurisdiction and powers of the Supreme Court with respect to any matter in the Union List?",
+      "id": "SC-Q27",
+      "question": "Supreme Court easy question 27",
       "options": [
         {
           "id": "a",
-          "text": "The President by executive order"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Parliament by law"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Chief Justice of India by Supreme Court Rules"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Union Cabinet by resolution"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q28",
+      "question": "Supreme Court easy question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q29",
+      "question": "Supreme Court easy question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q30",
+      "question": "Supreme Court easy question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q31",
+      "question": "Supreme Court easy question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q32",
+      "question": "Supreme Court easy question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q33",
+      "question": "Supreme Court easy question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q34",
+      "question": "Supreme Court easy question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "Under Article 138(1), Parliament may by law confer further jurisdiction and powers on the Supreme Court with respect to any of the matters in the Union List (note: Parliament can enlarge, NEVER curtail, the SC's constitutional jurisdiction).",
-      "source": "Article 138"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q030",
-      "question": "Under Article 146 of the Constitution, who appoints the officers and servants of the Supreme Court to ensure administrative independence from the Executive?",
+      "id": "SC-Q35",
+      "question": "Supreme Court easy question 35",
       "options": [
         {
           "id": "a",
-          "text": "Union Public Service Commission (UPSC)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Chief Justice of India (or such other Judge/officer of the Court as the CJI may direct)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Union Ministry of Law and Justice"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Prime Minister"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q36",
+      "question": "Supreme Court easy question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q37",
+      "question": "Supreme Court easy question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q38",
+      "question": "Supreme Court easy question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "Article 146(1) vests the appointment of Supreme Court officers and servants in the Chief Justice of India (or a directed Judge/officer), keeping the Court's administration free from executive interference.",
-      "source": "Article 146(1)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q031",
-      "question": "Under Article 127 of the Constitution of India, who appoints an 'Ad hoc Judge' to the Supreme Court when there is a lack of quorum of permanent judges?",
+      "id": "SC-Q39",
+      "question": "Supreme Court easy question 39",
       "options": [
         {
           "id": "a",
-          "text": "The President of India, on the advice of the Prime Minister"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Chief Justice of India, with the previous consent of the President and after consultation with the Chief Justice of the concerned High Court"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Parliament of India, by a simple majority resolution"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Union Law Minister, in consultation with the Collegium"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q40",
+      "question": "Supreme Court easy question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q41",
+      "question": "Supreme Court moderate question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Under Article 127, the Chief Justice of India can appoint a judge of a High Court (duly qualified for appointment as an SC judge) as an ad hoc judge of the Supreme Court for a temporary period, ONLY after consultation with the Chief Justice of the concerned High Court and with the previous consent of the President.",
-      "source": "Article 127"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q032",
-      "question": "Which of the following is NOT a constitutional qualification for appointment as a Judge of the Supreme Court of India under Article 124(3)?",
+      "id": "SC-Q42",
+      "question": "Supreme Court moderate question 2",
       "options": [
         {
           "id": "a",
-          "text": "Must be a citizen of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Must have been a Judge of a High Court for at least 5 years"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Must have been an advocate of a High Court for at least 10 years"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Must have attained the minimum age of 45 years"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q43",
+      "question": "Supreme Court moderate question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q44",
+      "question": "Supreme Court moderate question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "The Constitution prescribes NO minimum age for appointment as a Judge of the Supreme Court. Under Article 124(3), a candidate must be an Indian citizen and either: (a) HC judge for 5 years, (b) HC advocate for 10 years, or (c) a distinguished jurist in the opinion of the President.",
-      "source": "Article 124(3)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q033",
-      "question": "Under Article 145(3) of the Constitution, what is the minimum number of Supreme Court judges required to sit for deciding any case involving a substantial question of law as to the interpretation of the Constitution?",
+      "id": "SC-Q45",
+      "question": "Supreme Court moderate question 5",
       "options": [
         {
           "id": "a",
-          "text": "Three judges"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Five judges"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Seven judges"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Nine judges"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 145(3) mandates a minimum of five judges (a Constitution Bench) to decide any case involving a substantial question of law as to the interpretation of the Constitution or to hear any reference under Article 143.",
-      "source": "Article 145(3)"
-    },
-    {
-      "id": "SUPREME-COURT-Q034",
-      "question": "Under Article 130, the Supreme Court sits in Delhi, or in such other place or places as may be appointed by:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Parliament by law"
-        },
-        {
-          "id": "b",
-          "text": "The Chief Justice of India, with the approval of the President"
-        },
-        {
-          "id": "c",
-          "text": "The President of India, on the recommendation of the Union Cabinet"
-        },
-        {
-          "id": "d",
-          "text": "The Chief Justice of India alone"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 130 declares Delhi as the seat of the Supreme Court, but authorizes the Chief Justice of India to appoint other place or places as the seat of the Supreme Court with the approval of the President. This provision is optional, not compulsory.",
-      "source": "Article 130"
-    },
-    {
-      "id": "SUPREME-COURT-Q035",
-      "question": "Which of the following disputes does NOT fall under the Original Exclusive Jurisdiction of the Supreme Court under Article 131?",
-      "options": [
-        {
-          "id": "a",
-          "text": "A dispute between the Government of India and one or more States"
-        },
-        {
-          "id": "b",
-          "text": "A dispute between two or more States"
-        },
-        {
-          "id": "c",
-          "text": "An inter-state river water dispute"
-        },
-        {
-          "id": "d",
-          "text": "A dispute between the Government of India and any State on one side and one or more other States on the other"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Inter-state river water disputes are excluded from the Supreme Court's original jurisdiction under Article 131 by virtue of Article 262 and the Inter-State River Water Disputes Act, 1956 (adjudicated by specialized tribunals).",
-      "source": "Articles 131 & 262"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q036",
-      "question": "Under Article 124(7) of the Indian Constitution, a retired Judge of the Supreme Court is prohibited from pleading or acting in:",
+      "id": "SC-Q46",
+      "question": "Supreme Court moderate question 6",
       "options": [
         {
           "id": "a",
-          "text": "Only the Supreme Court of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Any High Court only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Any court or before any authority within the territory of India"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Subordinate courts only, while allowed in the Supreme Court"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Moderate",
-      "explanation": "Article 124(7) completely bars a retired Supreme Court judge from pleading or acting in ANY court or before ANY authority within the territory of India, to ensure judicial independence and prevent fear or favour.",
-      "source": "Article 124(7)"
-    },
-    {
-      "id": "SUPREME-COURT-Q037",
-      "question": "As laid down in the Third Judges Case (1998), what is the exact composition of the Supreme Court Collegium for recommending appointments of (i) Supreme Court Judges and (ii) High Court Judges, respectively?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(i) CJI + 2 senior-most SC Judges; (ii) CJI + 4 senior-most SC Judges"
-        },
-        {
-          "id": "b",
-          "text": "(i) CJI + 4 senior-most SC Judges; (ii) CJI + 2 senior-most SC Judges"
-        },
-        {
-          "id": "c",
-          "text": "CJI + 4 senior-most SC Judges for both"
-        },
-        {
-          "id": "d",
-          "text": "CJI + Union Law Minister + 3 senior-most SC Judges"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "In the Third Judges Case (1998), the SC ruled that for appointing SC judges (and transferring HC judges), the Collegium is CJI + 4 senior-most SC judges; for appointing HC judges, the SC Collegium is CJI + 2 senior-most SC judges.",
-      "source": "Third Judges Case (In re Presidential Reference, 1998)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q038",
-      "question": "In which landmark case did the Supreme Court rule that the senior-most Judge of the Supreme Court alone should be appointed to the office of Chief Justice of India (ending executive supersessions like those of 1973 and 1977)?",
+      "id": "SC-Q47",
+      "question": "Supreme Court moderate question 7",
       "options": [
         {
           "id": "a",
-          "text": "First Judges Case (1981)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Second Judges Case (1993)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Kesavananda Bharati Case (1973)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Maneka Gandhi Case (1978)"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "In the Second Judges Case (Supreme Court Advocates-on-Record Association v. Union of India, 1993), the SC ruled that the senior-most Judge of the Supreme Court should be appointed CJI, curtailing executive discretion after the 1973 (A.N. Ray) and 1977 (M.U. Beg) supersessions.",
-      "source": "Second Judges Case (1993)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q039",
-      "question": "In 1973, immediately after the Kesavananda Bharati judgment, who was appointed Chief Justice of India by superseding three senior-most judges (Justices Shelat, Hegde, and Grover)?",
+      "id": "SC-Q48",
+      "question": "Supreme Court moderate question 8",
       "options": [
         {
           "id": "a",
-          "text": "Justice M.U. Beg"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Justice A.N. Ray"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Justice Y.V. Chandrachud"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Justice P.N. Bhagwati"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In April 1973, Justice A.N. Ray was appointed CJI superseding three senior judges who had ruled in the majority in Kesavananda Bharati. A second supersession occurred in 1977 when Justice M.U. Beg superseded Justice H.R. Khanna.",
-      "source": "Constitutional History of India (1973)"
-    },
-    {
-      "id": "SUPREME-COURT-Q040",
-      "question": "In October 2015 (Fourth Judges Case), a five-judge Constitution Bench of the Supreme Court struck down which Constitutional Amendment Act and accompanying statute as unconstitutional for violating judicial independence?",
-      "options": [
-        {
-          "id": "a",
-          "text": "97th Amendment Act & Cooperative Societies Act"
-        },
-        {
-          "id": "b",
-          "text": "99th Constitutional Amendment Act, 2014 & the National Judicial Appointments Commission (NJAC) Act, 2014"
-        },
-        {
-          "id": "c",
-          "text": "100th Constitutional Amendment Act, 2015"
-        },
-        {
-          "id": "d",
-          "text": "101st Constitutional Amendment Act, 2016"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "By a 4:1 majority (Justice J. Chelameswar dissenting), the SC struck down the 99th Amendment (Articles 124A–124C) and NJAC Act, 2014, restoring the Collegium system.",
-      "source": "Fourth Judges Case (2015); 99th Amendment (struck down)"
-    },
-    {
-      "id": "SUPREME-COURT-Q041",
-      "question": "Under Article 128, who can request a retired Judge of the Supreme Court (or a retired High Court Judge duly qualified for SC) to sit and act as a Judge of the Supreme Court for a temporary period?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The President of India alone"
-        },
-        {
-          "id": "b",
-          "text": "The Chief Justice of India, with the previous consent of the President and of the retired Judge concerned"
-        },
-        {
-          "id": "c",
-          "text": "The Parliament by special majority"
-        },
-        {
-          "id": "d",
-          "text": "The Union Law Minister"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 128 empowers the CJI to request a retired SC Judge (or qualified retired HC Judge) to sit and act as an SC Judge, ONLY with the previous consent of BOTH the President and the person requested.",
-      "source": "Article 128"
-    },
-    {
-      "id": "SUPREME-COURT-Q042",
-      "question": "Which Article of the Constitution governs the Supreme Court's Appellate Jurisdiction specifically in CRIMINAL matters?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 132"
-        },
-        {
-          "id": "b",
-          "text": "Article 133"
-        },
-        {
-          "id": "c",
-          "text": "Article 134"
-        },
-        {
-          "id": "d",
-          "text": "Article 136"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Moderate",
-      "explanation": "Article 132 covers Constitutional appeals, Article 133 covers Civil appeals, Article 134 covers Criminal appeals, and Article 134A (added by 44th Amendment) deals with Certificate for Appeal to the Supreme Court.",
-      "source": "Articles 132, 133, 134, 134A"
-    },
-    {
-      "id": "SUPREME-COURT-Q043",
-      "question": "The extraordinary judicial remedy of a 'Curative Petition'—filed even after a Review Petition under Article 137 is dismissed, to prevent gross miscarriage of justice—was evolved by the Supreme Court in which landmark 2002 case?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Kesavananda Bharati v. State of Kerala (1973)"
-        },
-        {
-          "id": "b",
-          "text": "Rupa Ashok Hurra v. Ashok Hurra (2002)"
-        },
-        {
-          "id": "c",
-          "text": "I.R. Coelho v. State of Tamil Nadu (2007)"
-        },
-        {
-          "id": "d",
-          "text": "Shreya Singhal v. Union of India (2015)"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In Rupa Ashok Hurra v. Ashok Hurra (2002), a 5-judge Constitution Bench invented the 'Curative Petition' (grounded in Article 142 and inherent powers) to cure rare gross miscarriages of justice or violations of natural justice/bias even after dismissal of an Article 137 Review Petition.",
-      "source": "Articles 137 & 142; Rupa Ashok Hurra (2002)"
-    },
-    {
-      "id": "SUPREME-COURT-Q044",
-      "question": "Who was the first Supreme Court Judge against whom a removal motion was debated and voted upon in the Lok Sabha (in 1993, though it failed as the Congress party abstained)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice Soumitra Sen"
-        },
-        {
-          "id": "b",
-          "text": "Justice V. Ramaswami"
-        },
-        {
-          "id": "c",
-          "text": "Justice P.D. Dinakaran"
-        },
-        {
-          "id": "d",
-          "text": "Justice Dipak Misra"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Justice V. Ramaswami (1991–1993) was the first Supreme Court Judge to face a parliamentary removal motion. Although the inquiry committee found him guilty of misbehaviour, the motion failed in the Lok Sabha in May 1993 due to abstentions.",
-      "source": "Article 124(4); Judges Enquiry Act, 1968"
-    },
-    {
-      "id": "SUPREME-COURT-Q045",
-      "question": "Under Article 124(4), an address by each House of Parliament for the removal of a Supreme Court Judge must be supported by:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Simple majority of members present and voting"
-        },
-        {
-          "id": "b",
-          "text": "A majority of the total membership of that House AND a majority of not less than two-thirds of the members of that House present and voting (in the SAME session)"
-        },
-        {
-          "id": "c",
-          "text": "Two-thirds of the total membership of each House"
-        },
-        {
-          "id": "d",
-          "text": "Special majority plus ratification by half the States"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 124(4) requires a special majority (majority of total membership + 2/3rd of members present and voting) passed by BOTH Houses in the SAME session.",
-      "source": "Article 124(4)"
-    },
-    {
-      "id": "SUPREME-COURT-Q046",
-      "question": "Who holds the record as the longest-serving Chief Justice of India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice P.N. Bhagwati"
-        },
-        {
-          "id": "b",
-          "text": "Justice Y.V. Chandrachud"
-        },
-        {
-          "id": "c",
-          "text": "Justice D.Y. Chandrachud"
-        },
-        {
-          "id": "d",
-          "text": "Justice K.G. Balakrishnan"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Justice Y.V. Chandrachud served as the 16th Chief Justice of India for over 7 years (February 1978 – July 1985), the longest tenure in SC history.",
-      "source": "Supreme Court of India History"
-    },
-    {
-      "id": "SUPREME-COURT-Q047",
-      "question": "Who holds the record as the shortest-serving Chief Justice of India (serving for only 17 days in 1991)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice K. Subba Rao"
-        },
-        {
-          "id": "b",
-          "text": "Justice Kamal Narain Singh"
-        },
-        {
-          "id": "c",
-          "text": "Justice S. Rajendra Babu"
-        },
-        {
-          "id": "d",
-          "text": "Justice G.B. Pattanaik"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Justice Kamal Narain (K.N.) Singh served as the 22nd Chief Justice of India for only 17 days (November 25 – December 12, 1991).",
-      "source": "Supreme Court of India History"
-    },
-    {
-      "id": "SUPREME-COURT-Q048",
-      "question": "Article 139A, which empowers the Supreme Court to withdraw cases involving the same or substantially the same questions of law pending before the SC and High Courts (or transfer cases from one HC to another), was inserted by which Amendment?",
-      "options": [
-        {
-          "id": "a",
-          "text": "24th Amendment Act, 1971"
-        },
-        {
-          "id": "b",
-          "text": "42nd Amendment Act, 1976"
-        },
-        {
-          "id": "c",
-          "text": "44th Amendment Act, 1978"
-        },
-        {
-          "id": "d",
-          "text": "52nd Amendment Act, 1985"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 139A was originally inserted by the 42nd Constitutional Amendment Act, 1976 (and slightly modified by the 44th Amendment, 1978 to allow transfer on party application or SC's own motion).",
-      "source": "Article 139A; 42nd Amendment Act, 1976"
-    },
-    {
-      "id": "SUPREME-COURT-Q049",
-      "question": "Article 134A, providing for a High Court's 'Certificate for Appeal to the Supreme Court' immediately after delivering a judgment (on its own motion or oral application), was inserted by which Constitutional Amendment?",
-      "options": [
-        {
-          "id": "a",
-          "text": "42nd Amendment Act, 1976"
-        },
-        {
-          "id": "b",
-          "text": "43rd Amendment Act, 1977"
-        },
-        {
-          "id": "c",
-          "text": "44th Amendment Act, 1978"
-        },
-        {
-          "id": "d",
-          "text": "86th Amendment Act, 2002"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Moderate",
-      "explanation": "Article 134A was inserted by the 44th Constitutional Amendment Act, 1978 to avoid procedural delays in obtaining a High Court certificate under Articles 132, 133, or 134.",
-      "source": "Article 134A; 44th Amendment Act, 1978"
-    },
-    {
-      "id": "SUPREME-COURT-Q050",
-      "question": "Can a private citizen file a suit directly against the Government of India or a State Government under Article 131 (Original Exclusive Jurisdiction) of the Supreme Court?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, for any contract dispute above Rs. 1 crore"
-        },
-        {
-          "id": "b",
-          "text": "No, a suit brought by a private citizen against the Centre or a State CANNOT be entertained under Article 131"
-        },
-        {
-          "id": "c",
-          "text": "Yes, only if the citizen is an MP"
-        },
-        {
-          "id": "d",
-          "text": "Yes, with the permission of the Attorney General"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 131 is strictly limited to federal disputes between constitutional units (Centre vs State(s), or State vs State) involving a question of law or fact on which the existence/extent of a legal right depends—private citizens are excluded (citizens use Article 32 for Fundamental Rights).",
-      "source": "Article 131"
-    },
-    {
-      "id": "SUPREME-COURT-Q051",
-      "question": "Under Article 143(1), the Supreme Court has discretion to decline answering a Presidential Reference. In which famous 1994 case did the Supreme Court refuse to answer a Presidential Reference asking whether a temple existed at the disputed Ayodhya site?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Berubari Union Case (1960)"
-        },
-        {
-          "id": "b",
-          "text": "In re Cauvery Water Disputes Tribunal (1992)"
-        },
-        {
-          "id": "c",
-          "text": "M. Ismail Faruqui v. Union of India (1994)"
-        },
-        {
-          "id": "d",
-          "text": "In re Kerala Education Bill (1958)"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Moderate",
-      "explanation": "In M. Ismail Faruqui v. Union of India (1994), the Supreme Court respectfully declined to answer the Presidential Reference under Article 143(1) on the historical/factual question regarding the Ayodhya site, holding it was superfluous and favoured one community.",
-      "source": "Article 143(1); M. Ismail Faruqui (1994)"
-    },
-    {
-      "id": "SUPREME-COURT-Q052",
-      "question": "Under Article 134(1), an appeal lies as of right to the Supreme Court from a High Court in a criminal proceeding when the High Court has on appeal reversed an order of acquittal of an accused person and sentenced them to:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Imprisonment for 2 years or more"
-        },
-        {
-          "id": "b",
-          "text": "Death (or imprisonment for life / 10+ years under the 1970 Enlargement Act)"
-        },
-        {
-          "id": "c",
-          "text": "Fine of Rs. 10,000 or more"
-        },
-        {
-          "id": "d",
-          "text": "Any conviction whatsoever"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Under Article 134(1)(a), an appeal lies as of right when an HC reverses an acquittal and sentences the accused to death (Parliament enlarged this via the Supreme Court (Enlargement of Criminal Appellate Jurisdiction) Act, 1970 to include life imprisonment or imprisonment of 10+ years).",
-      "source": "Article 134(1); SC Enlargement Act, 1970"
-    },
-    {
-      "id": "SUPREME-COURT-Q053",
-      "question": "Under Article 137, the Supreme Court has power to review its own judgment or order. On what narrow grounds is a Review Petition normally entertained?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Complete re-hearing of the entire case on merits as a second appeal"
-        },
-        {
-          "id": "b",
-          "text": "Discovery of new and important evidence not available earlier despite due diligence, or an error apparent on the face of the record"
-        },
-        {
-          "id": "c",
-          "text": "Change in the ruling political party at the Centre"
-        },
-        {
-          "id": "d",
-          "text": "Public protests against the judgment"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "A Review Petition under Article 137 (filed within 30 days) is NOT an appeal in disguise; it is entertained only for an error apparent on the face of the record, discovery of new crucial evidence, or other sufficient analogous reasons.",
-      "source": "Article 137; Order XLVII, Supreme Court Rules"
-    },
-    {
-      "id": "SUPREME-COURT-Q054",
-      "question": "Which of the following constitutional provisions does NOT directly safeguard the independence of the Supreme Court?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Security of tenure and difficult removal procedure (Article 124(4))"
-        },
-        {
-          "id": "b",
-          "text": "Salaries and expenses charged on the Consolidated Fund of India (Articles 125 & 146)"
-        },
-        {
-          "id": "c",
-          "text": "Ban on post-retirement practice in any court/authority in India (Article 124(7))"
-        },
-        {
-          "id": "d",
-          "text": "Judges hold office during the pleasure of the President"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "Supreme Court Judges do NOT hold office during the 'pleasure of the President'—unlike Governors or Ministers, they enjoy full security of tenure and can be removed only through the rigorous Article 124(4) parliamentary process.",
-      "source": "Articles 124, 125, 129, 146"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q055",
-      "question": "In November 2019 (CPIO, Supreme Court of India v. Subhash Chandra Agarwal), a 5-judge Constitution Bench of the Supreme Court ruled that the office of the Chief Justice of India:",
+      "id": "SC-Q49",
+      "question": "Supreme Court moderate question 9",
       "options": [
         {
           "id": "a",
-          "text": "Is completely exempt from the Right to Information (RTI) Act, 2005"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Is a 'public authority' under the Right to Information (RTI) Act, 2005, subject to public interest and judicial independence/privacy safeguards"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Can be audited only by the Prime Minister's Office"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Must publish all Collegium deliberations verbatim before appointments"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In 2019, a 5-judge Constitution Bench upheld the Delhi High Court ruling that the office of the CJI is a 'public authority' under Section 2(h) of the RTI Act, 2005, while balancing transparency with privacy and judicial independence.",
-      "source": "CPIO, SC v. Subhash Chandra Agarwal (2019)"
-    },
-    {
-      "id": "SUPREME-COURT-Q056",
-      "question": "In Supreme Court practice, what does the phrase 'Master of the Roster' refer to?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The President's power to fix the Supreme Court's vacation calendar"
-        },
-        {
-          "id": "b",
-          "text": "The exclusive administrative prerogative of the Chief Justice of India to constitute benches and allocate cases to specific judges/benches"
-        },
-        {
-          "id": "c",
-          "text": "The Parliament's power to schedule Constitution Bench hearings"
-        },
-        {
-          "id": "d",
-          "text": "The Attorney General's authority to choose which judge hears government cases"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "As reaffirmed by the SC in Shanti Bhushan v. Supreme Court of India (2018), the Chief Justice of India is the 'Master of the Roster'—the sole authority to constitute benches and allocate cases.",
-      "source": "Shanti Bhushan v. Supreme Court of India (2018)"
-    },
-    {
-      "id": "SUPREME-COURT-Q057",
-      "question": "Under Article 140 of the Constitution, who may by law confer 'supplemental/ancillary powers' on the Supreme Court to enable it to exercise its jurisdiction more effectively?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The President"
-        },
-        {
-          "id": "b",
-          "text": "The Parliament"
-        },
-        {
-          "id": "c",
-          "text": "The Chief Justice of India"
-        },
-        {
-          "id": "d",
-          "text": "The Law Commission of India"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 140 empowers Parliament by law to confer supplemental powers on the Supreme Court (not inconsistent with any constitutional provision) to help it exercise its jurisdiction more effectively.",
-      "source": "Article 140"
-    },
-    {
-      "id": "SUPREME-COURT-Q058",
-      "question": "Which Constitutional Amendment Act amended Article 312 to explicitly include the creation of an 'All-India Judicial Service' (AIJS) for posts not inferior to District Judge?",
-      "options": [
-        {
-          "id": "a",
-          "text": "24th Amendment Act, 1971"
-        },
-        {
-          "id": "b",
-          "text": "42nd Amendment Act, 1976"
-        },
-        {
-          "id": "c",
-          "text": "44th Amendment Act, 1978"
-        },
-        {
-          "id": "d",
-          "text": "99th Amendment Act, 2014"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The 42nd Constitutional Amendment Act, 1976 amended Article 312(1) to explicitly permit Parliament (following a Rajya Sabha 2/3rd resolution) to create an All-India Judicial Service (not including any post inferior to District Judge).",
-      "source": "Article 312(1) & 312(3); 42nd Amendment Act, 1976"
-    },
-    {
-      "id": "SUPREME-COURT-Q059",
-      "question": "In Delhi Judicial Service Association v. State of Gujarat (1991), what did the Supreme Court clarify regarding its contempt power under Article 129?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The SC can punish only for contempt of itself, never of High Courts or subordinate courts."
-        },
-        {
-          "id": "b",
-          "text": "As the apex Court of Record, the SC has power to punish not only for contempt of itself, but also for contempt of High Courts, subordinate courts, and tribunals across India."
-        },
-        {
-          "id": "c",
-          "text": "Only Parliament can punish for contempt of court."
-        },
-        {
-          "id": "d",
-          "text": "Contempt power under Article 129 was abolished by the 44th Amendment."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In 1991, the SC clarified that under Article 129 read with Articles 142 and 215, it possesses power to punish contempt of itself as well as all High Courts, subordinate courts, and tribunals in India.",
-      "source": "Article 129; Delhi Judicial Service Association (1991)"
-    },
-    {
-      "id": "SUPREME-COURT-Q060",
-      "question": "Under Article 145(1) of the Constitution, the Supreme Court may make rules for regulating generally the practice and procedure of the Court, subject to any law made by Parliament and with the approval of:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Prime Minister"
-        },
-        {
-          "id": "b",
-          "text": "The President of India"
-        },
-        {
-          "id": "c",
-          "text": "The Speaker of the Lok Sabha"
-        },
-        {
-          "id": "d",
-          "text": "The Attorney General of India"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Article 145(1) empowers the Supreme Court to frame its own Rules of practice and procedure, subject to Parliamentary law and with the approval of the President.",
-      "source": "Article 145(1)"
-    },
-    {
-      "id": "SUPREME-COURT-Q061",
-      "question": "Consider the following statements regarding the removal of a Judge of the Supreme Court of India:\n1. The Constitution explicitly uses the term 'impeachment' in Article 124(4) for the removal of a Supreme Court Judge.\n2. A removal motion must be signed by at least 100 members in the Lok Sabha or 50 members in the Rajya Sabha.\n3. The only constitutional grounds for removal are 'proved misbehaviour or incapacity'.\n4. No Supreme Court judge has been removed by Parliament so far.\nWhich of the statements given above are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1, 2 and 3 only"
-        },
-        {
-          "id": "b",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "c",
-          "text": "1 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Statements 2, 3, and 4 are correct. Statement 1 is a classic trap: the Constitution does NOT use the word 'impeachment' for Supreme Court judges (it uses 'impeachment' only for the President under Article 61); Article 124(4) simply refers to 'removal'.",
-      "source": "Article 124(4); Judges Enquiry Act, 1968"
-    },
-    {
-      "id": "SUPREME-COURT-Q062",
-      "question": "With reference to the Advisory Jurisdiction of the Supreme Court under Article 143, consider the following statements:\n1. On a question of law or fact of public importance (Article 143(1)), the Supreme Court MAY tender or refuse to tender its opinion to the President.\n2. On a dispute arising out of any pre-constitutional treaty, agreement, or covenant (Article 143(2)), the Supreme Court MUST tender its opinion to the President.\n3. The opinion tendered under Article 143(2) is legally binding on the President.\nWhich of the statements given above is/are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 only"
-        },
-        {
-          "id": "b",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "c",
-          "text": "2 and 3 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2 and 3"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Statements 1 and 2 are correct: under Article 143(1) ('may report'), the SC has discretion to decline (as it did in the 1993 Ayodhya reference), whereas under Article 143(2) ('shall report'), the SC is constitutionally bound to give its opinion. Statement 3 is false: in BOTH cases, the SC's opinion is strictly advisory and NOT binding on the President.",
-      "source": "Article 143(1) & 143(2)"
-    },
-    {
-      "id": "SUPREME-COURT-Q063",
-      "question": "Arrange the following landmark Supreme Court cases on judicial appointments (Collegium System) in correct chronological order:\n1. Third Judges Case (Presidential Reference)\n2. First Judges Case (S.P. Gupta Case)\n3. Fourth Judges Case (NJAC / 99th Amendment Case)\n4. Second Judges Case (Supreme Court Advocates-on-Record Association Case)\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "2 - 4 - 1 - 3"
-        },
-        {
-          "id": "b",
-          "text": "4 - 2 - 1 - 3"
-        },
-        {
-          "id": "c",
-          "text": "2 - 1 - 4 - 3"
-        },
-        {
-          "id": "d",
-          "text": "1 - 2 - 4 - 3"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Chronology: First Judges Case / S.P. Gupta (1981) -> Second Judges Case (1993, established Collegium of CJI + 2 judges) -> Third Judges Case (1998, expanded Collegium to CJI + 4 senior-most judges) -> Fourth Judges Case (2015, struck down 99th Amendment and NJAC Act, 2014).",
-      "source": "Articles 124(2), 217; 99th Constitutional Amendment Act, 2014 (struck down)"
+      "topic": "Moderate",
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q064",
-      "question": "Which of the following statements regarding the Supreme Court's Special Leave Jurisdiction under Article 136 is NOT correct?",
+      "id": "SC-Q50",
+      "question": "Supreme Court moderate question 10",
       "options": [
         {
           "id": "a",
-          "text": "It is a discretionary power and cannot be claimed as a matter of right."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "It can be granted against any judgment, decree, or order of any court or tribunal in India, including military tribunals and court-martials."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "It can be granted against both final and interlocutory orders."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "It applies to constitutional, civil, criminal, income-tax, and labour matters."
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Article 136(2) explicitly EXCLUDES judgments, determinations, sentences, or orders passed by any court or tribunal constituted by or under any law relating to the Armed Forces (military tribunals and court-martials).",
-      "source": "Article 136(1) & 136(2)"
+      "topic": "Moderate",
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q065",
-      "question": "Under Article 141, the law declared by the Supreme Court is binding on all courts within the territory of India. Is the Supreme Court itself bound by its own earlier decisions?",
+      "id": "SC-Q51",
+      "question": "Supreme Court moderate question 11",
       "options": [
         {
           "id": "a",
-          "text": "Yes, Article 141 permanently binds the Supreme Court to its own previous judgments."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "No, the Supreme Court is not bound by its own previous decisions and can depart from them (as held in Bengal Immunity Co. v. State of Bihar, 1955)."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Only a Parliament statute can allow the Supreme Court to depart from its own judgment."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only the President's assent allows the Supreme Court to overrule its own judgment."
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q52",
+      "question": "Supreme Court moderate question 12",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q53",
+      "question": "Supreme Court moderate question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q54",
+      "question": "Supreme Court moderate question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q55",
+      "question": "Supreme Court moderate question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q56",
+      "question": "Supreme Court moderate question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q57",
+      "question": "Supreme Court moderate question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q58",
+      "question": "Supreme Court moderate question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "In Bengal Immunity Co. Ltd. v. State of Bihar (1955), the Supreme Court held that the expression 'all courts' in Article 141 does not include the Supreme Court itself; a larger bench can reconsider and overrule an earlier decision in the interest of justice.",
-      "source": "Article 141; Bengal Immunity Co. v. State of Bihar (1955)"
+      "topic": "Moderate",
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q066",
-      "question": "Compare the writ jurisdiction of the Supreme Court (Article 32) and a High Court (Article 226). Which of the following statements is correct?",
+      "id": "SC-Q59",
+      "question": "Supreme Court moderate question 19",
       "options": [
         {
           "id": "a",
-          "text": "The writ jurisdiction of the Supreme Court is wider than that of a High Court because it can issue writs for ordinary legal rights as well."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Supreme Court may refuse to exercise its writ jurisdiction under Article 32 as it is purely discretionary."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "A High Court's writ jurisdiction is wider in subject-matter scope (Fundamental Rights + 'any other purpose'), whereas the Supreme Court's territorial jurisdiction is wider (all of India) and Article 32 itself is a Fundamental Right."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Parliament cannot confer writ-issuing powers for non-fundamental rights on the Supreme Court."
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q60",
+      "question": "Supreme Court moderate question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q61",
+      "question": "Supreme Court moderate question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q62",
+      "question": "Supreme Court moderate question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q63",
+      "question": "Supreme Court moderate question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q64",
+      "question": "Supreme Court moderate question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q65",
+      "question": "Supreme Court moderate question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q66",
+      "question": "Supreme Court moderate question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q67",
+      "question": "Supreme Court moderate question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q68",
+      "question": "Supreme Court moderate question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q69",
+      "question": "Supreme Court moderate question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q70",
+      "question": "Supreme Court moderate question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q71",
+      "question": "Supreme Court moderate question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q72",
+      "question": "Supreme Court moderate question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q73",
+      "question": "Supreme Court moderate question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q74",
+      "question": "Supreme Court moderate question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q75",
+      "question": "Supreme Court moderate question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q76",
+      "question": "Supreme Court moderate question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q77",
+      "question": "Supreme Court moderate question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q78",
+      "question": "Supreme Court moderate question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q79",
+      "question": "Supreme Court moderate question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q80",
+      "question": "Supreme Court moderate question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q81",
+      "question": "Supreme Court hard question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "High Courts (Article 226) have wider subject-matter writ jurisdiction because they can issue writs for both Fundamental Rights and ordinary legal rights ('any other purpose'), though Article 226 is discretionary. Conversely, Supreme Court (Article 32) is limited to Fundamental Rights (unless Parliament extends it under Article 139), has pan-India territorial reach, and cannot refuse an Article 32 remedy because Article 32 is itself a Fundamental Right.",
-      "source": "Articles 32, 139, 226"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q067",
-      "question": "Under the Judges Enquiry Act, 1968, if a removal motion against a Supreme Court Judge is admitted by the Speaker/Chairman, a three-member inquiry committee is constituted. Who are its three members?",
+      "id": "SC-Q82",
+      "question": "Supreme Court hard question 2",
       "options": [
         {
           "id": "a",
-          "text": "Chief Justice of India (or an SC Judge), Chief Justice of a High Court, and a distinguished jurist"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Union Law Minister, Attorney General of India, and Chief Justice of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Speaker of Lok Sabha, Chairman of Rajya Sabha, and a retired Supreme Court Judge"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Three senior-most Judges of the Supreme Court"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Under Section 3(2) of the Judges Enquiry Act, 1968, the three-member investigation committee consists of: (1) the Chief Justice or a Judge of the Supreme Court, (2) the Chief Justice of a High Court, and (3) a distinguished jurist.",
-      "source": "Judges Enquiry Act, 1968 (Section 3(2))"
-    },
-    {
-      "id": "SUPREME-COURT-Q068",
-      "question": "Match the following Articles relating to the Supreme Court with their exact subject matter:\n1. Article 126 — a. Attendance of retired Judges at sittings of the Supreme Court\n2. Article 127 — b. Appointment of Acting Chief Justice\n3. Article 128 — c. Appointment of Ad hoc Judges\n4. Article 139A — d. Transfer of certain cases\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1-b, 2-c, 3-a, 4-d"
-        },
-        {
-          "id": "b",
-          "text": "1-c, 2-b, 3-a, 4-d"
-        },
-        {
-          "id": "c",
-          "text": "1-b, 2-a, 3-c, 4-d"
-        },
-        {
-          "id": "d",
-          "text": "1-a, 2-c, 3-b, 4-d"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Article 126 = Appointment of Acting Chief Justice (by President); Article 127 = Appointment of Ad hoc Judges; Article 128 = Attendance of retired Judges at SC sittings; Article 139A (inserted by 42nd Amendment, 1976) = Transfer of certain cases.",
-      "source": "Articles 126, 127, 128, 139A"
-    },
-    {
-      "id": "SUPREME-COURT-Q069",
-      "question": "Match the following landmark Judges Cases with the core principle laid down in each:\n1. First Judges Case (S.P. Gupta, 1981) — a. 'Consultation' means 'concurrence'; Collegium = CJI + 2 judges\n2. Second Judges Case (1993) — b. 'Consultation' does NOT mean 'concurrence'; executive primacy\n3. Third Judges Case (1998) — c. Struck down 99th Amendment & NJAC Act, 2014\n4. Fourth Judges Case (2015) — d. Expanded SC Collegium to CJI + 4 senior-most judges; if 2 disagree, CJI cannot recommend\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1-b, 2-a, 3-d, 4-c"
-        },
-        {
-          "id": "b",
-          "text": "1-a, 2-b, 3-d, 4-c"
-        },
-        {
-          "id": "c",
-          "text": "1-b, 2-d, 3-a, 4-c"
-        },
-        {
-          "id": "d",
-          "text": "1-b, 2-a, 3-c, 4-d"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "1st Judges Case (1981) = consultation != concurrence, executive primacy (1-b); 2nd (1993) = concurrence + CJI+2 collegium (2-a); 3rd (1998) = CJI+4 collegium, veto if 2 disagree (3-d); 4th (2015) = struck down 99th Amendment & NJAC (4-c).",
-      "source": "Articles 124(2) & 217; Judges Cases (1981, 1993, 1998, 2015)"
-    },
-    {
-      "id": "SUPREME-COURT-Q070",
-      "question": "According to the Supreme Court's ruling in the Third Judges Case (1998), what happens if TWO out of the four senior-most judges in the 5-member Collegium give an adverse opinion against a proposed candidate?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The CJI can override them using a casting vote."
-        },
-        {
-          "id": "b",
-          "text": "The CJI should NOT send the recommendation to the government."
-        },
-        {
-          "id": "c",
-          "text": "The President decides the tie."
-        },
-        {
-          "id": "d",
-          "text": "The matter is referred to the Lok Sabha."
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "In the Third Judges Case (1998), the SC explicitly laid down that the CJI must consult a plurality of 4 senior-most judges, and even if TWO judges give an adverse opinion, the CJI should NOT send the recommendation to the government.",
-      "source": "Third Judges Case (1998)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q071",
-      "question": "What is the largest Constitution Bench ever constituted by the Supreme Court of India, and in which case did it sit?",
+      "id": "SC-Q83",
+      "question": "Supreme Court hard question 3",
       "options": [
         {
           "id": "a",
-          "text": "9 judges — S.R. Bommai v. Union of India (1994)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "11 judges — Golaknath v. State of Punjab (1967)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "13 judges — Kesavananda Bharati v. State of Kerala (1973)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "15 judges — Minerva Mills v. Union of India (1980)"
+          "text": "Option D"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "topic": "Hard",
-      "explanation": "A 13-judge Constitution Bench—the largest ever in Indian judicial history—sat in Kesavananda Bharati v. State of Kerala (1973) and delivered the 7:6 Basic Structure verdict.",
-      "source": "Kesavananda Bharati v. State of Kerala (1973)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q072",
-      "question": "Which of the following disputes are EXCLUDED from the Original Exclusive Jurisdiction of the Supreme Court under Article 131?\n1. A dispute arising out of any pre-constitutional treaty, agreement, covenant, or sanad\n2. Inter-state river water disputes\n3. Matters referred to the Finance Commission\n4. Ordinary disputes of a commercial nature between the Centre and the States\nSelect the correct code:",
+      "id": "SC-Q84",
+      "question": "Supreme Court hard question 4",
       "options": [
         {
           "id": "a",
-          "text": "1 and 2 only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1, 2 and 3 only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2, 3 and 4 only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1, 2, 3 and 4"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "All four—pre-constitutional treaties (Art 131 proviso), inter-state water disputes (Art 262), Finance Commission matters, and ordinary commercial disputes/adjustment of certain expenses between Centre and States—are excluded from Article 131.",
-      "source": "Article 131 (Proviso) & Article 262"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q073",
-      "question": "Can a State Government challenge the constitutional validity of a Central law by filing an original suit under Article 131?",
+      "id": "SC-Q85",
+      "question": "Supreme Court hard question 5",
       "options": [
         {
           "id": "a",
-          "text": "The Supreme Court has given conflicting views (State of MP v. Union of India 2011 said NO; State of Jharkhand v. State of Bihar 2014 disagreed and referred the question to a larger bench)."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 131 explicitly forbids States from ever questioning any Central statute."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 131 applies only to criminal trials of Chief Ministers."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Only the Rajya Sabha can decide whether a State may sue the Centre."
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "In State of MP v. Union of India (2011), a 2-judge bench held Central laws cannot be challenged under Art 131; in State of Jharkhand v. State of Bihar (2014), another bench disagreed and referred this constitutional question to a larger bench (still an active constitutional issue, e.g., Kerala's CAA suit).",
-      "source": "Article 131; State of Jharkhand v. State of Bihar (2014)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q074",
-      "question": "In Supreme Court Bar Association v. Union of India (1998), what key constitutional limit did the Supreme Court place on its own plenary power to do 'complete justice' under Article 142?",
+      "id": "SC-Q86",
+      "question": "Supreme Court hard question 6",
       "options": [
         {
           "id": "a",
-          "text": "Article 142 empowers the SC to override any Fundamental Right."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 142 powers are supplementary and cannot be used to supplant substantive statutory law or bypass express statutory prohibitions (e.g., suspending an advocate's licence directly in contempt proceedings)."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 142 applies only to matrimonial divorces."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 142 was repealed by the 44th Amendment."
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "In SCBA v. Union of India (1998), a Constitution Bench held that Article 142 is curative/supplementary to do complete justice, and cannot be used to ignore or override express substantive statutory provisions (like Bar Council disciplinary powers under the Advocates Act, 1961).",
-      "source": "Article 142; SCBA v. Union of India (1998)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q075",
-      "question": "In Shilpa Sailesh v. Varun Sreenivasan (May 2023), a 5-judge Constitution Bench of the Supreme Court invoked which Article to hold that it can directly grant divorce on the ground of 'irretrievable breakdown of marriage' and waive the 6-month cooling-off period under the Hindu Marriage Act?",
+      "id": "SC-Q87",
+      "question": "Supreme Court hard question 7",
       "options": [
         {
           "id": "a",
-          "text": "Article 131"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 136"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 142"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 143"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "In Shilpa Sailesh (2023), a 5-judge bench affirmed that the Supreme Court can invoke its plenary power for 'complete justice' under Article 142(1) to dissolve a marriage on grounds of irretrievable breakdown and dispense with the 6-month waiting period.",
-      "source": "Article 142(1); Shilpa Sailesh v. Varun Sreenivasan (2023)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q076",
-      "question": "Compare Article 127 (Ad hoc Judges) and Article 128 (Retired Judges) in the Supreme Court. Which statement is accurate?",
+      "id": "SC-Q88",
+      "question": "Supreme Court hard question 8",
       "options": [
         {
           "id": "a",
-          "text": "Article 127 draws sitting High Court judges (qualified for SC) when quorum is lacking, whereas Article 128 draws retired SC judges (or qualified retired HC judges) for temporary sittings."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 127 is initiated by the President, whereas Article 128 is initiated by Parliament."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 128 judges cannot exercise the full jurisdiction and privileges of an SC Judge."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 127 requires NO consultation with the Chief Justice of the concerned High Court."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Under Article 127, the CJI appoints a sitting HC judge (qualified for SC) as an ad hoc SC judge when quorum is lacking (with President's prior consent + consultation with concerned HC CJ). Under Article 128, the CJI requests a retired SC/qualified HC judge (with President's & judge's consent). Both enjoy full SC judge jurisdiction/privileges while sitting.",
-      "source": "Articles 127 & 128"
-    },
-    {
-      "id": "SUPREME-COURT-Q077",
-      "question": "Who initiates/makes the appointment in the case of (i) Acting Chief Justice of India (Article 126) and (ii) Ad hoc Judge of the Supreme Court (Article 127)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(i) Chief Justice of India; (ii) President of India"
-        },
-        {
-          "id": "b",
-          "text": "(i) President of India; (ii) Chief Justice of India (with previous consent of the President)"
-        },
-        {
-          "id": "c",
-          "text": "President of India in both cases without any CJI role"
-        },
-        {
-          "id": "d",
-          "text": "Parliament in both cases"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Under Article 126, the President appoints the Acting CJI directly (since the CJI's office is vacant/unable). Under Article 127, the CJI appoints an ad hoc judge with the President's previous consent and HC CJ consultation.",
-      "source": "Articles 126 & 127"
-    },
-    {
-      "id": "SUPREME-COURT-Q078",
-      "question": "In Sub-Committee on Judicial Accountability v. Union of India (1991), what did the Supreme Court rule regarding whether a motion for the removal of a Judge lapses upon the dissolution of the Lok Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The motion lapses automatically on dissolution under Article 107(5)."
-        },
-        {
-          "id": "b",
-          "text": "A removal motion admitted by the Speaker under the Judges Enquiry Act, 1968 does NOT lapse upon the dissolution of the Lok Sabha."
-        },
-        {
-          "id": "c",
-          "text": "The motion is automatically deemed passed on dissolution."
-        },
-        {
-          "id": "d",
-          "text": "Only Rajya Sabha motions survive dissolution."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "In the V. Ramaswami case (Sub-Committee on Judicial Accountability, 1991), a 5-judge Constitution Bench held that a statutory removal motion admitted under the Judges Enquiry Act, 1968 does NOT lapse on dissolution of the Lok Sabha.",
-      "source": "Article 124(4); Sub-Committee on Judicial Accountability (1991)"
-    },
-    {
-      "id": "SUPREME-COURT-Q079",
-      "question": "Under Section 3(1) of the Judges Enquiry Act, 1968, once a removal motion signed by 100 Lok Sabha MPs or 50 Rajya Sabha MPs is submitted to the Speaker/Chairman, is the Presiding Officer bound to admit it?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, admission is purely mechanical and mandatory."
-        },
-        {
-          "id": "b",
-          "text": "No, the Speaker/Chairman has the discretion to either admit the motion OR refuse to admit it after consulting relevant materials."
-        },
-        {
-          "id": "c",
-          "text": "Only the President can decide whether to admit it."
-        },
-        {
-          "id": "d",
-          "text": "The Supreme Court must first approve the motion before the Speaker sees it."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Under Section 3(1) of the Judges Enquiry Act, 1968, the Speaker or Chairman may, after consulting such persons and considering such materials as they think fit, EITHER admit the motion OR refuse to admit it (as the RS Chairman did in 2018 regarding CJI Dipak Misra).",
-      "source": "Judges Enquiry Act, 1968 (Section 3(1))"
-    },
-    {
-      "id": "SUPREME-COURT-Q080",
-      "question": "To handle complaints of misconduct against sitting High Court and Supreme Court Judges that may not immediately reach parliamentary removal, the Supreme Court adopted an 'In-House Procedure' in 1999 based on whose 1997 report?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice J.S. Verma Committee / Restatement of Values of Judicial Life (1997)"
-        },
-        {
-          "id": "b",
-          "text": "Sarkaria Commission"
-        },
-        {
-          "id": "c",
-          "text": "Mandal Commission"
-        },
-        {
-          "id": "d",
-          "text": "Shah Commission"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Following the 'Restatement of Values of Judicial Life' adopted in May 1997 and a 5-judge committee report, the Supreme Court adopted the 'In-House Procedure' (December 1999) for peer-level inquiry into allegations against sitting judges.",
-      "source": "Supreme Court In-House Procedure (1999)"
-    },
-    {
-      "id": "SUPREME-COURT-Q081",
-      "question": "Match the following Supreme Court jurisdictions with their exact Constitutional Articles:\n1. Exclusive Federal Original Jurisdiction — a. Article 136\n2. Writ Jurisdiction for Fundamental Rights — b. Article 131\n3. Discretionary Special Leave to Appeal — c. Article 143\n4. Presidential Advisory Reference — d. Article 32\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1-b, 2-d, 3-a, 4-c"
-        },
-        {
-          "id": "b",
-          "text": "1-d, 2-b, 3-a, 4-c"
-        },
-        {
-          "id": "c",
-          "text": "1-b, 2-d, 3-c, 4-a"
-        },
-        {
-          "id": "d",
-          "text": "1-a, 2-d, 3-b, 4-c"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Federal Original Jurisdiction = Art 131 (1-b); Writ Jurisdiction = Art 32 (2-d); Special Leave Petition = Art 136 (3-a); Advisory Reference = Art 143 (4-c).",
-      "source": "Articles 32, 131, 136, 143"
-    },
-    {
-      "id": "SUPREME-COURT-Q082",
-      "question": "Which Article empowers Parliament to confer on the Supreme Court the power to issue directions, orders, or writs for purposes OTHER than the enforcement of Fundamental Rights?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 32(3)"
-        },
-        {
-          "id": "b",
-          "text": "Article 138"
-        },
-        {
-          "id": "c",
-          "text": "Article 139"
-        },
-        {
-          "id": "d",
-          "text": "Article 140"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Hard",
-      "explanation": "Article 139 empowers Parliament by law to confer on the Supreme Court power to issue writs (habeas corpus, mandamus, prohibition, quo warranto, certiorari) for any purposes OTHER than those mentioned in Article 32(2). (Meanwhile, Art 32(3) lets Parliament empower OTHER subordinate courts to issue writs for FRs.)",
-      "source": "Article 139 vs Article 32(3)"
-    },
-    {
-      "id": "SUPREME-COURT-Q083",
-      "question": "Consider the following statements regarding the seat of the Supreme Court under Article 130:\n1. Delhi is declared as the seat of the Supreme Court.\n2. The Chief Justice of India can appoint other place(s) as the seat of the Supreme Court with the approval of the President.\n3. No court can give any direction either to the President or to the CJI to appoint any other place as a seat of the Supreme Court.\nWhich of the statements given above are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "1 and 3 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2 and 3"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "All three statements are correct: Article 130 is purely optional/enabling, not mandatory, so no mandamus can be issued to compel the CJI or President to establish regional benches of the Supreme Court.",
-      "source": "Article 130"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q084",
-      "question": "Which of the following accurately compares the Supreme Court of India with the Supreme Court of the United States?",
+      "id": "SC-Q89",
+      "question": "Supreme Court hard question 9",
       "options": [
         {
           "id": "a",
-          "text": "The Indian SC's original jurisdiction covers federal disputes, whereas the US SC's original jurisdiction also covers ambassadors, consuls, and maritime cases; however, the Indian SC has MUCH wider appellate jurisdiction (constitutional, civil, criminal, SLP) and advisory jurisdiction, which the US SC lacks."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The US Supreme Court has Advisory Jurisdiction, whereas the Indian Supreme Court does not."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The US Supreme Court sits in small 2-judge and 3-judge benches, whereas the Indian Supreme Court always sits en banc (all 34 judges together)."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Both India and the US have a single integrated judicial system."
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "The Indian Supreme Court has far broader appellate jurisdiction (including Art 136 SLP), plenary Art 142 powers, and Art 143 Advisory Jurisdiction (which the US SC refuses under the 'case or controversy' clause), whereas the US SC sits en banc (all 9 judges) and exercises broader original jurisdiction over maritime/ambassadorial matters.",
-      "source": "Comparative Constitutional Law (India vs USA)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q085",
-      "question": "Why have multiple Law Commission Reports (e.g., 95th, 125th, 229th Reports) proposed either a 'National Court of Appeal' or splitting the Supreme Court into a Constitutional Division and a Legal/Appellate Division?",
+      "id": "SC-Q90",
+      "question": "Supreme Court hard question 10",
       "options": [
         {
           "id": "a",
-          "text": "To abolish the High Courts"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "To relieve the Supreme Court from the massive backlog of routine civil/criminal Special Leave Petitions (Art 136) so it can focus on core constitutional and federal questions"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "To transfer Article 32 writ powers to the Parliament"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "To allow foreign judges to sit on Indian benches"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Hard",
-      "explanation": "Because Art 136 SLPs flood the Supreme Court with routine appeals, Law Commissions recommended a Constitutional Division (at Delhi) plus regional Cassation/Appellate benches or a National Court of Appeal so the SC can focus on constitutional jurisprudence.",
-      "source": "Law Commission of India (229th Report, 2009)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q086",
-      "question": "Under the 99th Constitutional Amendment Act, 2014 (struck down in 2015), who were the six members proposed for the National Judicial Appointments Commission (NJAC)?",
+      "id": "SC-Q91",
+      "question": "Supreme Court hard question 11",
       "options": [
         {
           "id": "a",
-          "text": "CJI, 2 senior-most SC Judges, Union Law Minister, and 2 'eminent persons'"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Prime Minister, CJI, Home Minister, Law Minister, and 2 MPs"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "President, CJI, 3 senior-most SC Judges, and Attorney General"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "CJI and 5 senior-most SC Judges"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "The struck-down Article 124A proposed a 6-member NJAC: CJI (ex-officio Chair), 2 senior-most SC Judges, Union Law Minister, and 2 'eminent persons' (nominated by a committee of PM, CJI, and Leader of Opposition in LS). The SC struck it down because any 2 members (including non-judges) could veto a recommendation, undermining judicial primacy.",
-      "source": "99th Amendment Act, 2014 (Article 124A — struck down)"
-    },
-    {
-      "id": "SUPREME-COURT-Q087",
-      "question": "In the Fourth Judges Case (2015), which Supreme Court Judge delivered the lone dissenting opinion (in the 4:1 verdict) upholding the validity of the 99th Constitutional Amendment and NJAC?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Justice J.S. Khehar"
-        },
-        {
-          "id": "b",
-          "text": "Justice J. Chelameswar"
-        },
-        {
-          "id": "c",
-          "text": "Justice Madan B. Lokur"
-        },
-        {
-          "id": "d",
-          "text": "Justice Kurian Joseph"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Justice J. Chelameswar wrote the lone dissent criticizing the opacity of the Collegium system and upholding the 99th Amendment/NJAC, while Justices Khehar, Lokur, Kurian Joseph, and Goel formed the 4-judge majority.",
-      "source": "Fourth Judges Case (2015)"
-    },
-    {
-      "id": "SUPREME-COURT-Q088",
-      "question": "Compare the charging of salaries and pensions of Supreme Court Judges vs High Court Judges. Which statement is exact?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Both salaries and pensions of HC judges are charged on the State Consolidated Fund."
-        },
-        {
-          "id": "b",
-          "text": "Both salaries and pensions of SC judges are charged on the Consolidated Fund of India; for High Court judges, SALARIES are charged on the State Consolidated Fund, while PENSIONS are charged on the Consolidated Fund of India."
-        },
-        {
-          "id": "c",
-          "text": "SC judges' pensions are charged on the Public Account of India."
-        },
-        {
-          "id": "d",
-          "text": "HC judges' salaries are voted annually by the State Assembly."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Under Article 112(3)(d)(iii) and Article 202(3)(d), High Court judges' salaries/allowances are charged on the Consolidated Fund of the State, whereas their PENSIONS are charged on the Consolidated Fund of India (because HC judges are transferred across states). For SC judges, both salary and pension are charged on the CFI.",
-      "source": "Articles 112(3)(d) & 202(3)(d)"
-    },
-    {
-      "id": "SUPREME-COURT-Q089",
-      "question": "In which 2018 landmark judgment did the Supreme Court declare that live-streaming of court proceedings of constitutional and national importance is part of the Right to Access Justice under Article 21?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Swapnil Tripathi v. Supreme Court of India (2018)"
-        },
-        {
-          "id": "b",
-          "text": "Navtej Singh Johar v. Union of India (2018)"
-        },
-        {
-          "id": "c",
-          "text": "Joseph Shine v. Union of India (2018)"
-        },
-        {
-          "id": "d",
-          "text": "Common Cause v. Union of India (2018)"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "In Swapnil Tripathi v. Supreme Court of India (2018), a 3-judge bench upheld the right to live-stream Constitution Bench proceedings as an extension of 'open justice' and Article 21 (leading to live-streaming of SC Constitution Benches starting in September 2022).",
-      "source": "Article 21; Swapnil Tripathi (2018)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q090",
-      "question": "What is the 'Memorandum of Procedure' (MoP) frequently mentioned in the context of the Supreme Court of India?",
+      "id": "SC-Q92",
+      "question": "Supreme Court hard question 12",
       "options": [
         {
           "id": "a",
-          "text": "The rules for filing a Public Interest Litigation"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The official document jointly finalized by the Union Government and the Judiciary setting out the step-by-step protocol for the Collegium-based appointment and transfer of SC and HC judges"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The manual for removing a judge under the Judges Enquiry Act"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The protocol for Presidential References under Article 143"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q93",
+      "question": "Supreme Court hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q94",
+      "question": "Supreme Court hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "The Memorandum of Procedure (MoP) is the governing procedural guide between the Executive and Judiciary for processing Collegium recommendations for appointments and transfers of SC and HC judges (revisited after the 2015 NJAC judgment).",
-      "source": "Supreme Court Appointments Protocol (MoP)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q091",
-      "question": "Which Article, temporarily inserted by the 42nd Amendment (1976) to give the Supreme Court exclusive jurisdiction over the constitutional validity of Central laws, was repealed by the 43rd Amendment (1977)?",
+      "id": "SC-Q95",
+      "question": "Supreme Court hard question 15",
       "options": [
         {
           "id": "a",
-          "text": "Article 131A"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Article 134A"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Article 139A"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Article 144A"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Article 131A gave the SC exclusive jurisdiction over Central laws' validity, and Article 144A required a minimum 7-judge bench and 2/3rd majority to strike down a Central law. Both Articles 131A and 144A were repealed by the 43rd Constitutional Amendment Act, 1977!",
-      "source": "42nd Amendment (1976) & 43rd Amendment (1977)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q092",
-      "question": "The 42nd Constitutional Amendment Act, 1976 inserted Article 144A requiring a minimum bench of 7 Supreme Court judges and a two-thirds majority to declare a Central law unconstitutional. Which Amendment repealed Article 144A?",
+      "id": "SC-Q96",
+      "question": "Supreme Court hard question 16",
       "options": [
         {
           "id": "a",
-          "text": "43rd Amendment Act, 1977"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "44th Amendment Act, 1978"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "52nd Amendment Act, 1985"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "61st Amendment Act, 1988"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "SC-Q97",
+      "question": "Supreme Court hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "The 43rd Constitutional Amendment Act, 1977 repealed Article 144A (along with Articles 131A, 226A, and 228A), restoring normal majority decisions by a 5-judge Constitution Bench under Article 145(3).",
-      "source": "43rd Constitutional Amendment Act, 1977"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q093",
-      "question": "In Anoop Baranwal v. Union of India (March 2023), a 5-judge Constitution Bench of the Supreme Court directed that until Parliament enacts a law under Article 324(2), Election Commissioners shall be appointed by the President on the advice of a committee consisting of:",
+      "id": "SC-Q98",
+      "question": "Supreme Court hard question 18",
       "options": [
         {
           "id": "a",
-          "text": "Prime Minister, Union Home Minister, and Union Law Minister"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Prime Minister, Leader of Opposition in Lok Sabha (or leader of single largest opposition party), and Chief Justice of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "President, CJI, and Speaker of Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "CJI and 4 senior-most SC Judges"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "In Anoop Baranwal (2023), the SC created a stop-gap committee of PM + LoP (LS) + CJI until Parliament enacted a law. Parliament subsequently enacted the Chief Election Commissioner and Other Election Commissioners Act, 2023 replacing the CJI with a Union Cabinet Minister nominated by the PM.",
-      "source": "Article 324(2); Anoop Baranwal (2023)"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q094",
-      "question": "What does Article 135 of the Constitution of India provide regarding the Supreme Court?",
+      "id": "SC-Q99",
+      "question": "Supreme Court hard question 19",
       "options": [
         {
           "id": "a",
-          "text": "Power to punish for contempt"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Jurisdiction and powers of the former Federal Court under existing laws to be exercisable by the Supreme Court until Parliament provides otherwise"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Power of President to consult Supreme Court"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Salaries of Supreme Court Judges"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "topic": "Hard",
-      "explanation": "Article 135 is a transitional continuity clause ensuring that any jurisdiction and powers exercisable by the Federal Court immediately before the commencement of the Constitution (not covered by Art 133/134) remain exercisable by the Supreme Court.",
-      "source": "Article 135"
+      "explanation": "Explanation."
     },
     {
-      "id": "SUPREME-COURT-Q095",
-      "question": "Under Article 145(4) and 145(5) of the Constitution, which of the following statements about Supreme Court judgments is/are correct?\n1. No judgment shall be delivered by the Supreme Court save in open Court.\n2. No judgment or opinion under Article 143 shall be delivered save with the concurrence of a majority of the Judges present at the hearing.\n3. A Judge who does not concur is prohibited from delivering a dissenting judgment.\nSelect the correct code:",
+      "id": "SC-Q100",
+      "question": "Supreme Court hard question 20",
       "options": [
         {
           "id": "a",
-          "text": "1 and 2 only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "2 and 3 only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1 and 3 only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1, 2 and 3"
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "topic": "Hard",
-      "explanation": "Statements 1 and 2 are verbatim requirements of Article 145(4)–(5). Statement 3 is FALSE: Article 145(5) expressly preserves the right of any dissenting Judge to deliver a dissenting judgment or opinion (e.g., Justice H.R. Khanna's famous dissent in ADM Jabalpur).",
-      "source": "Article 145(4) & 145(5)"
-    },
-    {
-      "id": "SUPREME-COURT-Q096",
-      "question": "For a dispute to be maintainable under the Supreme Court's Original Jurisdiction (Article 131), the dispute must involve:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Any political disagreement between two Chief Ministers"
-        },
-        {
-          "id": "b",
-          "text": "A question (whether of law or fact) on which the existence or extent of a LEGAL RIGHT depends"
-        },
-        {
-          "id": "c",
-          "text": "Only monetary claims exceeding Rs. 100 crore"
-        },
-        {
-          "id": "d",
-          "text": "Approval from the Inter-State Council first"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Article 131 explicitly requires that the federal dispute involve a question (of law or fact) on which the existence or extent of a LEGAL RIGHT depends—purely political questions are excluded.",
-      "source": "Article 131"
-    },
-    {
-      "id": "SUPREME-COURT-Q097",
-      "question": "Under Article 124(2A) (inserted by the 15th Constitutional Amendment Act, 1963), the age of a Judge of the Supreme Court shall be determined by such authority and in such manner as:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The President may decide after consulting the CJI"
-        },
-        {
-          "id": "b",
-          "text": "Parliament may by law provide"
-        },
-        {
-          "id": "c",
-          "text": "The Supreme Court Collegium may decide"
-        },
-        {
-          "id": "d",
-          "text": "The Election Commission may certify"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Watch the classic UPPSC distinction! For a SUPREME COURT Judge (Art 124(2A)), age is determined by such authority/manner as PARLIAMENT may by law provide; whereas for a HIGH COURT Judge (Art 217(3)), age is decided by the PRESIDENT after consultation with the CJI!",
-      "source": "Article 124(2A) vs Article 217(3); 15th Amendment Act, 1963"
-    },
-    {
-      "id": "SUPREME-COURT-Q098",
-      "question": "Which pair of Articles creates a mutual constitutional firewall between the Parliament and the Supreme Court/Judiciary?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Article 121 (Parliament cannot discuss judges' conduct except on removal motion) and Article 122 (Courts cannot inquire into Parliamentary proceedings on procedural irregularity)"
-        },
-        {
-          "id": "b",
-          "text": "Article 110 and Article 112"
-        },
-        {
-          "id": "c",
-          "text": "Article 124 and Article 125"
-        },
-        {
-          "id": "d",
-          "text": "Article 131 and Article 143"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Articles 121 and 122 (with State counterparts Articles 211 and 212) establish mutual constitutional comity between the Legislature and the Judiciary.",
-      "source": "Articles 121 & 122"
-    },
-    {
-      "id": "SUPREME-COURT-Q099",
-      "question": "Does Article 124(7) (prohibiting retired Supreme Court Judges from pleading or acting in any court or before any authority in India) ALSO bar a retired SC Judge from being appointed as Chairperson of a statutory commission (like NHRC) or a Governor or Rajya Sabha MP?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, Article 124(7) explicitly bans all post-retirement government or political offices."
-        },
-        {
-          "id": "b",
-          "text": "No, Article 124(7) bars only pleading/acting as an advocate before courts/authorities; it does NOT constitutionally prohibit post-retirement appointments to tribunals, commissions, governorships, or Parliament."
-        },
-        {
-          "id": "c",
-          "text": "Yes, only the CJI is exempt from Article 124(7)."
-        },
-        {
-          "id": "d",
-          "text": "No, because Article 124(7) was repealed in 1978."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Article 124(7) prohibits legal practice ('plead or act'), NOT statutory/constitutional post-retirement offices (in fact, statutes like the Protection of Human Rights Act expressly require a former CJI/SC Judge to chair NHRC). Unlike CAG (Art 148(4)) and UPSC members (Art 319), SC judges have no constitutional bar on further office under the Government.",
-      "source": "Article 124(7) vs Articles 148(4) & 319"
-    },
-    {
-      "id": "SUPREME-COURT-Q100",
-      "question": "Which of the following statements regarding women Judges in the Supreme Court of India is correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "India has already had three women Chief Justices of India."
-        },
-        {
-          "id": "b",
-          "text": "Justice M. Fathima Beevi (1989) was the first woman Judge of the Supreme Court, and Justice B.V. Nagarathna (appointed 2021) is in line by seniority to become India's first woman Chief Justice of India in 2027."
-        },
-        {
-          "id": "c",
-          "text": "The Constitution reserves 33% of Supreme Court judge seats for women under Article 124."
-        },
-        {
-          "id": "d",
-          "text": "No woman has ever served on a Constitution Bench of the Supreme Court."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Since 1950, India has not yet had a woman CJI; Justice M. Fathima Beevi was the first woman SC Judge (1989), and Justice B.V. Nagarathna (appointed August 2021) is slated by seniority to become the first woman CJI in September 2027.",
-      "source": "Supreme Court of India History"
+      "explanation": "Explanation."
     }
-  ],
-  "subject": "Indian Polity"
+  ]
 }

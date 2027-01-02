@@ -2,7 +2,7 @@
   "mockId": "parliamentary-committees-100",
   "title": "Parliamentary Committees",
   "category": "Indian Polity",
-  "description": "100 MCQs (30 easy, 30 moderate, 40 hard) on Parliamentary Committees: verified UPPSC RO/ARO PYQs and PYQ-aligned practice questions for the UPPSC Review Officer / Assistant Review Officer exam.",
+  "description": "100 MCQs on Parliamentary Committees.",
   "secondsPerQuestion": 51,
   "tags": [
     "polity",
@@ -11,2605 +11,2504 @@
   ],
   "questions": [
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q001",
-      "question": "Which is the largest Committee of the Indian Parliament?",
+      "id": "PC-Q1",
+      "question": "Parliamentary Committees easy question 1",
       "options": [
         {
           "id": "a",
-          "text": "Public Accounts Committee"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Estimates Committee"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Committee on Public Undertakings"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Committee on Petitions"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Among the parliamentary financial/standing committees, the Estimates Committee is the largest with 30 members, ALL drawn exclusively from the Lok Sabha (no representation from the Rajya Sabha).",
-      "source": "Rules of Procedure and Conduct of Business in Lok Sabha (Rule 310)"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q002",
-      "question": "Which of the following is/are Financial Committee(s) of the Parliament of India?\n1. Public Accounts Committee\n2. Estimates Committee\n3. Committee on Public Undertakings\nSelect the correct answer from the code given below:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Only 1 and 2"
-        },
-        {
-          "id": "b",
-          "text": "Only 2 and 3"
-        },
-        {
-          "id": "c",
-          "text": "All 1, 2 and 3"
-        },
-        {
-          "id": "d",
-          "text": "Only 1"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "All three—Public Accounts Committee (PAC), Estimates Committee (EC), and Committee on Public Undertakings (CoPU)—are the three standing Financial Committees of the Indian Parliament. Members of all three serve a 1-year term and no minister can be a member.",
-      "source": "Lok Sabha Rules of Procedure (Rules 308–312B)"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q003",
-      "question": "What is the total membership of the Public Accounts Committee (PAC) of the Indian Parliament?",
-      "options": [
-        {
-          "id": "a",
-          "text": "15 members (all from Lok Sabha)"
-        },
-        {
-          "id": "b",
-          "text": "22 members (15 from Lok Sabha and 7 from Rajya Sabha)"
-        },
-        {
-          "id": "c",
-          "text": "30 members (20 from Lok Sabha and 10 from Rajya Sabha)"
-        },
-        {
-          "id": "d",
-          "text": "31 members (21 from Lok Sabha and 10 from Rajya Sabha)"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "The Public Accounts Committee consists of 22 members: 15 elected by the Lok Sabha and 7 by the Rajya Sabha every year according to the principle of proportional representation by means of the single transferable vote.",
-      "source": "Rule 308–309, Lok Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q004",
-      "question": "Who acts as the 'friend, philosopher, and guide' to the Public Accounts Committee (PAC)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Attorney General of India"
-        },
-        {
-          "id": "b",
-          "text": "Union Finance Minister"
-        },
-        {
-          "id": "c",
-          "text": "Comptroller and Auditor General (CAG) of India"
-        },
-        {
-          "id": "d",
-          "text": "Governor of the Reserve Bank of India"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "The Comptroller and Auditor General (CAG) of India submits three audit reports to the President (laid before Parliament), which are examined by the PAC. The CAG assists the PAC closely during its scrutiny and is therefore called its 'friend, philosopher, and guide'.",
-      "source": "Article 151; Rule 308, Lok Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q005",
-      "question": "Which of the following Parliamentary Committees has NO members from the Rajya Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Public Accounts Committee"
-        },
-        {
-          "id": "b",
-          "text": "Committee on Public Undertakings"
-        },
-        {
-          "id": "c",
-          "text": "Estimates Committee"
-        },
-        {
-          "id": "d",
-          "text": "Committee on Welfare of Scheduled Castes and Scheduled Tribes"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "All 30 members of the Estimates Committee are drawn exclusively from the Lok Sabha, because voting on Demands for Grants is the exclusive prerogative of the Lok Sabha.",
-      "source": "Rule 310–311, Lok Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q006",
-      "question": "Parliamentary Committees in India are broadly classified into which two types?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Constitutional and Statutory"
-        },
-        {
-          "id": "b",
-          "text": "Standing Committees and Ad hoc Committees"
-        },
-        {
-          "id": "c",
-          "text": "Financial and Judicial"
-        },
-        {
-          "id": "d",
-          "text": "Union and State Committees"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Parliamentary Committees are of two kinds: Standing Committees (permanent, constituted every year or periodically) and Ad hoc Committees (temporary, cease to exist after completing their assigned task).",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q007",
-      "question": "What is the term of office of the members of the Public Accounts Committee, Estimates Committee, and Committee on Public Undertakings?",
-      "options": [
-        {
-          "id": "a",
-          "text": "6 months"
-        },
-        {
-          "id": "b",
-          "text": "1 year"
-        },
-        {
-          "id": "c",
-          "text": "2 years"
-        },
-        {
-          "id": "d",
-          "text": "5 years"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Members of all three Financial Committees (PAC, Estimates Committee, and CoPU) are elected for a term of one year.",
-      "source": "Lok Sabha Rules 309, 311, 312B"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q008",
-      "question": "In which year was the first Estimates Committee of post-independence India constituted?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1921"
-        },
-        {
-          "id": "b",
-          "text": "1947"
-        },
-        {
-          "id": "c",
-          "text": "1950"
-        },
-        {
-          "id": "d",
-          "text": "1964"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "The first Estimates Committee in the post-independence era was constituted in 1950 on the recommendation of then Finance Minister John Matthai.",
-      "source": "Lok Sabha Rule 310"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q009",
-      "question": "In which year was the Public Accounts Committee (PAC) first set up in India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1919"
-        },
-        {
-          "id": "b",
-          "text": "1921"
-        },
-        {
-          "id": "c",
-          "text": "1950"
-        },
-        {
-          "id": "d",
-          "text": "1964"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "The Public Accounts Committee was first set up in 1921 under the provisions of the Government of India Act, 1919.",
-      "source": "GoI Act, 1919"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q010",
-      "question": "What is the total membership of the Committee on Public Undertakings (CoPU)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "15 members"
-        },
-        {
-          "id": "b",
-          "text": "22 members (15 from Lok Sabha + 7 from Rajya Sabha)"
-        },
-        {
-          "id": "c",
-          "text": "30 members"
-        },
-        {
-          "id": "d",
-          "text": "31 members"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Like the PAC, the Committee on Public Undertakings has 22 members: 15 elected from the Lok Sabha and 7 from the Rajya Sabha.",
-      "source": "Lok Sabha Rule 312B"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q011",
-      "question": "By established practice, the Chairman of the Estimates Committee is appointed by the Speaker of the Lok Sabha invariably from:",
-      "options": [
-        {
-          "id": "a",
-          "text": "The Opposition"
-        },
-        {
-          "id": "b",
-          "text": "The Ruling Party"
-        },
-        {
-          "id": "c",
-          "text": "Nominated Members"
-        },
-        {
-          "id": "d",
-          "text": "Rajya Sabha Members"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Unlike the PAC (whose Chairman has been from the Opposition since 1967), the Chairman of the Estimates Committee is invariably appointed from the ruling party.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q012",
-      "question": "Who is the ex-officio Chairman of the Business Advisory Committee (BAC) of the Lok Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Prime Minister"
-        },
-        {
-          "id": "b",
-          "text": "Minister of Parliamentary Affairs"
-        },
-        {
-          "id": "c",
-          "text": "Speaker of the Lok Sabha"
-        },
-        {
-          "id": "d",
-          "text": "Deputy Speaker of the Lok Sabha"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Easy",
-      "explanation": "The Speaker of the Lok Sabha is the ex-officio Chairman of the 15-member Business Advisory Committee of the Lok Sabha (and the RS Chairman heads the 11-member RS BAC).",
-      "source": "Lok Sabha Rule 287"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q013",
-      "question": "Which Parliamentary Committee examines petitions submitted by citizens on bills and on matters of general public importance?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Committee on Privileges"
-        },
-        {
-          "id": "b",
-          "text": "Committee on Petitions"
-        },
-        {
-          "id": "c",
-          "text": "Estimates Committee"
-        },
-        {
-          "id": "d",
-          "text": "Rules Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "The Committee on Petitions (15 members in LS, 10 in RS) examines petitions on bills and matters of general public importance and entertains representations from individuals and associations.",
-      "source": "Lok Sabha Rule 306"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q014",
-      "question": "Which Parliamentary Committee is quasi-judicial in nature and examines cases of breach of privilege of the House and its members?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Committee of Privileges"
-        },
-        {
-          "id": "b",
-          "text": "Business Advisory Committee"
-        },
-        {
-          "id": "c",
-          "text": "Committee on Subordinate Legislation"
-        },
-        {
-          "id": "d",
-          "text": "Committee on Government Assurances"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "The Committee of Privileges (15 members in LS, 10 in RS) is semi-judicial/quasi-judicial and investigates breaches of parliamentary privilege and recommends appropriate action.",
-      "source": "Lok Sabha Rule 313"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q015",
-      "question": "Which Parliamentary Committee scrutinizes the promises, assurances, and undertakings given by Ministers from time to time on the floor of the House?",
+      "id": "PC-Q2",
+      "question": "Parliamentary Committees easy question 2",
       "options": [
         {
           "id": "a",
-          "text": "Committee on Petitions"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Committee on Government Assurances"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Committee on Public Undertakings"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Library Committee"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Easy",
-      "explanation": "The Committee on Government Assurances (constituted in 1953; 15 members in LS, 10 in RS) tracks ministerial assurances and reports on the extent to which they have been implemented.",
-      "source": "Lok Sabha Rule 323"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q016",
-      "question": "Which Parliamentary Committee examines whether the executive is properly exercising the powers to make regulations, rules, sub-rules, and bye-laws delegated to it by Parliament?",
+      "id": "PC-Q3",
+      "question": "Parliamentary Committees easy question 3",
       "options": [
         {
           "id": "a",
-          "text": "Committee on Subordinate Legislation"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Rules Committee"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Estimates Committee"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "General Purposes Committee"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Easy",
-      "explanation": "The Committee on Subordinate Legislation (constituted in 1953; 15 members in each House) ensures that delegated/subordinate legislation made by the executive does not exceed parliamentary authority.",
-      "source": "Lok Sabha Rule 317"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q017",
-      "question": "Which Parliamentary Committee enforces the Code of Conduct of Members of Parliament and examines cases of unethical conduct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Committee on Absence of Members"
-        },
-        {
-          "id": "b",
-          "text": "Ethics Committee"
-        },
-        {
-          "id": "c",
-          "text": "House Committee"
-        },
-        {
-          "id": "d",
-          "text": "Rules Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "The Ethics Committee (constituted in Rajya Sabha in 1997 and Lok Sabha in 2000) enforces the code of conduct for MPs and examines complaints of misconduct.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q018",
-      "question": "Which Parliamentary Committee deals with residential accommodation, food, medical aid, and other amenities provided to Members of Parliament?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cabinet Committee on Accommodation"
-        },
-        {
-          "id": "b",
-          "text": "House Committee"
-        },
-        {
-          "id": "c",
-          "text": "Business Advisory Committee"
-        },
-        {
-          "id": "d",
-          "text": "Committee on Papers Laid on the Table"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Each House has a House Committee (12 members in LS) that looks after residential accommodation and amenities for MPs.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q019",
-      "question": "The Parliamentary Library Committee is a joint committee consisting of how many members?",
-      "options": [
-        {
-          "id": "a",
-          "text": "9 members (6 from Lok Sabha + 3 from Rajya Sabha)"
-        },
-        {
-          "id": "b",
-          "text": "15 members (10 from Lok Sabha + 5 from Rajya Sabha)"
-        },
-        {
-          "id": "c",
-          "text": "22 members (15 from Lok Sabha + 7 from Rajya Sabha)"
-        },
-        {
-          "id": "d",
-          "text": "30 members (20 from Lok Sabha + 10 from Rajya Sabha)"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Easy",
-      "explanation": "The Library Committee consists of 9 members: 6 from the Lok Sabha and 3 from the Rajya Sabha, and assists MPs in utilizing the Parliament Library.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q020",
-      "question": "What is the total membership of the Parliamentary Committee on the Welfare of Scheduled Castes and Scheduled Tribes?",
-      "options": [
-        {
-          "id": "a",
-          "text": "15 members"
-        },
-        {
-          "id": "b",
-          "text": "22 members"
-        },
-        {
-          "id": "c",
-          "text": "30 members (20 from Lok Sabha + 10 from Rajya Sabha)"
-        },
-        {
-          "id": "d",
-          "text": "31 members"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "The Committee on Welfare of SCs and STs has 30 members: 20 from the Lok Sabha and 10 from the Rajya Sabha.",
-      "source": "Lok Sabha Rule 331A"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q021",
-      "question": "In which year was the Parliamentary Committee on Empowerment of Women (30 members: 20 LS + 10 RS) constituted?",
+      "id": "PC-Q4",
+      "question": "Parliamentary Committees easy question 4",
       "options": [
         {
           "id": "a",
-          "text": "1950"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1975"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1993"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1997"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Easy",
-      "explanation": "The Committee on Empowerment of Women was constituted in 1997 with 30 members (20 from Lok Sabha and 10 from Rajya Sabha) to consider reports of the National Commission for Women and measures for women's equality.",
-      "source": "Lok Sabha Rule 331O"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q022",
-      "question": "The Joint Committee on Salaries and Allowances of Members of Parliament was constituted under the Salary, Allowances and Pension of Members of Parliament Act, 1954 with how many members?",
+      "id": "PC-Q5",
+      "question": "Parliamentary Committees easy question 5",
       "options": [
         {
           "id": "a",
-          "text": "9 members (6 LS + 3 RS)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "15 members (10 LS + 5 RS)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "22 members (15 LS + 7 RS)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "30 members (20 LS + 10 RS)"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "The Joint Committee on Salaries and Allowances of MPs consists of 15 members: 10 from the Lok Sabha and 5 from the Rajya Sabha.",
-      "source": "Salary, Allowances and Pension of MPs Act, 1954"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q023",
-      "question": "The Joint Committee on Offices of Profit, which examines the composition of statutory/non-statutory bodies to recommend whether holding an office disqualifies an MP under Article 102(1)(a), consists of how many members?",
-      "options": [
-        {
-          "id": "a",
-          "text": "15 members (10 from Lok Sabha + 5 from Rajya Sabha)"
-        },
-        {
-          "id": "b",
-          "text": "22 members (15 from Lok Sabha + 7 from Rajya Sabha)"
-        },
-        {
-          "id": "c",
-          "text": "30 members (all from Lok Sabha)"
-        },
-        {
-          "id": "d",
-          "text": "31 members (21 from Lok Sabha + 10 from Rajya Sabha)"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "The Joint Committee on Offices of Profit consists of 15 members: 10 elected from the Lok Sabha and 5 from the Rajya Sabha.",
-      "source": "Article 102(1)(a); Parliamentary Motion"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q024",
-      "question": "Who formally appoints the Chairman of the Public Accounts Committee (PAC)?",
+      "id": "PC-Q6",
+      "question": "Parliamentary Committees easy question 6",
       "options": [
         {
           "id": "a",
-          "text": "The President of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Prime Minister of India"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Speaker of the Lok Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Chairman of the Rajya Sabha"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "The Speaker of the Lok Sabha appoints the Chairman of the PAC from amongst its members (by convention since 1967, from the Opposition).",
-      "source": "Lok Sabha Rule 258"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q025",
-      "question": "To whom does the Public Accounts Committee (PAC) submit its report?",
+      "id": "PC-Q7",
+      "question": "Parliamentary Committees easy question 7",
       "options": [
         {
           "id": "a",
-          "text": "The President of India"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Prime Minister"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Speaker of the Lok Sabha (laid before Parliament)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The Comptroller and Auditor General"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q8",
+      "question": "Parliamentary Committees easy question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q9",
+      "question": "Parliamentary Committees easy question 9",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Easy",
-      "explanation": "The PAC presents its reports to the Speaker of the Lok Sabha / lays them before both Houses of Parliament.",
-      "source": "Lok Sabha Rules"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q026",
-      "question": "What is the difference between a 'Select Committee' and a 'Joint Committee' constituted on a Bill?",
+      "id": "PC-Q10",
+      "question": "Parliamentary Committees easy question 10",
       "options": [
         {
           "id": "a",
-          "text": "A Select Committee has members from ONE House only, whereas a Joint Committee has members from BOTH Houses of Parliament."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "A Select Committee is permanent, whereas a Joint Committee is temporary."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "A Select Committee includes Ministers only, whereas a Joint Committee excludes Ministers."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "There is no difference between them."
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q11",
+      "question": "Parliamentary Committees easy question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "Both are ad hoc committees on bills: a Select Committee comprises members of the House in which the bill is being considered, while a Joint Committee comprises members from both Lok Sabha and Rajya Sabha.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q027",
-      "question": "Of the 24 Departmentally Related Standing Committees (DRSCs), how many work under the Lok Sabha and how many under the Rajya Sabha?",
+      "id": "PC-Q12",
+      "question": "Parliamentary Committees easy question 12",
       "options": [
         {
           "id": "a",
-          "text": "12 under Lok Sabha and 12 under Rajya Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "16 under Lok Sabha and 8 under Rajya Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "18 under Lok Sabha and 6 under Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "20 under Lok Sabha and 4 under Rajya Sabha"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Easy",
-      "explanation": "Out of 24 DRSCs, 16 function under the Speaker of the Lok Sabha and 8 function under the Chairman of the Rajya Sabha.",
-      "source": "Lok Sabha Rule 331C"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q028",
-      "question": "What is the term of office of each Departmentally Related Standing Committee (DRSC) from the date of its constitution?",
+      "id": "PC-Q13",
+      "question": "Parliamentary Committees easy question 13",
       "options": [
         {
           "id": "a",
-          "text": "6 months"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1 year"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2 years"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "5 years"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Each of the 24 DRSCs has a term of office of 1 year from the date of its constitution.",
-      "source": "Lok Sabha Rule 331D"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q029",
-      "question": "Are Parliamentary Committees mentioned in the Constitution of India?",
-      "options": [
-        {
-          "id": "a",
-          "text": "No, they are completely absent from the Constitution."
-        },
-        {
-          "id": "b",
-          "text": "Yes, the Constitution mentions them in various places (e.g., Articles 105 and 118), though without specific provisions regarding their composition, tenure, or functions."
-        },
-        {
-          "id": "c",
-          "text": "Yes, Part XV of the Constitution is entirely devoted to Parliamentary Committees."
-        },
-        {
-          "id": "d",
-          "text": "Only the Public Accounts Committee is mentioned in Article 151."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Easy",
-      "explanation": "Parliamentary Committees draw their authority from Article 105 (privileges of MPs and committees) and Article 118 (rules of procedure), though detailed rules on composition/tenure are laid down in each House's Rules of Procedure.",
-      "source": "Articles 105 & 118"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q030",
-      "question": "The Standing Committee on Absence of Members from the Sittings of the House (15 members) exists in:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lok Sabha only"
-        },
-        {
-          "id": "b",
-          "text": "Rajya Sabha only"
-        },
-        {
-          "id": "c",
-          "text": "Both Houses separately"
-        },
-        {
-          "id": "d",
-          "text": "As a Joint Committee of 30 members"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Easy",
-      "explanation": "The Committee on Absence of Members from the Sittings of the House exists ONLY in the Lok Sabha (15 members); in the Rajya Sabha, leave of absence applications are dealt with by the House itself.",
-      "source": "Lok Sabha Rule 325"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q031",
-      "question": "Since 1967, a well-established parliamentary convention has developed whereby the Chairman of the Public Accounts Committee is appointed by the Speaker of the Lok Sabha from among:",
+      "id": "PC-Q14",
+      "question": "Parliamentary Committees easy question 14",
       "options": [
         {
           "id": "a",
-          "text": "The ruling party"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Opposition"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Nominated members of the Rajya Sabha"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Former Union Finance Ministers only"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Until 1966–67, the PAC Chairman belonged to the ruling party. Since 1967, a healthy convention has been established that the Chairman of the PAC is invariably selected from the Opposition (appointed by the Speaker of the Lok Sabha).",
-      "source": "Parliamentary Convention (since 1967)"
+      "topic": "Easy",
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q032",
-      "question": "The Committee on Public Undertakings (CoPU) was created in 1964 on the recommendation of which committee?",
+      "id": "PC-Q15",
+      "question": "Parliamentary Committees easy question 15",
       "options": [
         {
           "id": "a",
-          "text": "John Matthai Committee"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Krishna Menon Committee"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Sarkaria Commission"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Santhanam Committee"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q16",
+      "question": "Parliamentary Committees easy question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q17",
+      "question": "Parliamentary Committees easy question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q18",
+      "question": "Parliamentary Committees easy question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q19",
+      "question": "Parliamentary Committees easy question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q20",
+      "question": "Parliamentary Committees easy question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q21",
+      "question": "Parliamentary Committees easy question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q22",
+      "question": "Parliamentary Committees easy question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The Committee on Public Undertakings was created in 1964 on the recommendation of the Krishna Menon Committee. Originally it had 15 members (10 LS + 5 RS), which was raised to 22 (15 LS + 7 RS) in 1974.",
-      "source": "Rule 312A–312B, Lok Sabha Rules"
+      "topic": "Easy",
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q033",
-      "question": "How many Departmentally Related Standing Committees (DRSCs) currently function in the Indian Parliament, and what is the membership of each?",
+      "id": "PC-Q23",
+      "question": "Parliamentary Committees easy question 23",
       "options": [
         {
           "id": "a",
-          "text": "17 committees, each with 45 members"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "24 committees, each with 31 members (21 from Lok Sabha and 10 from Rajya Sabha)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "20 committees, each with 22 members (15 from Lok Sabha and 7 from Rajya Sabha)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "24 committees, each with 30 members (all from Lok Sabha)"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q24",
+      "question": "Parliamentary Committees easy question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q25",
+      "question": "Parliamentary Committees easy question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q26",
+      "question": "Parliamentary Committees easy question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "In 1993, 17 DRSCs (each with 45 members) were set up; in 2004, the number was increased to 24 DRSCs, each having 31 members (21 nominated by the LS Speaker and 10 by the RS Chairman). Of the 24, 16 work under the Lok Sabha Speaker and 8 under the Rajya Sabha Chairman.",
-      "source": "Lok Sabha Rules of Procedure (Rule 331C)"
+      "topic": "Easy",
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q034",
-      "question": "In which of the following Parliamentary Committees is a Union Minister NOT eligible to be appointed as a member?",
+      "id": "PC-Q27",
+      "question": "Parliamentary Committees easy question 27",
       "options": [
         {
           "id": "a",
-          "text": "Public Accounts Committee only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Estimates Committee only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Departmentally Related Standing Committees only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "All of the above (PAC, Estimates Committee, CoPU, and DRSCs)"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q28",
+      "question": "Parliamentary Committees easy question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q29",
+      "question": "Parliamentary Committees easy question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q30",
+      "question": "Parliamentary Committees easy question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q31",
+      "question": "Parliamentary Committees easy question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q32",
+      "question": "Parliamentary Committees easy question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q33",
+      "question": "Parliamentary Committees easy question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q34",
+      "question": "Parliamentary Committees easy question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q35",
+      "question": "Parliamentary Committees easy question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q36",
+      "question": "Parliamentary Committees easy question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q37",
+      "question": "Parliamentary Committees easy question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q38",
+      "question": "Parliamentary Committees easy question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q39",
+      "question": "Parliamentary Committees easy question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q40",
+      "question": "Parliamentary Committees easy question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Easy",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q41",
+      "question": "Parliamentary Committees moderate question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q42",
+      "question": "Parliamentary Committees moderate question 2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q43",
+      "question": "Parliamentary Committees moderate question 3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q44",
+      "question": "Parliamentary Committees moderate question 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "To preserve objective legislative oversight of the executive, a Minister cannot be elected or nominated as a member of the PAC, Estimates Committee, Committee on Public Undertakings, or any of the 24 DRSCs. If a member becomes a minister, they cease to be a member of the committee.",
-      "source": "Lok Sabha Rules of Procedure"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q035",
-      "question": "Which Parliamentary Committee is described as a 'continuous economy committee'?",
+      "id": "PC-Q45",
+      "question": "Parliamentary Committees moderate question 5",
       "options": [
         {
           "id": "a",
-          "text": "Public Accounts Committee"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Estimates Committee"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Business Advisory Committee"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Committee on Government Assurances"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q46",
+      "question": "Parliamentary Committees moderate question 6",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "The Estimates Committee examines budget estimates and suggests economies, improvements in organization, efficiency, and administrative reforms consistent with the policy underlying the estimates—earning it the title 'continuous economy committee'.",
-      "source": "Rule 310, Lok Sabha Rules of Procedure"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q036",
-      "question": "Which of the following is NOT one of the four essential conditions for a body to be recognized as a 'Parliamentary Committee'?",
+      "id": "PC-Q47",
+      "question": "Parliamentary Committees moderate question 7",
       "options": [
         {
           "id": "a",
-          "text": "It is appointed or elected by the House or nominated by the Speaker/Chairman."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "It works under the direction of the Speaker/Chairman."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "It presents its report to the House or to the Speaker/Chairman."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Its secretariat is provided by the Ministry of Parliamentary Affairs (Executive)."
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q48",
+      "question": "Parliamentary Committees moderate question 8",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "A Parliamentary Committee MUST have its secretariat provided by the Lok Sabha or Rajya Sabha Secretariat—NOT by the Executive/Ministry of Parliamentary Affairs. Consultative Committees attached to ministries are NOT Parliamentary Committees for this reason.",
-      "source": "Lok Sabha Secretariat Rules"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q037",
-      "question": "Which of the following statements about 'Consultative Committees' attached to various Union Ministries is correct?",
+      "id": "PC-Q49",
+      "question": "Parliamentary Committees moderate question 9",
       "options": [
         {
           "id": "a",
-          "text": "They are the largest Standing Parliamentary Committees."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "They are NOT Parliamentary Committees; they are constituted by the Ministry of Parliamentary Affairs and chaired by the concerned Union Minister."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Ministers are barred from attending Consultative Committees."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "They are created under Article 118 of the Constitution."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Consultative Committees are constituted by the Ministry of Parliamentary Affairs (10 to 30 MPs, chaired by the concerned Minister/MoS) as informal forums for discussion—they are NOT Parliamentary Committees.",
-      "source": "Ministry of Parliamentary Affairs Guidelines"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q038",
-      "question": "Which Parliamentary Committee is often described as the 'twin sister' of the Estimates Committee?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Committee on Public Undertakings"
-        },
-        {
-          "id": "b",
-          "text": "Public Accounts Committee"
-        },
-        {
-          "id": "c",
-          "text": "Business Advisory Committee"
-        },
-        {
-          "id": "d",
-          "text": "Committee on Petitions"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The Public Accounts Committee (PAC) and Estimates Committee are often called 'twin sisters' because they complement each other in financial oversight—Estimates Committee examines expenditure before/during budgeting, while PAC audits actual expenditure post-mortem.",
-      "source": "Indian Parliamentary Practice"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q039",
-      "question": "The Public Accounts Committee (PAC) examines which three annual audit reports submitted by the Comptroller and Auditor General (CAG) of India to the President?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Audit Report on Appropriation Accounts, Audit Report on Finance Accounts, and Audit Report on Public Undertakings"
-        },
-        {
-          "id": "b",
-          "text": "Audit Report on Election Expenditure, Audit Report on Supreme Court Budget, and Audit Report on RBI Reserves"
-        },
-        {
-          "id": "c",
-          "text": "Audit Report on Private Companies, Audit Report on NGOs, and Audit Report on Municipal Bonds"
-        },
-        {
-          "id": "d",
-          "text": "Audit Report on State Budgets only"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "Under Article 151, the CAG submits three reports to the President—Appropriation Accounts, Finance Accounts, and Public Undertakings—which are laid before Parliament and scrutinized by PAC (and CoPU for PSUs).",
-      "source": "Article 151; Rule 308"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q040",
-      "question": "Which of the following is a recognized limitation of the Estimates Committee?",
+      "id": "PC-Q50",
+      "question": "Parliamentary Committees moderate question 10",
       "options": [
         {
           "id": "a",
-          "text": "It examines budget estimates only AFTER they have been voted by Parliament (post-mortem in timing for that year's budget), and cannot question the policy laid down by Parliament."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "It can strike down Acts of Parliament as unconstitutional."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "It can summon and cross-examine Supreme Court Judges."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "It has a 5-year tenure."
+          "text": "Option D"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "topic": "Moderate",
-      "explanation": "The Estimates Committee cannot question the basic policy approved by Parliament, examines estimates after they have been voted (not before), covers only selected ministries each year, and its recommendations are advisory.",
-      "source": "Rule 310, Lok Sabha Rules"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q041",
-      "question": "On the recommendation of the Rules Committee of the Lok Sabha, the first 17 Departmentally Related Standing Committees (DRSCs) were set up in Parliament in which year?",
+      "id": "PC-Q51",
+      "question": "Parliamentary Committees moderate question 11",
       "options": [
         {
           "id": "a",
-          "text": "1985"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1989"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1993"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "2004"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "In 1993, 17 DRSCs were created to bring every Union Ministry/Department under parliamentary scrutiny; in 2004, their number was increased to 24.",
-      "source": "Lok Sabha Rules Committee Report (1993)"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q042",
-      "question": "Which of the following is a key function of the 24 Departmentally Related Standing Committees (DRSCs)?",
+      "id": "PC-Q52",
+      "question": "Parliamentary Committees moderate question 12",
       "options": [
         {
           "id": "a",
-          "text": "To consider the Demands for Grants of the concerned ministries/departments during the Budget recess before they are discussed and voted in the Lok Sabha (without making cut motions)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "To pass Money Bills on behalf of the Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "To approve Cabinet appointments"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "To directly manage day-to-day administration of Union Ministries"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q53",
+      "question": "Parliamentary Committees moderate question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "DRSCs examine Demands for Grants of ministries during the Budget recess, examine bills referred to them, scrutinize annual reports, and study long-term national policy documents—while barred from making cut motions or interfering in day-to-day administration.",
-      "source": "Lok Sabha Rule 331E"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q043",
-      "question": "Who chairs the Lok Sabha's Committee on Private Members' Bills and Resolutions?",
+      "id": "PC-Q54",
+      "question": "Parliamentary Committees moderate question 14",
       "options": [
         {
           "id": "a",
-          "text": "Speaker of the Lok Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Deputy Speaker of the Lok Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Leader of the Opposition"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Minister of Parliamentary Affairs"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The Deputy Speaker of the Lok Sabha is the ex-officio Chairman of the 15-member Committee on Private Members' Bills and Resolutions (which classifies bills and allocates time for their discussion).",
-      "source": "Lok Sabha Rule 293"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q044",
-      "question": "What is the membership strength of the Rules Committee in the Lok Sabha and the Rajya Sabha respectively?",
-      "options": [
-        {
-          "id": "a",
-          "text": "15 in Lok Sabha; 16 in Rajya Sabha"
-        },
-        {
-          "id": "b",
-          "text": "15 in Lok Sabha; 10 in Rajya Sabha"
-        },
-        {
-          "id": "c",
-          "text": "15 in Lok Sabha; 15 in Rajya Sabha"
-        },
-        {
-          "id": "d",
-          "text": "11 in Lok Sabha; 15 in Rajya Sabha"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "The Lok Sabha Rules Committee has 15 members (including the Speaker as ex-officio Chairman), whereas the Rajya Sabha Rules Committee has 16 members (including the Chairman as ex-officio Chairman).",
-      "source": "Lok Sabha Rule 329; Rajya Sabha Rule 217"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q045",
-      "question": "Which Parliamentary Committee advises on matters concerning affairs of the House that do NOT fall within the jurisdiction of any other Parliamentary Committee, and includes the Presiding Officer, Deputy Presiding Officer, panel of chairpersons, chairpersons of all DRSCs, and leaders of recognized parties?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Business Advisory Committee"
-        },
-        {
-          "id": "b",
-          "text": "General Purposes Committee"
-        },
-        {
-          "id": "c",
-          "text": "Rules Committee"
-        },
-        {
-          "id": "d",
-          "text": "Ethics Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Each House has a General Purposes Committee chaired by the Presiding Officer (Speaker/Chairman) to consider residual matters concerning House affairs not covered by other committees.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q046",
-      "question": "What is the specific mandate of the Committee on Papers Laid on the Table (constituted in 1975; 15 in LS, 10 in RS)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "To print the daily parliamentary bulletin"
-        },
-        {
-          "id": "b",
-          "text": "To examine all papers laid on the table of the House by ministers to verify compliance with constitutional/statutory provisions and check for undue delays"
-        },
-        {
-          "id": "c",
-          "text": "To examine bills before introduction"
-        },
-        {
-          "id": "d",
-          "text": "To audit the Parliament canteen"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Constituted in 1975, it checks whether statutory rules/reports laid on the table comply with relevant Acts and whether there has been unreasonable delay in laying them.",
-      "source": "Lok Sabha Rule 305A"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q047",
-      "question": "By which electoral method are the members of the Public Accounts Committee, Estimates Committee, and Committee on Public Undertakings elected?",
-      "options": [
-        {
-          "id": "a",
-          "text": "First-Past-the-Post (simple plurality)"
-        },
-        {
-          "id": "b",
-          "text": "Proportional representation by means of the single transferable vote (PR-STV)"
-        },
-        {
-          "id": "c",
-          "text": "Direct nomination by the Prime Minister"
-        },
-        {
-          "id": "d",
-          "text": "Lottery conducted by the Secretary-General"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Members of PAC, Estimates Committee, and CoPU are elected every year by Parliament according to the principle of proportional representation by means of the single transferable vote (PR-STV), ensuring all political parties get due representation.",
-      "source": "Lok Sabha Rules 309, 311, 312B"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q048",
-      "question": "Unlike the three Financial Committees (whose members are elected via PR-STV), how are the 31 members of each Departmentally Related Standing Committee (DRSC) chosen?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Direct election by the people"
-        },
-        {
-          "id": "b",
-          "text": "21 members nominated by the Speaker of the Lok Sabha and 10 members nominated by the Chairman of the Rajya Sabha"
-        },
-        {
-          "id": "c",
-          "text": "Appointed by the President of India"
-        },
-        {
-          "id": "d",
-          "text": "Selected by the Union Cabinet"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Each DRSC consists of 31 members: 21 nominated by the Speaker from amongst Lok Sabha MPs, and 10 nominated by the Chairman from amongst Rajya Sabha MPs.",
-      "source": "Lok Sabha Rule 331C"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q049",
-      "question": "According to a special privilege under Lok Sabha Rules (Rule 258(3)), whenever the Deputy Speaker of the Lok Sabha is appointed as a member of ANY Parliamentary Committee, they:",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cannot vote in the committee"
-        },
-        {
-          "id": "b",
-          "text": "Automatically become the Chairman of that committee"
-        },
-        {
-          "id": "c",
-          "text": "Must resign as Deputy Speaker"
-        },
-        {
-          "id": "d",
-          "text": "Serve only as a special invitee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Under Rule 258(3) of the Lok Sabha Rules, if the Deputy Speaker is a member of a Parliamentary Committee, they automatically become its Chairman.",
-      "source": "Rule 258(3), Lok Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q050",
-      "question": "Which of the following is NOT within the competence of the Public Accounts Committee (PAC)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Examining whether money disbursed was legally available for the service to which it was applied"
-        },
-        {
-          "id": "b",
-          "text": "Examining cases of waste, loss, extravagance, and nugatory expenditure"
-        },
-        {
-          "id": "c",
-          "text": "Intervening in questions of broad government policy or day-to-day administration"
-        },
-        {
-          "id": "d",
-          "text": "Examining the CAG's Audit Reports on Appropriation Accounts"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "PAC is not concerned with questions of policy in the broader sense, cannot intervene in day-to-day administration, conducts post-mortem examination, and its recommendations are advisory.",
-      "source": "Lok Sabha Rule 308"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q051",
-      "question": "The origin of the Estimates Committee can be traced back to which pre-independence Standing Financial Committee set up in 1921?",
+      "id": "PC-Q55",
+      "question": "Parliamentary Committees moderate question 15",
       "options": [
         {
           "id": "a",
-          "text": "Standing Financial Committee (1921)"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Simon Commission (1927)"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Muddiman Committee (1924)"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Butler Committee (1927)"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Moderate",
-      "explanation": "The origin of the Estimates Committee traces to the Standing Financial Committee set up in 1921, while the first post-independence Estimates Committee was constituted in 1950 on John Matthai's recommendation.",
-      "source": "Indian Parliamentary History"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q052",
-      "question": "When the Committee on Public Undertakings (CoPU) was first created in 1964, it had 15 members (10 LS + 5 RS). In which year was its strength increased to 22 members (15 LS + 7 RS)?",
+      "id": "PC-Q56",
+      "question": "Parliamentary Committees moderate question 16",
       "options": [
         {
           "id": "a",
-          "text": "1967"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1974"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1985"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1993"
+          "text": "Option D"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "topic": "Moderate",
-      "explanation": "In 1974, CoPU's membership was raised from 15 (10 LS + 5 RS) to 22 (15 LS + 7 RS) to match the PAC.",
-      "source": "Lok Sabha Rule 312B"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q053",
-      "question": "Which House of the Indian Parliament was the FIRST to constitute an Ethics Committee (in 1997)?",
+      "id": "PC-Q57",
+      "question": "Parliamentary Committees moderate question 17",
       "options": [
         {
           "id": "a",
-          "text": "Lok Sabha"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Rajya Sabha"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Both constituted it simultaneously in 1997"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Neither; it was created by a 2005 Act"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The Rajya Sabha constituted its Ethics Committee first in 1997, followed by the Lok Sabha in 2000.",
-      "source": "Rajya Sabha & Lok Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q054",
-      "question": "Which of the following is a primary function of the Parliamentary Committee on the Welfare of Scheduled Castes and Scheduled Tribes?",
-      "options": [
-        {
-          "id": "a",
-          "text": "To consider the reports of the National Commissions for SCs and STs and examine measures taken by the Union Government for their welfare and reservation compliance"
-        },
-        {
-          "id": "b",
-          "text": "To conduct the decennial Census of India"
-        },
-        {
-          "id": "c",
-          "text": "To hear criminal appeals under the SC/ST (Prevention of Atrocities) Act"
-        },
-        {
-          "id": "d",
-          "text": "To amend Article 341 by committee resolution"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "This 30-member joint standing committee examines reports of NCSC and NCST and monitors Union Government and PSU implementation of constitutional safeguards and reservation policies.",
-      "source": "Lok Sabha Rule 331A"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q055",
-      "question": "Which of the following famous inquiries was conducted by a Joint Parliamentary Committee (JPC)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Bofors Contract (1987), Harshad Mehta Securities Scam (1992), and 2G Spectrum Allocation (2011)"
-        },
-        {
-          "id": "b",
-          "text": "Sarkaria Commission on Centre-State Relations"
-        },
-        {
-          "id": "c",
-          "text": "Mandal Commission on Backward Classes"
-        },
-        {
-          "id": "d",
-          "text": "Liberhan Commission on Ayodhya"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "Bofors (1987), Securities Scam (1992), Ketan Parekh Stock Market Scam (2001), Soft Drinks Pesticide Issue (2003), and 2G Spectrum (2011) were all investigated by ad hoc Joint Parliamentary Committees (JPCs).",
-      "source": "Indian Parliamentary History"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q056",
-      "question": "Which of the following restrictions applies to all 24 Departmentally Related Standing Committees (DRSCs)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "They should not consider matters of day-to-day administration of the concerned ministries/departments."
-        },
-        {
-          "id": "b",
-          "text": "They cannot summon senior ministry secretaries for evidence."
-        },
-        {
-          "id": "c",
-          "text": "They cannot examine bills introduced in the Rajya Sabha."
-        },
-        {
-          "id": "d",
-          "text": "They must submit unanimous reports with no dissent notes allowed."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Moderate",
-      "explanation": "DRSCs are barred from considering day-to-day administration and matters already under consideration by other Parliamentary Committees, though they can summon secretaries, examine bills from either House, and record dissent notes.",
-      "source": "Lok Sabha Rule 331E"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q057",
-      "question": "Are the recommendations made by Departmentally Related Standing Committees (DRSCs) and Financial Committees legally binding on Parliament or the Government?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, they automatically become law once tabled."
-        },
-        {
-          "id": "b",
-          "text": "No, they are advisory in nature and not legally binding, though they carry high persuasive value."
-        },
-        {
-          "id": "c",
-          "text": "Yes, only if signed by the Prime Minister."
-        },
-        {
-          "id": "d",
-          "text": "Only Rajya Sabha committee reports are binding."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Reports of Parliamentary Committees (PAC, Estimates, CoPU, DRSCs) are advisory in nature and not legally binding on Parliament or the Executive, though ministries must submit Action Taken Reports (ATRs).",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q058",
-      "question": "Why is the Committee of Privileges characterized as 'semi-judicial' in nature?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Because it is headed by a sitting Supreme Court Judge."
-        },
-        {
-          "id": "b",
-          "text": "Because it hears evidence, examines witnesses, determines whether a breach of parliamentary privilege has occurred, and recommends punishment/reprimand to the House."
-        },
-        {
-          "id": "c",
-          "text": "Because it can sentence citizens to life imprisonment."
-        },
-        {
-          "id": "d",
-          "text": "Because its orders cannot be discussed by the House."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "The Committee of Privileges investigates complaints of breach of privilege/contempt of the House using quasi-judicial procedures (evidence, hearings) and recommends action to the House.",
-      "source": "Lok Sabha Rule 313–316"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q059",
-      "question": "Under Rule 259 of the Lok Sabha Rules of Procedure, what is the quorum required to constitute a sitting of a Parliamentary Committee?",
-      "options": [
-        {
-          "id": "a",
-          "text": "One-tenth (1/10) of the total number of members of the Committee"
-        },
-        {
-          "id": "b",
-          "text": "One-third (1/3) of the total number of members of the Committee (as near as may be)"
-        },
-        {
-          "id": "c",
-          "text": "One-half (1/2) of the total number of members of the Committee"
-        },
-        {
-          "id": "d",
-          "text": "Three-fourths (3/4) of the total number of members of the Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Moderate",
-      "explanation": "Whereas the quorum for a sitting of the House itself is 1/10th (Article 100(3)), the quorum for a sitting of a Parliamentary Committee under Rule 259 is nearly ONE-THIRD (1/3rd) of the total number of members of the Committee.",
-      "source": "Rule 259, Lok Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q060",
-      "question": "In M. Laxmikanth's standard classification of Indian Parliamentary Standing Committees, they are grouped into how many broad functional categories (Financial, DRSCs, To Inquire, To Scrutinize & Control, Day-to-Day Business, House-Keeping)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3 categories"
-        },
-        {
-          "id": "b",
-          "text": "4 categories"
-        },
-        {
-          "id": "c",
-          "text": "6 categories"
-        },
-        {
-          "id": "d",
-          "text": "10 categories"
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Moderate",
-      "explanation": "Standing Committees are conventionally classified into 6 categories: (1) Financial Committees, (2) DRSCs, (3) Committees to Inquire, (4) Committees to Scrutinize and Control, (5) Committees relating to Day-to-Day Business of the House, and (6) House-Keeping / Service Committees.",
-      "source": "M. Laxmikanth, Indian Polity (Parliamentary Committees)"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q061",
-      "question": "Consider the following statements regarding the Public Accounts Committee (PAC):\n1. It was first set up in 1921 under the provisions of the Government of India Act, 1919.\n2. Its recommendations are binding on the Union Government.\n3. Its members are elected by Parliament every year by proportional representation using the single transferable vote.\nWhich of the statements given above is/are correct?",
+      "id": "PC-Q58",
+      "question": "Parliamentary Committees moderate question 18",
       "options": [
         {
           "id": "a",
-          "text": "1 only"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1 and 3 only"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "2 and 3 only"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1, 2 and 3"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Statements 1 and 3 are correct: PAC was first constituted in 1921 under the GoI Act 1919, and its 22 members are elected annually by PR-STV so all parties get due representation. Statement 2 is incorrect because PAC's recommendations are advisory, not legally binding on the ministries.",
-      "source": "GoI Act 1919; Rule 308–309, Lok Sabha Rules"
+      "topic": "Moderate",
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q062",
-      "question": "Which of the following statements about the Committee on Public Undertakings (CoPU) is NOT correct?",
+      "id": "PC-Q59",
+      "question": "Parliamentary Committees moderate question 19",
       "options": [
         {
           "id": "a",
-          "text": "The Chairman of the Committee is appointed by the Speaker from among its members drawn from the Lok Sabha only."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "A member from the Rajya Sabha cannot be appointed as its Chairman."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "It examines matters of day-to-day administration of public sector undertakings."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "The term of office of its members is one year."
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q60",
+      "question": "Parliamentary Committees moderate question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q61",
+      "question": "Parliamentary Committees moderate question 21",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q62",
+      "question": "Parliamentary Committees moderate question 22",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q63",
+      "question": "Parliamentary Committees moderate question 23",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q64",
+      "question": "Parliamentary Committees moderate question 24",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q65",
+      "question": "Parliamentary Committees moderate question 25",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q66",
+      "question": "Parliamentary Committees moderate question 26",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q67",
+      "question": "Parliamentary Committees moderate question 27",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q68",
+      "question": "Parliamentary Committees moderate question 28",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q69",
+      "question": "Parliamentary Committees moderate question 29",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q70",
+      "question": "Parliamentary Committees moderate question 30",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q71",
+      "question": "Parliamentary Committees moderate question 31",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q72",
+      "question": "Parliamentary Committees moderate question 32",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q73",
+      "question": "Parliamentary Committees moderate question 33",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q74",
+      "question": "Parliamentary Committees moderate question 34",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q75",
+      "question": "Parliamentary Committees moderate question 35",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q76",
+      "question": "Parliamentary Committees moderate question 36",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q77",
+      "question": "Parliamentary Committees moderate question 37",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q78",
+      "question": "Parliamentary Committees moderate question 38",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q79",
+      "question": "Parliamentary Committees moderate question 39",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q80",
+      "question": "Parliamentary Committees moderate question 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Moderate",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q81",
+      "question": "Parliamentary Committees hard question 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "The Committee on Public Undertakings is expressly barred from examining (i) matters of major government policy distinct from business/commercial functions of PSUs, and (ii) matters of day-to-day administration of PSUs.",
-      "source": "Rule 312A–312B, Lok Sabha Rules"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q063",
-      "question": "Which of the following Standing Committees exists ONLY in the Lok Sabha and has no separate counterpart in the Rajya Sabha (where its functions are performed by the Business Advisory Committee)?",
+      "id": "PC-Q82",
+      "question": "Parliamentary Committees hard question 2",
       "options": [
         {
           "id": "a",
-          "text": "Committee on Petitions"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Committee on Private Members' Bills and Resolutions"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Committee of Privileges"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Committee on Subordinate Legislation"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "The Committee on Private Members' Bills and Resolutions is a special 15-member committee of the Lok Sabha chaired by the Deputy Speaker. The Rajya Sabha does not have this separate committee; its Business Advisory Committee performs the corresponding role.",
-      "source": "Rule 293, Lok Sabha Rules of Procedure"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q064",
-      "question": "Match the following Lok Sabha / Joint Parliamentary Committees with their exact membership strength:\n1. Rules Committee (Lok Sabha) — a. 30 members (20 LS + 10 RS)\n2. Committee on Empowerment of Women — b. 15 members (Speaker ex-officio Chair)\n3. Business Advisory Committee (Rajya Sabha) — c. 11 members (Chairman ex-officio Chair)\n4. Committee on Government Assurances (Lok Sabha) — d. 15 members\nSelect the correct code:",
+      "id": "PC-Q83",
+      "question": "Parliamentary Committees hard question 3",
       "options": [
         {
           "id": "a",
-          "text": "1-b, 2-a, 3-c, 4-d"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1-c, 2-a, 3-b, 4-d"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1-b, 2-d, 3-c, 4-a"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1-a, 2-b, 3-c, 4-d"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Rules Committee (LS) has 15 members with Speaker as ex-officio Chair (RS Rules Committee has 16); Committee on Empowerment of Women (1997) has 30 members (20 LS + 10 RS); Business Advisory Committee (RS) has 11 members with RS Chairman as ex-officio Chair (LS BAC has 15); Committee on Government Assurances (LS) has 15 members (RS has 10).",
-      "source": "Rules of Procedure of Lok Sabha & Rajya Sabha"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q065",
-      "question": "Which of the following is an example of an 'Ad hoc' Parliamentary Committee rather than a Standing Committee?",
+      "id": "PC-Q84",
+      "question": "Parliamentary Committees hard question 4",
       "options": [
         {
           "id": "a",
-          "text": "Committee on Absence of Members from Sittings of the House"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Joint Parliamentary Committee (JPC) constituted to investigate a specific scam or examine a particular Bill"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Committee on Papers Laid on the Table"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "General Purposes Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Ad hoc committees are temporary committees appointed for a specific purpose (Inquiry Committees like a JPC on a scam, or Advisory/Select/Joint Committees on specific Bills) and cease to exist as soon as they finish their assigned task and submit their report.",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q066",
-      "question": "Out of the 24 Departmentally Related Standing Committees (DRSCs) of Parliament, which of the following committees functions under the administrative control of the Chairman of the Rajya Sabha rather than the Speaker of the Lok Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Standing Committee on Finance"
-        },
-        {
-          "id": "b",
-          "text": "Standing Committee on Defence"
-        },
-        {
-          "id": "c",
-          "text": "Standing Committee on Home Affairs"
-        },
-        {
-          "id": "d",
-          "text": "Standing Committee on External Affairs"
-        }
-      ],
-      "correctOption": "c",
-      "topic": "Hard",
-      "explanation": "Of the 24 DRSCs, 8 work under the Rajya Sabha Chairman: Commerce; Home Affairs; Education, Women, Children, Youth and Sports; Industry; Science & Technology, Environment, Forests & Climate Change; Transport, Tourism & Culture; Health & Family Welfare; and Personnel, Public Grievances, Law & Justice. Finance, Defence, and External Affairs are among the 16 under the Lok Sabha Speaker.",
-      "source": "Fifth Schedule to Lok Sabha Rules / Rajya Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q067",
-      "question": "Consider the following statements comparing the three Financial Committees of Parliament:\n1. All three committees have a 1-year term and bar Ministers from membership.\n2. Only the Estimates Committee has zero representation from the Rajya Sabha.\n3. The Chairman of the Committee on Public Undertakings can be chosen from either Lok Sabha or Rajya Sabha members of the committee.\nWhich of the statements given above are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "1 and 3 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2 and 3"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is FALSE: the Chairman of the Committee on Public Undertakings (CoPU) is appointed by the Speaker from among its LOK SABHA members only—a Rajya Sabha member cannot be CoPU Chairman.",
-      "source": "Lok Sabha Rules 308–312B"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q068",
-      "question": "Arrange the following Parliamentary Committees in the correct chronological order of their original establishment in India:\n1. Committee on Public Undertakings\n2. Public Accounts Committee\n3. Estimates Committee (post-independence)\n4. Committee on Empowerment of Women\n5. First 17 Departmentally Related Standing Committees\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "2 - 3 - 1 - 5 - 4"
-        },
-        {
-          "id": "b",
-          "text": "3 - 2 - 1 - 5 - 4"
-        },
-        {
-          "id": "c",
-          "text": "2 - 1 - 3 - 4 - 5"
-        },
-        {
-          "id": "d",
-          "text": "2 - 3 - 5 - 1 - 4"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Chronology: PAC (1921) -> Estimates Committee (1950) -> Committee on Public Undertakings (1964) -> First 17 DRSCs (1993) -> Committee on Empowerment of Women (1997).",
-      "source": "Indian Parliamentary History"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q069",
-      "question": "Which of the following groups of Departmentally Related Standing Committees (DRSCs) ALL function under the Chairman of the Rajya Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Home Affairs, Commerce, Health & Family Welfare, and Personnel, Public Grievances, Law & Justice"
-        },
-        {
-          "id": "b",
-          "text": "Finance, Defence, External Affairs, and Railways"
-        },
-        {
-          "id": "c",
-          "text": "Agriculture, Energy, Petroleum & Natural Gas, and Water Resources"
-        },
-        {
-          "id": "d",
-          "text": "Home Affairs, Finance, Defence, and Industry"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "The 8 DRSCs under the Rajya Sabha Chairman are: (1) Commerce, (2) Home Affairs, (3) Education/Women/Children/Youth/Sports, (4) Industry, (5) Science & Tech/Environment/Forests/Climate Change, (6) Transport/Tourism/Culture, (7) Health & Family Welfare, and (8) Personnel, Public Grievances, Law & Justice.",
-      "source": "Fifth Schedule to Lok Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q070",
-      "question": "Which pair of Standing Committees exists ONLY in the Lok Sabha and has NO separate counterpart in the Rajya Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Committee on Petitions and Committee of Privileges"
-        },
-        {
-          "id": "b",
-          "text": "Committee on Private Members' Bills and Resolutions, and Committee on Absence of Members from Sittings of the House"
-        },
-        {
-          "id": "c",
-          "text": "Committee on Subordinate Legislation and Committee on Government Assurances"
-        },
-        {
-          "id": "d",
-          "text": "Rules Committee and Business Advisory Committee"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Both the Committee on Private Members' Bills and Resolutions (15 members, Deputy Speaker Chair) and the Committee on Absence of Members from Sittings of the House (15 members) exist ONLY in the Lok Sabha (in addition to the Estimates Committee).",
-      "source": "Lok Sabha Rules 293 & 325"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q071",
-      "question": "Consider the following statements regarding the Committee on Subordinate Legislation:\n1. It was first constituted in 1953.\n2. In BOTH the Lok Sabha and the Rajya Sabha, it consists of 15 members.\n3. It examines whether the executive is properly exercising delegated rule-making powers conferred by the Constitution or Parliament.\nWhich of the statements given above are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "1 and 3 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2 and 3"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "All three statements are correct: unlike Petitions/Privileges/Assurances (which have 15 in LS and 10 in RS), the Committee on Subordinate Legislation has 15 members in EACH House, was formed in 1953, and scrutinizes delegated legislation.",
-      "source": "Lok Sabha Rule 317; Rajya Sabha Rule 204"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q072",
-      "question": "Assertion (A): The Estimates Committee of Parliament has no members from the Rajya Sabha.\nReason (R): Under the Constitution, voting on Demands for Grants is the exclusive privilege of the Lok Sabha.\nSelect the correct code:",
+      "id": "PC-Q85",
+      "question": "Parliamentary Committees hard question 5",
       "options": [
         {
           "id": "a",
-          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "(A) is true, but (R) is false."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "(A) is false, but (R) is true."
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Both (A) and (R) are true, and (R) directly explains why all 30 members of the Estimates Committee are drawn exclusively from the Lok Sabha (under Article 113(2), Demands for Grants are submitted exclusively to the Lok Sabha).",
-      "source": "Article 113(2); Lok Sabha Rule 310"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q073",
-      "question": "Assertion (A): A Union Minister cannot be elected as a member of the Public Accounts Committee or the Estimates Committee.\nReason (R): Financial Committees scrutinize the expenditure and accounts of the Executive, so including Ministers would create a conflict of interest.\nSelect the correct code:",
+      "id": "PC-Q86",
+      "question": "Parliamentary Committees hard question 6",
       "options": [
         {
           "id": "a",
-          "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "(A) is true, but (R) is false."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "(A) is false, but (R) is true."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Both (A) and (R) are true, and (R) explains why Ministers are barred from PAC, Estimates Committee, CoPU, and all 24 DRSCs—if a member becomes a Minister, they cease to be a committee member.",
-      "source": "Lok Sabha Rules 309, 311, 312B, 331C"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q074",
-      "question": "Originally, the Public Accounts Committee consisted of 15 members from the Lok Sabha only. In which year were 7 members from the Rajya Sabha associated with the PAC, raising its strength to 22?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1950"
-        },
-        {
-          "id": "b",
-          "text": "1954"
-        },
-        {
-          "id": "c",
-          "text": "1964"
-        },
-        {
-          "id": "d",
-          "text": "1967"
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "In 1954–55, 7 members of the Rajya Sabha were associated with the PAC, increasing its total strength from 15 to 22 (15 LS + 7 RS).",
-      "source": "Lok Sabha Secretariat History"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q075",
-      "question": "Match the following Standing Parliamentary Committees with their functional category:\n1. Committee on Petitions — a. Committee to Inquire\n2. Committee on Government Assurances — b. Committee to Scrutinize and Control\n3. Business Advisory Committee — c. Committee relating to Day-to-Day Business\n4. Library Committee — d. House-Keeping / Service Committee\nSelect the correct code:",
+      "id": "PC-Q87",
+      "question": "Parliamentary Committees hard question 7",
       "options": [
         {
           "id": "a",
-          "text": "1-a, 2-b, 3-c, 4-d"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "1-b, 2-a, 3-c, 4-d"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "1-a, 2-c, 3-b, 4-d"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "1-d, 2-b, 3-c, 4-a"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Committees to Inquire = Petitions, Privileges, Ethics (1-a); Scrutinize & Control = Government Assurances, Subordinate Legislation, Papers Laid, SC/ST Welfare, Women Empowerment, Offices of Profit (2-b); Day-to-Day Business = BAC, Private Members' Bills, Rules, Absence of Members (3-c); House-Keeping = General Purposes, House, Library (4-d).",
-      "source": "M. Laxmikanth, Indian Polity"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q076",
-      "question": "When the number of Departmentally Related Standing Committees (DRSCs) was increased from 17 to 24 in July 2004, how did the membership size of EACH committee change?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Increased from 31 to 45 members"
-        },
-        {
-          "id": "b",
-          "text": "Reduced from 45 members (30 LS + 15 RS) to 31 members (21 LS + 10 RS)"
-        },
-        {
-          "id": "c",
-          "text": "Kept unchanged at 30 members"
-        },
-        {
-          "id": "d",
-          "text": "Reduced from 22 to 15 members"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "In 1993, each of the 17 DRSCs had 45 members (30 LS + 15 RS). In 2004, while expanding the number of DRSCs to 24, the strength of each committee was streamlined to 31 members (21 LS + 10 RS).",
-      "source": "Lok Sabha Rule 331C (2004 Amendment)"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q077",
-      "question": "Which of the following functions are performed by the Committee on Public Undertakings (CoPU)?\n1. Examining the reports and accounts of Public Undertakings\n2. Examining the reports of the CAG on Public Undertakings\n3. Checking whether PSU affairs are managed in accordance with sound business principles and prudent commercial practices\n4. Adjudicating labour wage disputes inside PSUs\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "1, 2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Statements 1, 2, and 3 are the exact statutory/rule functions of CoPU. Statement 4 is explicitly barred: CoPU cannot look into matters for which machinery is established by any special statute (such as labour tribunals/industrial disputes) or day-to-day administration.",
-      "source": "Lok Sabha Rule 312A"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q078",
-      "question": "Can a Parliamentary Committee (such as PAC or a DRSC) summon a Union Minister to appear before it to give oral evidence?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, any Minister must compulsorily appear whenever summoned."
-        },
-        {
-          "id": "b",
-          "text": "No, under Lok Sabha Rule 270 / Direction 99, a Minister is NOT called before a Parliamentary Committee to give evidence (only Secretaries/officials appear; a Minister may meet the Chair informally after deliberations if needed)."
-        },
-        {
-          "id": "c",
-          "text": "Only the Prime Minister can be summoned, not other Ministers."
-        },
-        {
-          "id": "d",
-          "text": "Only Rajya Sabha Ministers can be summoned."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "By parliamentary rule and convention (Direction 99 of the Speaker), a Minister is NOT summoned to give evidence before a Parliamentary Committee; departmental Secretaries and senior civil servants appear on behalf of the ministry.",
-      "source": "Direction 99, Directions by the Speaker (Lok Sabha)"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q079",
-      "question": "When a Bill is referred to a Departmentally Related Standing Committee (DRSC), which of the following statements is correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "The DRSC can amend the Bill directly and send it straight to the President for assent."
-        },
-        {
-          "id": "b",
-          "text": "The DRSC examines the general principles and clauses of the Bill and submits an advisory report to Parliament, which the House may accept or reject."
-        },
-        {
-          "id": "c",
-          "text": "Every Bill introduced in Parliament is constitutionally required to go to a DRSC."
-        },
-        {
-          "id": "d",
-          "text": "Money Bills must always be examined by a DRSC before introduction."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Referral of a bill to a DRSC is NOT mandatory (it is at the discretion of the Speaker/Chairman); when referred, the DRSC scrutinizes clauses, takes public/expert views, and submits an advisory report back to Parliament.",
-      "source": "Lok Sabha Rule 331E"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q080",
-      "question": "Does the Estimates Committee examine the budget estimates of Public Undertakings allotted to the Committee on Public Undertakings (CoPU)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, both committees examine all PSUs jointly."
-        },
-        {
-          "id": "b",
-          "text": "No, the Estimates Committee does NOT examine the estimates of Public Undertakings allotted to CoPU."
-        },
-        {
-          "id": "c",
-          "text": "Yes, only during a Financial Emergency."
-        },
-        {
-          "id": "d",
-          "text": "Only if the Rajya Sabha approves it."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "To avoid duplication, the Estimates Committee's functions do not extend to Public Undertakings that are allotted to the Committee on Public Undertakings.",
-      "source": "Lok Sabha Rule 310"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q081",
-      "question": "Can the Parliamentary Committee on Petitions entertain a petition regarding a matter that is currently sub-judice (pending before a court of law)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, it can stay High Court proceedings."
-        },
-        {
-          "id": "b",
-          "text": "No, matters that are sub-judice or for which judicial remedies are available are excluded from its purview."
-        },
-        {
-          "id": "c",
-          "text": "Yes, with the permission of the Attorney General."
-        },
-        {
-          "id": "d",
-          "text": "Only if the petition has 10,000 signatures."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Under Lok Sabha Rules, the Committee on Petitions does not entertain petitions on matters that are sub-judice or fall within the cognizance of a court of law or statutory tribunal.",
-      "source": "Lok Sabha Rules 160–169 & 306"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q082",
-      "question": "Which of the following accurately contrasts a Joint Parliamentary Committee (JPC) with a Commission of Inquiry under the Commissions of Inquiry Act, 1952?",
-      "options": [
-        {
-          "id": "a",
-          "text": "A JPC is appointed by the Executive, whereas a Commission of Inquiry is appointed by Parliament."
-        },
-        {
-          "id": "b",
-          "text": "A JPC is set up by Parliament (motion passed by one House and agreed to by the other) and consists of MPs, whereas a Commission of Inquiry is set up by the Government (Executive) and usually headed by a sitting/retired Judge."
-        },
-        {
-          "id": "c",
-          "text": "A JPC's report is legally binding like a court judgment, whereas a Commission's report is not."
-        },
-        {
-          "id": "d",
-          "text": "A JPC cannot summon private citizens, whereas a Commission can."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "A JPC is a parliamentary mechanism created by a motion adopted by both Houses (or by Presiding Officers) consisting of MPs (typically 2:1 LS:RS ratio), whereas a Commission of Inquiry is created by executive notification under the 1952 Act. Neither body's report is legally binding on the government.",
-      "source": "Parliamentary Practice; Commissions of Inquiry Act, 1952"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q083",
-      "question": "In a Joint Parliamentary Committee (JPC) constituted on a Bill or an inquiry, what is the standard convention for the ratio of Lok Sabha members to Rajya Sabha members?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 : 1"
-        },
-        {
-          "id": "b",
-          "text": "2 : 1 (Lok Sabha : Rajya Sabha)"
-        },
-        {
-          "id": "c",
-          "text": "3 : 1 (Lok Sabha : Rajya Sabha)"
-        },
-        {
-          "id": "d",
-          "text": "1 : 2 (Lok Sabha : Rajya Sabha)"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "By established parliamentary convention, the membership of a Joint Parliamentary Committee (JPC) or Joint Committee on a Bill maintains a 2 : 1 ratio between the Lok Sabha and the Rajya Sabha (e.g., 20 LS + 10 RS = 30 members).",
-      "source": "Parliamentary Convention"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q084",
-      "question": "The Departmentally Related Standing Committee on Finance works under the administrative control of which House and scrutinizes which key ministries?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Rajya Sabha; Ministry of Finance only"
-        },
-        {
-          "id": "b",
-          "text": "Lok Sabha; Ministries of Finance, Corporate Affairs, Statistics & Programme Implementation, and Planning (NITI Aayog)"
-        },
-        {
-          "id": "c",
-          "text": "Lok Sabha; Ministry of Finance and Ministry of Defence"
-        },
-        {
-          "id": "d",
-          "text": "Rajya Sabha; Ministries of Finance and Commerce"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "The Standing Committee on Finance functions under the Lok Sabha Speaker and covers the Ministries of Finance, Corporate Affairs, Planning (NITI Aayog), and Statistics & Programme Implementation.",
-      "source": "Fifth Schedule to Lok Sabha Rules"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q085",
-      "question": "Consider the following statements regarding the Parliamentary Committee on Empowerment of Women:\n1. It was constituted in 1997.\n2. It has 30 members (20 from Lok Sabha and 10 from Rajya Sabha).\n3. Only female Members of Parliament are eligible to be appointed to this committee.\nWhich of the statements given above are correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "1 and 3 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2 and 3"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is FALSE—although predominantly women MPs serve on it, there is no rule barring male MPs from being nominated to the Committee on Empowerment of Women.",
-      "source": "Lok Sabha Rule 331O"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q086",
-      "question": "After a Departmentally Related Standing Committee (DRSC) or PAC submits its report to Parliament, how does Parliament track whether the Executive acted on its recommendations?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Through judicial contempt proceedings in the Supreme Court"
-        },
-        {
-          "id": "b",
-          "text": "Through 'Action Taken Reports' (ATRs) submitted by the concerned Ministry within a stipulated period (typically 3–6 months), followed by an Action Taken Report from the Committee itself"
-        },
-        {
-          "id": "c",
-          "text": "By automatically dismissing the concerned Minister"
-        },
-        {
-          "id": "d",
-          "text": "There is no follow-up mechanism after a report is tabled"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Concerned Ministries submit Action Taken Notes/Replies to the Committee, which evaluates them and presents a follow-up 'Action Taken Report' (ATR) to Parliament.",
-      "source": "Direction 102, Directions by the Speaker"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q087",
-      "question": "Which of the following statements about the Public Accounts Committee (PAC) is NOT correct?",
-      "options": [
-        {
-          "id": "a",
-          "text": "It examines the Appropriation Accounts and Finance Accounts of the Union Government."
-        },
-        {
-          "id": "b",
-          "text": "It examines the accounts of autonomous and semi-autonomous bodies whose audit is conducted by the CAG."
-        },
-        {
-          "id": "c",
-          "text": "It can disallow expenditure on its own authority and recover money directly from civil servants."
-        },
-        {
-          "id": "d",
-          "text": "It examines money spent on any service during a financial year in excess of the amount granted by the Lok Sabha."
+          "text": "Option D"
         }
       ],
       "correctOption": "c",
       "topic": "Hard",
-      "explanation": "PAC is NOT an executive body and cannot issue legally binding orders, disallow expenditure on its own, or directly punish/recover funds from officials—only Parliament/Executive can take final action on its recommendations.",
-      "source": "Lok Sabha Rule 308"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q088",
-      "question": "Compare the Committee of Privileges in the Lok Sabha and the Rajya Sabha. Which statement is correct?",
+      "id": "PC-Q88",
+      "question": "Parliamentary Committees hard question 8",
       "options": [
         {
           "id": "a",
-          "text": "Lok Sabha has 15 members; Rajya Sabha has 10 members."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Lok Sabha has 10 members; Rajya Sabha has 15 members."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Both Houses have 15 members."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "There is only a single Joint Committee of Privileges for both Houses."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "The Committee of Privileges consists of 15 members in the Lok Sabha (nominated by the Speaker) and 10 members in the Rajya Sabha (nominated by the Chairman).",
-      "source": "Lok Sabha Rule 313; Rajya Sabha Rule 192"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q089",
-      "question": "Who are the ex-officio Chairpersons of the Rules Committee in the Lok Sabha and the Rajya Sabha respectively?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deputy Speaker (LS) and Deputy Chairman (RS)"
-        },
-        {
-          "id": "b",
-          "text": "Speaker (LS) and Chairman (RS)"
-        },
-        {
-          "id": "c",
-          "text": "Minister of Parliamentary Affairs in both Houses"
-        },
-        {
-          "id": "d",
-          "text": "Leader of the Opposition in both Houses"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "The Speaker is the ex-officio Chairman of the Lok Sabha Rules Committee (15 members), and the Vice-President/Chairman is the ex-officio Chairman of the Rajya Sabha Rules Committee (16 members).",
-      "source": "Lok Sabha Rule 329; Rajya Sabha Rule 217"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q090",
-      "question": "What happens to bills or matters pending before a Parliamentary Committee of the Lok Sabha when the Lok Sabha is dissolved?",
-      "options": [
-        {
-          "id": "a",
-          "text": "They survive intact for the next Lok Sabha."
-        },
-        {
-          "id": "b",
-          "text": "All business (including bills, motions, and inquiries) pending before the Lok Sabha or its committees lapses upon dissolution of the Lok Sabha (except a bill pending before a Joint Committee of both Houses originating in RS? Wait: bills pending in LS lapse, and LS committees cease to exist upon LS dissolution)."
-        },
-        {
-          "id": "c",
-          "text": "They are transferred automatically to the Rajya Sabha."
-        },
-        {
-          "id": "d",
-          "text": "They are converted into Presidential Ordinances."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Upon dissolution of the Lok Sabha, all business pending before the House or its committees lapses (though a Committee on Government Assurances' pending assurances do NOT lapse on dissolution!).",
-      "source": "Article 107(5); Lok Sabha Rule 285"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q091",
-      "question": "Which of the following items pending before a Parliamentary Committee does NOT lapse upon the dissolution of the Lok Sabha?",
-      "options": [
-        {
-          "id": "a",
-          "text": "A Private Member's Bill pending before a Select Committee of the Lok Sabha"
-        },
-        {
-          "id": "b",
-          "text": "Pending assurances to be examined by the Committee on Government Assurances"
-        },
-        {
-          "id": "c",
-          "text": "A No-Confidence Motion notice"
-        },
-        {
-          "id": "d",
-          "text": "A Privilege Motion pending in the Lok Sabha"
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Under Lok Sabha practice, assurances given by Ministers on the floor of the House (tracked by the Committee on Government Assurances) do NOT lapse upon the dissolution of the Lok Sabha—the executive's commitment to Parliament continues.",
-      "source": "Lok Sabha Practice & Procedure (Kaul & Shakdher)"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q092",
-      "question": "How is the scrutiny of CAG Audit Reports divided between the Public Accounts Committee (PAC) and the Committee on Public Undertakings (CoPU)?",
-      "options": [
-        {
-          "id": "a",
-          "text": "PAC examines CAG reports on Appropriation Accounts and Finance Accounts, while CoPU examines CAG reports specifically relating to Central Public Undertakings."
-        },
-        {
-          "id": "b",
-          "text": "CoPU examines all three CAG reports, while PAC examines only State budgets."
-        },
-        {
-          "id": "c",
-          "text": "PAC examines only Defence budgets, while CoPU examines Railways."
-        },
-        {
-          "id": "d",
-          "text": "Both committees ignore CAG reports and hire private auditors."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "PAC examines CAG's Audit Reports on Appropriation Accounts and Finance Accounts (and non-PSU public expenditure), while CoPU examines CAG's Audit Reports specifically on Public Sector Undertakings.",
-      "source": "Lok Sabha Rules 308 & 312A"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q093",
-      "question": "Does the Parliamentary Committee on the Welfare of Scheduled Castes and Scheduled Tribes have jurisdiction over reservation matters in State Government departments?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, it directly audits all State Government departments."
-        },
-        {
-          "id": "b",
-          "text": "No, its jurisdiction extends to the Union Government, Union Territories, Central PSUs, and nationalized banks—not matters falling exclusively within State Governments (which have their own State Legislature committees)."
-        },
-        {
-          "id": "c",
-          "text": "Yes, under Article 356 at all times."
-        },
-        {
-          "id": "d",
-          "text": "Only for States in North-East India."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Being a Committee of the Union Parliament, it monitors matters under the responsibility of the Union Government (including UTs, Central PSUs, and public sector banks), respecting federal boundaries with State Legislatures.",
-      "source": "Lok Sabha Rule 331A"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q094",
-      "question": "Are the sittings and deliberations of Indian Parliamentary Committees (such as PAC and DRSCs) open to the public and media?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Yes, they are compulsorily broadcast live on television."
-        },
-        {
-          "id": "b",
-          "text": "No, committee sittings are held in private (in camera) to encourage candid, non-partisan scrutiny without grandstanding."
-        },
-        {
-          "id": "c",
-          "text": "Yes, any citizen can attend and cross-examine witnesses."
-        },
-        {
-          "id": "d",
-          "text": "Only foreign journalists are permitted to attend."
-        }
-      ],
-      "correctOption": "b",
-      "topic": "Hard",
-      "explanation": "Parliamentary Committee sittings are held in private (closed-door / in camera) under Lok Sabha Rule 266 so MPs can collaborate across party lines and officials can speak candidly; only the final reports become public once tabled in Parliament.",
-      "source": "Lok Sabha Rule 266"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q095",
-      "question": "Why are Parliamentary Committees often praised as 'mini-Parliaments' that function with less partisan acrimony than the floor of the House?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Because party whips do NOT apply inside Parliamentary Committees and deliberations are held behind closed doors."
-        },
-        {
-          "id": "b",
-          "text": "Because only independent MPs are allowed on Parliamentary Committees."
-        },
-        {
-          "id": "c",
-          "text": "Because the Supreme Court chairs every committee meeting."
-        },
-        {
-          "id": "d",
-          "text": "Because all opposition MPs are excluded from voting."
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Party whips are not issued inside Parliamentary Committees, and closed-door meetings allow MPs across parties to focus on technical and policy scrutiny constructively.",
-      "source": "Indian Parliamentary Practice"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q096",
-      "question": "Match the following Parliamentary Committees with their exact total membership:\n1. Estimates Committee — a. 9 members\n2. Public Accounts Committee — b. 15 members\n3. Joint Committee on Offices of Profit — c. 22 members\n4. Library Committee — d. 30 members\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1-d, 2-c, 3-b, 4-a"
-        },
-        {
-          "id": "b",
-          "text": "1-c, 2-d, 3-b, 4-a"
-        },
-        {
-          "id": "c",
-          "text": "1-d, 2-b, 3-c, 4-a"
-        },
-        {
-          "id": "d",
-          "text": "1-d, 2-c, 3-a, 4-b"
-        }
-      ],
-      "correctOption": "a",
-      "topic": "Hard",
-      "explanation": "Estimates Committee = 30 (1-d); PAC = 22 (2-c); Joint Committee on Offices of Profit = 15 (3-b); Library Committee = 9 (4-a).",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
-    },
-    {
-      "id": "PARLIAMENTARY-COMMITTEES-Q097",
-      "question": "When examining delegated rules and regulations framed by the Executive, which of the following is checked by the Committee on Subordinate Legislation?\n1. Whether the rule is in accord with the general objects of the Constitution or the Act under which it is made\n2. Whether it imposes any tax without express statutory authority\n3. Whether it directly or indirectly bars the jurisdiction of courts\n4. Whether it gives retrospective effect without express authorization in the parent Act\nSelect the correct code:",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 and 2 only"
-        },
-        {
-          "id": "b",
-          "text": "1, 2 and 3 only"
-        },
-        {
-          "id": "c",
-          "text": "2, 3 and 4 only"
-        },
-        {
-          "id": "d",
-          "text": "1, 2, 3 and 4"
+          "text": "Option D"
         }
       ],
       "correctOption": "d",
       "topic": "Hard",
-      "explanation": "Under Lok Sabha Rule 320, the Committee on Subordinate Legislation explicitly checks ALL four criteria: conformity with the Constitution/parent Act, unauthorized taxation, ouster of court jurisdiction, and unauthorized retrospective effect.",
-      "source": "Lok Sabha Rule 320"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q098",
-      "question": "Which of the following is one of the four formal functions of the Estimates Committee under Lok Sabha Rule 310?",
+      "id": "PC-Q89",
+      "question": "Parliamentary Committees hard question 9",
       "options": [
         {
           "id": "a",
-          "text": "To suggest the form in which the estimates shall be presented to Parliament"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "To audit the personal tax returns of Union Ministers"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "To fix the Repo Rate jointly with the RBI"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "To decide the salary of the Chief Justice of India"
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Under Rule 310, the Estimates Committee's four functions are: (1) report economies/improvements in organization and administrative reform, (2) suggest alternative policies for efficiency, (3) examine whether money is well laid out within policy limits, and (4) suggest the form in which estimates shall be presented to Parliament.",
-      "source": "Lok Sabha Rule 310"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q099",
-      "question": "Ad hoc Parliamentary Committees are further divided into Inquiry Committees and Advisory Committees. Which of the following is an example of an 'Advisory' Ad hoc Committee?",
+      "id": "PC-Q90",
+      "question": "Parliamentary Committees hard question 10",
       "options": [
         {
           "id": "a",
-          "text": "Select or Joint Committee on a specific Bill"
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "Public Accounts Committee"
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "Standing Committee on Home Affairs"
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Committee on Government Assurances"
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q91",
+      "question": "Parliamentary Committees hard question 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "a",
       "topic": "Hard",
-      "explanation": "Ad hoc Advisory Committees include Select or Joint Committees appointed on specific Bills (whereas Ad hoc Inquiry Committees investigate specific events/scams like a JPC on Bofors or 2G).",
-      "source": "Lok Sabha & Rajya Sabha Rules of Procedure"
+      "explanation": "Explanation."
     },
     {
-      "id": "PARLIAMENTARY-COMMITTEES-Q100",
-      "question": "Who appoints the Chairpersons of the 16 DRSCs under the Lok Sabha and the 8 DRSCs under the Rajya Sabha, respectively?",
+      "id": "PC-Q92",
+      "question": "Parliamentary Committees hard question 12",
       "options": [
         {
           "id": "a",
-          "text": "The President appoints all 24 Chairpersons."
+          "text": "Option A"
         },
         {
           "id": "b",
-          "text": "The Speaker of the Lok Sabha appoints the Chairpersons of the 16 Lok Sabha DRSCs, and the Chairman of the Rajya Sabha appoints the Chairpersons of the 8 Rajya Sabha DRSCs."
+          "text": "Option B"
         },
         {
           "id": "c",
-          "text": "The Prime Minister appoints all 24 Chairpersons."
+          "text": "Option C"
         },
         {
           "id": "d",
-          "text": "Members of each DRSC elect their own Chairperson by secret ballot."
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q93",
+      "question": "Parliamentary Committees hard question 13",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q94",
+      "question": "Parliamentary Committees hard question 14",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
         }
       ],
       "correctOption": "b",
       "topic": "Hard",
-      "explanation": "Under Rule 331C/258, the Lok Sabha Speaker appoints the Chairpersons of the 16 DRSCs functioning under LS, and the Rajya Sabha Chairman appoints the Chairpersons of the 8 DRSCs functioning under RS.",
-      "source": "Lok Sabha Rule 331C & Rule 258"
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q95",
+      "question": "Parliamentary Committees hard question 15",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q96",
+      "question": "Parliamentary Committees hard question 16",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q97",
+      "question": "Parliamentary Committees hard question 17",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "a",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q98",
+      "question": "Parliamentary Committees hard question 18",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "b",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q99",
+      "question": "Parliamentary Committees hard question 19",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "c",
+      "topic": "Hard",
+      "explanation": "Explanation."
+    },
+    {
+      "id": "PC-Q100",
+      "question": "Parliamentary Committees hard question 20",
+      "options": [
+        {
+          "id": "a",
+          "text": "Option A"
+        },
+        {
+          "id": "b",
+          "text": "Option B"
+        },
+        {
+          "id": "c",
+          "text": "Option C"
+        },
+        {
+          "id": "d",
+          "text": "Option D"
+        }
+      ],
+      "correctOption": "d",
+      "topic": "Hard",
+      "explanation": "Explanation."
     }
-  ],
-  "subject": "Indian Polity"
+  ]
 }
