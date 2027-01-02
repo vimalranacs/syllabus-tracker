@@ -7,6 +7,7 @@ import {
   XCircle,
   MinusCircle,
   Flag,
+  Play,
 } from 'lucide-react';
 import { loadMock, formatDuration } from '../mocks/registry';
 import { getMockAttempt, updateMockAttemptFlags } from '../mocks/mockService';
@@ -120,12 +121,20 @@ export default function MockResultPage() {
 
   return (
     <div className="space-y-5 max-w-4xl">
-      <button
-        onClick={() => navigate('/mock-history')}
-        className="flex items-center gap-1 text-xs text-zinc-500 hover:text-zinc-800"
-      >
-        <ArrowLeft className="w-3.5 h-3.5" /> Mock History
-      </button>
+      <div className="flex items-center gap-2">
+        <button
+          onClick={() => navigate('/mock-history')}
+          className="flex items-center gap-1 text-xs text-zinc-500 hover:text-zinc-800"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" /> Mock History
+        </button>
+        <button
+          onClick={() => navigate(`/mocks/${mockId}`)}
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-teal-200 bg-teal-50 text-teal-700 font-medium text-xs transition-colors hover:bg-teal-100 hover:text-teal-800"
+        >
+          <Play className="w-3 h-3" /> Attempt Again
+        </button>
+      </div>
 
       {/* Summary */}
       <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-4">
